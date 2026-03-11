@@ -4,209 +4,7970 @@
     "word": "Haus",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "house", "example": "The house is big." },
-      { "lang": "fr", "text": "maison", "example": "La maison est grande." },
-      { "lang": "es", "text": "casa", "example": "La casa es grande." },
-      { "lang": "tr", "text": "ev", "example": "Ev büyük." }
+      {
+        "lang": "en",
+        "text": "house",
+        "example": "The house is big."
+      },
+      {
+        "lang": "fr",
+        "text": "maison",
+        "example": "La maison est grande."
+      },
+      {
+        "lang": "es",
+        "text": "casa",
+        "example": "La casa es grande."
+      },
+      {
+        "lang": "tr",
+        "text": "ev",
+        "example": "Ev büyük."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/haʊs/",
-    "examples": ["Das Haus ist groß.", "Wir bauen ein Haus."]
+    "examples": [
+      "Das Haus ist groß.",
+      "Wir bauen ein Haus."
+    ]
   },
   {
     "id": 2,
     "word": "Liebe",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "love", "example": "Love is beautiful." },
-      { "lang": "fr", "text": "amour", "example": "L'amour est beau." },
-      { "lang": "es", "text": "amor", "example": "El amor es bello." },
-      { "lang": "tr", "text": "aşk", "example": "Aşk güzeldir." }
+      {
+        "lang": "en",
+        "text": "love",
+        "example": "Love is beautiful."
+      },
+      {
+        "lang": "fr",
+        "text": "amour",
+        "example": "L'amour est beau."
+      },
+      {
+        "lang": "es",
+        "text": "amor",
+        "example": "El amor es bello."
+      },
+      {
+        "lang": "tr",
+        "text": "aşk",
+        "example": "Aşk güzeldir."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/ˈliːbə/",
-    "examples": ["Die Liebe ist schön.", "Ich empfinde Liebe."]
+    "examples": [
+      "Die Liebe ist schön.",
+      "Ich empfinde Liebe."
+    ]
   },
   {
     "id": 3,
     "word": "Wasser",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "water", "example": "I drink water." },
-      { "lang": "fr", "text": "eau", "example": "Je bois de l'eau." },
-      { "lang": "es", "text": "agua", "example": "Bebo agua." },
-      { "lang": "tr", "text": "su", "example": "Su içiyorum." }
+      {
+        "lang": "en",
+        "text": "water",
+        "example": "I drink water."
+      },
+      {
+        "lang": "fr",
+        "text": "eau",
+        "example": "Je bois de l'eau."
+      },
+      {
+        "lang": "es",
+        "text": "agua",
+        "example": "Bebo agua."
+      },
+      {
+        "lang": "tr",
+        "text": "su",
+        "example": "Su içiyorum."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/ˈvasɐ/",
-    "examples": ["Das Wasser ist kalt.", "Wasser ist Leben."]
+    "examples": [
+      "Das Wasser ist kalt.",
+      "Wasser ist Leben."
+    ]
   },
   {
     "id": 4,
     "word": "laufen",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "to run", "example": "I run every day." },
-      { "lang": "fr", "text": "courir", "example": "Je cours chaque jour." },
-      { "lang": "es", "text": "correr", "example": "Corro cada día." },
-      { "lang": "tr", "text": "koşmak", "example": "Her gün koşuyorum." }
+      {
+        "lang": "en",
+        "text": "to run",
+        "example": "I run every day."
+      },
+      {
+        "lang": "fr",
+        "text": "courir",
+        "example": "Je cours chaque jour."
+      },
+      {
+        "lang": "es",
+        "text": "correr",
+        "example": "Corro cada día."
+      },
+      {
+        "lang": "tr",
+        "text": "koşmak",
+        "example": "Her gün koşuyorum."
+      }
     ],
     "category": "Verb",
     "phonetic": "/ˈlaʊfən/",
-    "examples": ["Er läuft schnell.", "Wir laufen im Park."]
+    "examples": [
+      "Er läuft schnell.",
+      "Wir laufen im Park."
+    ]
   },
   {
     "id": 5,
     "word": "schön",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "beautiful", "example": "It is beautiful." },
-      { "lang": "fr", "text": "beau", "example": "C'est beau." },
-      { "lang": "es", "text": "hermoso", "example": "Es hermoso." },
-      { "lang": "tr", "text": "güzel", "example": "Çok güzel." }
+      {
+        "lang": "en",
+        "text": "beautiful",
+        "example": "It is beautiful."
+      },
+      {
+        "lang": "fr",
+        "text": "beau",
+        "example": "C'est beau."
+      },
+      {
+        "lang": "es",
+        "text": "hermoso",
+        "example": "Es hermoso."
+      },
+      {
+        "lang": "tr",
+        "text": "güzel",
+        "example": "Çok güzel."
+      }
     ],
     "category": "Adjektiv",
     "phonetic": "/ʃøːn/",
-    "examples": ["Das ist schön.", "Ein schöner Tag."]
+    "examples": [
+      "Das ist schön.",
+      "Ein schöner Tag."
+    ]
   },
   {
     "id": 6,
     "word": "Buch",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "book", "example": "I read a book." },
-      { "lang": "fr", "text": "livre", "example": "Je lis un livre." },
-      { "lang": "es", "text": "libro", "example": "Leo un libro." },
-      { "lang": "tr", "text": "kitap", "example": "Kitap okuyorum." }
+      {
+        "lang": "en",
+        "text": "book",
+        "example": "I read a book."
+      },
+      {
+        "lang": "fr",
+        "text": "livre",
+        "example": "Je lis un livre."
+      },
+      {
+        "lang": "es",
+        "text": "libro",
+        "example": "Leo un libro."
+      },
+      {
+        "lang": "tr",
+        "text": "kitap",
+        "example": "Kitap okuyorum."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/buːx/",
-    "examples": ["Das Buch ist interessant.", "Ich lese ein Buch."]
+    "examples": [
+      "Das Buch ist interessant.",
+      "Ich lese ein Buch."
+    ]
   },
   {
     "id": 7,
     "word": "essen",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "to eat", "example": "We eat together." },
-      { "lang": "fr", "text": "manger", "example": "Nous mangeons ensemble." },
-      { "lang": "es", "text": "comer", "example": "Comemos juntos." },
-      { "lang": "tr", "text": "yemek", "example": "Birlikte yiyoruz." }
+      {
+        "lang": "en",
+        "text": "to eat",
+        "example": "We eat together."
+      },
+      {
+        "lang": "fr",
+        "text": "manger",
+        "example": "Nous mangeons ensemble."
+      },
+      {
+        "lang": "es",
+        "text": "comer",
+        "example": "Comemos juntos."
+      },
+      {
+        "lang": "tr",
+        "text": "yemek",
+        "example": "Birlikte yiyoruz."
+      }
     ],
     "category": "Verb",
     "phonetic": "/ˈɛsən/",
-    "examples": ["Wir essen zusammen.", "Ich esse gerne."]
+    "examples": [
+      "Wir essen zusammen.",
+      "Ich esse gerne."
+    ]
   },
   {
     "id": 8,
     "word": "Freund",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "friend", "example": "He is my friend." },
-      { "lang": "fr", "text": "ami", "example": "Il est mon ami." },
-      { "lang": "es", "text": "amigo", "example": "Él es mi amigo." },
-      { "lang": "tr", "text": "arkadaş", "example": "O benim arkadaşım." }
+      {
+        "lang": "en",
+        "text": "friend",
+        "example": "He is my friend."
+      },
+      {
+        "lang": "fr",
+        "text": "ami",
+        "example": "Il est mon ami."
+      },
+      {
+        "lang": "es",
+        "text": "amigo",
+        "example": "Él es mi amigo."
+      },
+      {
+        "lang": "tr",
+        "text": "arkadaş",
+        "example": "O benim arkadaşım."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/fʁɔʏnt/",
-    "examples": ["Er ist mein Freund.", "Gute Freunde sind wertvoll."]
+    "examples": [
+      "Er ist mein Freund.",
+      "Gute Freunde sind wertvoll."
+    ]
   },
   {
     "id": 9,
     "word": "Zeit",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "time", "example": "Time flies." },
-      { "lang": "fr", "text": "temps", "example": "Le temps passe vite." },
-      { "lang": "es", "text": "tiempo", "example": "El tiempo vuela." },
-      { "lang": "tr", "text": "zaman", "example": "Zaman uçuyor." }
+      {
+        "lang": "en",
+        "text": "time",
+        "example": "Time flies."
+      },
+      {
+        "lang": "fr",
+        "text": "temps",
+        "example": "Le temps passe vite."
+      },
+      {
+        "lang": "es",
+        "text": "tiempo",
+        "example": "El tiempo vuela."
+      },
+      {
+        "lang": "tr",
+        "text": "zaman",
+        "example": "Zaman uçuyor."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/tsaɪt/",
-    "examples": ["Die Zeit vergeht schnell.", "Keine Zeit zu verlieren."]
+    "examples": [
+      "Die Zeit vergeht schnell.",
+      "Keine Zeit zu verlieren."
+    ]
   },
   {
     "id": 10,
     "word": "groß",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "big / tall", "example": "It is very big." },
-      { "lang": "fr", "text": "grand", "example": "C'est très grand." },
-      { "lang": "es", "text": "grande", "example": "Es muy grande." },
-      { "lang": "tr", "text": "büyük", "example": "Çok büyük." }
+      {
+        "lang": "en",
+        "text": "big / tall",
+        "example": "It is very big."
+      },
+      {
+        "lang": "fr",
+        "text": "grand",
+        "example": "C'est très grand."
+      },
+      {
+        "lang": "es",
+        "text": "grande",
+        "example": "Es muy grande."
+      },
+      {
+        "lang": "tr",
+        "text": "büyük",
+        "example": "Çok büyük."
+      }
     ],
     "category": "Adjektiv",
     "phonetic": "/ɡʁoːs/",
-    "examples": ["Das ist groß.", "Ein großes Haus."]
+    "examples": [
+      "Das ist groß.",
+      "Ein großes Haus."
+    ]
   },
   {
     "id": 11,
     "word": "Sonne",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "sun", "example": "The sun is shining." },
-      { "lang": "fr", "text": "soleil", "example": "Le soleil brille." },
-      { "lang": "es", "text": "sol", "example": "El sol brilla." },
-      { "lang": "tr", "text": "güneş", "example": "Güneş parlıyor." }
+      {
+        "lang": "en",
+        "text": "sun",
+        "example": "The sun is shining."
+      },
+      {
+        "lang": "fr",
+        "text": "soleil",
+        "example": "Le soleil brille."
+      },
+      {
+        "lang": "es",
+        "text": "sol",
+        "example": "El sol brilla."
+      },
+      {
+        "lang": "tr",
+        "text": "güneş",
+        "example": "Güneş parlıyor."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/ˈzɔnə/",
-    "examples": ["Die Sonne scheint.", "Wir sitzen in der Sonne."]
+    "examples": [
+      "Die Sonne scheint.",
+      "Wir sitzen in der Sonne."
+    ]
   },
   {
     "id": 12,
     "word": "sprechen",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "to speak", "example": "She speaks German." },
-      { "lang": "fr", "text": "parler", "example": "Elle parle allemand." },
-      { "lang": "es", "text": "hablar", "example": "Ella habla alemán." },
-      { "lang": "tr", "text": "konuşmak", "example": "O Almanca konuşuyor." }
+      {
+        "lang": "en",
+        "text": "to speak",
+        "example": "She speaks German."
+      },
+      {
+        "lang": "fr",
+        "text": "parler",
+        "example": "Elle parle allemand."
+      },
+      {
+        "lang": "es",
+        "text": "hablar",
+        "example": "Ella habla alemán."
+      },
+      {
+        "lang": "tr",
+        "text": "konuşmak",
+        "example": "O Almanca konuşuyor."
+      }
     ],
     "category": "Verb",
     "phonetic": "/ˈʃpʁɛçən/",
-    "examples": ["Sie sprechen Deutsch.", "Ich spreche langsam."]
+    "examples": [
+      "Sie sprechen Deutsch.",
+      "Ich spreche langsam."
+    ]
   },
   {
     "id": 13,
     "word": "Musik",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "music", "example": "I love music." },
-      { "lang": "fr", "text": "musique", "example": "J'aime la musique." },
-      { "lang": "es", "text": "música", "example": "Amo la música." },
-      { "lang": "tr", "text": "müzik", "example": "Müziği seviyorum." }
+      {
+        "lang": "en",
+        "text": "music",
+        "example": "I love music."
+      },
+      {
+        "lang": "fr",
+        "text": "musique",
+        "example": "J'aime la musique."
+      },
+      {
+        "lang": "es",
+        "text": "música",
+        "example": "Amo la música."
+      },
+      {
+        "lang": "tr",
+        "text": "müzik",
+        "example": "Müziği seviyorum."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/muˈziːk/",
-    "examples": ["Musik macht glücklich.", "Ich höre Musik."]
+    "examples": [
+      "Musik macht glücklich.",
+      "Ich höre Musik."
+    ]
   },
   {
     "id": 14,
     "word": "Kind",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "child", "example": "The child is happy." },
-      { "lang": "fr", "text": "enfant", "example": "L'enfant est heureux." },
-      { "lang": "es", "text": "niño", "example": "El niño está feliz." },
-      { "lang": "tr", "text": "çocuk", "example": "Çocuk mutlu." }
+      {
+        "lang": "en",
+        "text": "child",
+        "example": "The child is happy."
+      },
+      {
+        "lang": "fr",
+        "text": "enfant",
+        "example": "L'enfant est heureux."
+      },
+      {
+        "lang": "es",
+        "text": "niño",
+        "example": "El niño está feliz."
+      },
+      {
+        "lang": "tr",
+        "text": "çocuk",
+        "example": "Çocuk mutlu."
+      }
     ],
     "category": "Substantiv",
     "phonetic": "/kɪnt/",
-    "examples": ["Das Kind lacht.", "Kinder spielen gern."]
+    "examples": [
+      "Das Kind lacht.",
+      "Kinder spielen gern."
+    ]
   },
   {
     "id": 15,
     "word": "lernen",
     "lang": "de",
     "translations": [
-      { "lang": "en", "text": "to learn", "example": "I learn every day." },
-      { "lang": "fr", "text": "apprendre", "example": "J'apprends chaque jour." },
-      { "lang": "es", "text": "aprender", "example": "Aprendo cada día." },
-      { "lang": "tr", "text": "öğrenmek", "example": "Her gün öğreniyorum." }
+      {
+        "lang": "en",
+        "text": "to learn",
+        "example": "I learn every day."
+      },
+      {
+        "lang": "fr",
+        "text": "apprendre",
+        "example": "J'apprends chaque jour."
+      },
+      {
+        "lang": "es",
+        "text": "aprender",
+        "example": "Aprendo cada día."
+      },
+      {
+        "lang": "tr",
+        "text": "öğrenmek",
+        "example": "Her gün öğreniyorum."
+      }
     ],
     "category": "Verb",
     "phonetic": "/ˈlɛʁnən/",
-    "examples": ["Wir lernen Deutsch.", "Lernen macht Spaß."]
+    "examples": [
+      "Wir lernen Deutsch.",
+      "Lernen macht Spaß."
+    ]
+  },
+  {
+    "id": 16,
+    "word": "Amojin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jinxal",
+        "example": "Narîn amojina wî ye."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Narîn amojina wî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 17,
+    "word": "Ancax",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hema hema",
+        "example": "Ew ancax deh salî ye."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew ancax deh salî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 18,
+    "word": "Apojin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jinap",
+        "example": "Apojina min hat."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Apojina min hat."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 19,
+    "word": "Arê!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "na ji ku",
+        "example": "Ma we nan xwar? Na arê!"
+      }
+    ],
+    "category": "Partikel",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma we nan xwar? Na arê!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 20,
+    "word": "Arişk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kewandina birînê bi mûyê germkirî",
+        "example": "Me arişk li destê wê kir."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me arişk li destê wê kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 21,
+    "word": "Arode",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "zamote",
+        "example": "Kurî wan arodak e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Kurî wan arodak e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 22,
+    "word": "Arûşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bawîşk",
+        "example": "Arûşka wî hat, ew kê rakevê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Arûşka wî hat, ew kê rakevê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 23,
+    "word": "Aş kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "dilxweşkirin",
+        "example": "Azad qeherê, em kê wî aş bikin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad qeherê, em kê wî aş bikin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 24,
+    "word": "Ate",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hoz",
+        "example": ""
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 25,
+    "word": "avsû kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parastina canî bi destê şêxan",
+        "example": "Sihir bi min kar nakê, ez-î avsûnkirî me."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Sihir bi min kar nakê, ez-î avsûnkirî me."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 26,
+    "word": "Avdas",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Avdest",
+        "example": "Berî nimê ew ê avdasa xwe bigirê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Berî nimê ew ê avdasa xwe bigirê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 27,
+    "word": "Avenoskîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Têrav",
+        "example": "Darê malê gulê ji avê avenoskîn bûne."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Darê malê gulê ji avê avenoskîn bûne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 28,
+    "word": "Avsûn kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parastina canî bi destê şêxan",
+        "example": "Sihir bi min kar nakê, ez-î avsûnkirî me."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Sihir bi min kar nakê, ez-î avsûnkirî me."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 29,
+    "word": "Axtirme",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Libatên bezgirtî û giran li erdê",
+        "example": "Ew li erdê veketîne bûne axtirme."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew li erdê veketîne bûne axtirme."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 30,
+    "word": "Axurr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "axur",
+        "example": "Bizin di axurran da hilnêne."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Bizin di axurran da hilnêne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 31,
+    "word": "Azep",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ewlekarê taybet",
+        "example": "Kes nikanê xwe li wan deynê, azepê wan hene."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Kes nikanê xwe li wan deynê, azepê wan hene."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 32,
+    "word": "Balo",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tew kêm",
+        "example": "Ku ti pê nikanî, balo zimanî xwe dirêj meke!."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ku ti pê nikanî, balo zimanî xwe dirêj meke!."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 33,
+    "word": "Balûk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Balûl",
+        "example": "Balûkek di destî min da hatê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Balûkek di destî min da hatê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 34,
+    "word": "Ban",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bang",
+        "example": "Kurik ban kir û go ez nêm!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kurik ban kir û go ez nêm!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 35,
+    "word": "Batxûn bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-holê-rabûn",
+        "example": "Mala qîza wan batxûn bû."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Mala qîza wan batxûn bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 36,
+    "word": "Bayîz bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "ne-guncaviya burxînê",
+        "example": "Va burxuriya şûnê xwe nagirê, îdî bayîz bê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va burxuriya şûnê xwe nagirê, îdî bayîz bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 37,
+    "word": "Bazdan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dîlan",
+        "example": "Bazdana wan-e xweş bû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Bazdana wan-e xweş bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 38,
+    "word": "Be'ê kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gotinsertî",
+        "example": "Be'e meran meke, hêdî şorê bike!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Be'e meran meke, hêdî şorê bike!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 39,
+    "word": "Bekar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Keça jêhatî",
+        "example": "Evîn qîzeke bekar e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Evîn qîzeke bekar e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 40,
+    "word": "Belemîz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pijkirina avî/mîzî",
+        "example": "Te av belemîzî wî kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te av belemîzî wî kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 41,
+    "word": "Belot kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ber-bi-jor-ve-kirina qûnê",
+        "example": "Ma tu fedî nakî, te qulê xwe belot kirê?"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma tu fedî nakî, te qulê xwe belot kirê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 42,
+    "word": "Bêlik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Alava rakirina gemarê",
+        "example": "We bêlika me ku da bir?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "We bêlika me ku da bir?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 43,
+    "word": "Bên xwarin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "ecibandina tiştekî/bawerkirina bi tiştekî",
+        "example": "Te kê vegerê mal-e? Bênî min naxwê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te kê vegerê mal-e? Bênî min naxwê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 44,
+    "word": "Bênqalîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesê zû-bi-zû tênagihe",
+        "example": "Alan-î bênqalîn e, zû fe'm nakê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Alan-î bênqalîn e, zû fe'm nakê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 45,
+    "word": "Benezmîş bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şibihandin",
+        "example": "Ti benezmîşe bavî xwe dibî."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ti benezmîşe bavî xwe dibî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 46,
+    "word": "Berdêl",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bûkên bi hev guhertî",
+        "example": "Gul û Narînê berdêlê hev in."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Gul û Narînê berdêlê hev in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 47,
+    "word": "Berberro",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gulberoj",
+        "example": "Berberroyê me hîn nekemlî ne."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Berberroyê me hîn nekemlî ne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 48,
+    "word": "Berberroşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dîwarê ber bi rojê ve",
+        "example": "Berberroşkî me-yî mezin e û germ e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Berberroşkî me-yî mezin e û germ e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 49,
+    "word": "Berkûrik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bersîng",
+        "example": "Pê ra, wî kurê xwe kire berkûrika xwe."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Pê ra, wî kurê xwe kire berkûrika xwe."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 50,
+    "word": "Bertîl xwarin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pere xwarin",
+        "example": "Berî her kesî wî bertîl dixwarin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Berî her kesî wî bertîl dixwarin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 51,
+    "word": "Berxudar bî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bersiva serxêriyê",
+        "example": "Ser xêrê bê, qîza we rabû! Berxurdar bî!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ser xêrê bê, qîza we rabû! Berxurdar bî!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 52,
+    "word": "Bervanek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parçeyê cawî ê li pêş û bi ser xeftanî de tê lixwekirin.",
+        "example": "Narînê ji bî kir ku bervaneka xwe li xwe kê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Narînê ji bî kir ku bervaneka xwe li xwe kê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 53,
+    "word": "Bêşîg",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dergûş",
+        "example": "Ka bêşîga kurê me?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ka bêşîga kurê me?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 54,
+    "word": "Bêslî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kes/Tiştê têrxwarî",
+        "example": "We bizina xwe bêslî kirê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We bizina xwe bêslî kirê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 55,
+    "word": "Betrîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cildank",
+        "example": "Cilê me di betrîn da hilnên."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Cilê me di betrîn da hilnên."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 56,
+    "word": "Beyt kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "rakişandin",
+        "example": "Ka benî xwe hinekî beyt bike!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ka benî xwe hinekî beyt bike!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 57,
+    "word": "Bi halekî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ducanî",
+        "example": "Jinê birî wî-ye bi halekî ye."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Jinê birî wî-ye bi halekî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 58,
+    "word": "Bi qasî qudr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi qasî ku pêkan e",
+        "example": "Bi qasî qudr ku fersend mekevê, em e herine ba wan."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Bi qasî qudr ku fersend mekevê, em e herine ba wan."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 59,
+    "word": "Bi ser hev da çûn û hatin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Serdanên-berdewam",
+        "example": "Malê me û wan bi ser hev da darin û tên."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Malê me û wan bi ser hev da darin û tên."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 60,
+    "word": "Bi-ser-va-çûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Têgihîştin",
+        "example": "Bi-ser-va-çûnê wan bêr li me sivik dikê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Bi-ser-va-çûnê wan bêr li me sivik dikê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 61,
+    "word": "Bi-ser-va-neçûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tênegihîştin",
+        "example": "Bi-ser-va-neçûnê wan bêr li me giran dikê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Bi-ser-va-neçûnê wan bêr li me giran dikê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 62,
+    "word": "Bî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mêrmir",
+        "example": "Jinê apî min-e bî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Jinê apî min-e bî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 63,
+    "word": "Bihist",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pîvana-bi-qasî-destî",
+        "example": "Dîwarî malê me bihistekê ji î wan bilindtir e."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Dîwarî malê me bihistekê ji î wan bilindtir e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 64,
+    "word": "Bikullike!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwarinxwarin",
+        "example": "Ti dîsa nên dixwê? De bikullike!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ti dîsa nên dixwê? De bikullike!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 65,
+    "word": "Binanî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jêrhêl",
+        "example": "Me di binanê çê da konê we danî."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me di binanê çê da konê we danî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 66,
+    "word": "Binijîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "bêhişkîn",
+        "example": "Ez-î nisax im, ji vê sibê da dibinijime."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez-î nisax im, ji vê sibê da dibinijime."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 67,
+    "word": "Bitr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-xercok",
+        "example": "Ne bi malekê ne jî bi didiyan qayîl dibê, ew îdî bitr bê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ne bi malekê ne jî bi didiyan qayîl dibê, ew îdî bitr bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 68,
+    "word": "Bîtin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bêjingkirin",
+        "example": "Me nîskê xwe bîtin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me nîskê xwe bîtin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 69,
+    "word": "Bitemire!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Raze!",
+        "example": "Dereng bû, bes e bitemire!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Dereng bû, bes e bitemire!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 70,
+    "word": "Bîsof",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bêhnşewat",
+        "example": "Va xanî we bînê bîsofê jê tê, ma ar pê ketê?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Va xanî we bînê bîsofê jê tê, ma ar pê ketê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 71,
+    "word": "Bîvil",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Poz",
+        "example": "Ti dîsa qeherê ne? Te bîvilê xwe rakirê jor e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Ti dîsa qeherê ne? Te bîvilê xwe rakirê jor e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 72,
+    "word": "biziqûme!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwarina-ne-bidil",
+        "example": "Win biziqûmin, min berê nan xwarê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Win biziqûmin, min berê nan xwarê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 73,
+    "word": "Bizdoyî kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bizdandin",
+        "example": "Ew hêdîk hat, ez pê nehisiyam - ez bizdoyî kirim!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew hêdîk hat, ez pê nehisiyam - ez bizdoyî kirim!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 74,
+    "word": "Biznî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwarina-bidon",
+        "example": "Va xwarinê wê biznî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va xwarinê wê biznî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 75,
+    "word": "Bodle bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dîn-bûn",
+        "example": "Kurî wan-î mezin bodle bê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kurî wan-î mezin bodle bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 76,
+    "word": "Box",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hilmebêhn",
+        "example": ""
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 77,
+    "word": "Boş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Vala",
+        "example": "Malê me boş bê, kes tê nemayê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Malê me boş bê, kes tê nemayê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 78,
+    "word": "Buxîr/Boxîr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Espender",
+        "example": "li vî gundî boxîr dernakevê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "li vî gundî boxîr dernakevê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 79,
+    "word": "Buxz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kîn",
+        "example": "Ti buxz hindirî wan da tine."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ti buxz hindirî wan da tine."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 80,
+    "word": "Canemergo",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Neligorxweyo!",
+        "example": "De here wê wîne, canemergo!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "De here wê wîne, canemergo!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 81,
+    "word": "Canûbên",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-dil",
+        "example": "Me xwe bi canûbên da ber karê we."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me xwe bi canûbên da ber karê we."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 82,
+    "word": "Çapik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-lez",
+        "example": "Çapik karî xwe bike!"
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çapik karî xwe bike!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 83,
+    "word": "Ce'ht",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-hêz",
+        "example": "Te qapî ce'ht girt!"
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te qapî ce'ht girt!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 84,
+    "word": "Ce'zî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Deng-bilind",
+        "example": "Alan-î we-yî pir-î ce'zî ye."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Alan-î we-yî pir-î ce'zî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 85,
+    "word": "Çekirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Avêtin",
+        "example": "Bavê wan perê wan çekirin û li wan venegeriya."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Bavê wan perê wan çekirin û li wan venegeriya."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 86,
+    "word": "Celb",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şilherî",
+        "example": "Baran bariya, dîsa celb çêbû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Baran bariya, dîsa celb çêbû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 87,
+    "word": "Çelbesûq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwîntal",
+        "example": "Te dîsa va-yî çelbesûq bi xwe ra anî?"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te dîsa va-yî çelbesûq bi xwe ra anî?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 88,
+    "word": "Çeng",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Du-kolm",
+        "example": "Çengek ard bi me gereg e."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çengek ard bi me gereg e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 89,
+    "word": "Çeng",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Binmil",
+        "example": "Bin çengê min da hebikek hatê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Bin çengê min da hebikek hatê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 90,
+    "word": "Çerez",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hişkmêwe",
+        "example": "Çerezê we li mal hene?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Çerezê we li mal hene?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 91,
+    "word": "Çetik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Keviravok",
+        "example": "Çetikan li vir mavên!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Çetikan li vir mavên!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 92,
+    "word": "Çetin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Zehmet",
+        "example": "Çetin e ku em li hev bikin."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çetin e ku em li hev bikin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 93,
+    "word": "Çeçik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çêçik",
+        "example": "Narîn qîzê xwe tim bînê çeçikekî bi xwe ra digerînê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Narîn qîzê xwe tim bînê çeçikekî bi xwe ra digerînê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 94,
+    "word": "Çilek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwazok",
+        "example": "Ez-î ne-yî çilek im bînê wan."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez-î ne-yî çilek im bînê wan."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 95,
+    "word": "Çiqew!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çi-ecêb",
+        "example": "Çiqew win vegeriyane wir?"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çiqew win vegeriyane wir?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 96,
+    "word": "Çirik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Avrêjik",
+        "example": "Baran e, dengê çirikan tê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Baran e, dengê çirikan tê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 97,
+    "word": "Çirçirandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xweçêkirin",
+        "example": "Ma dîsa dawet e, ku te xwe wanî çirçirandê!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma dîsa dawet e, ku te xwe wanî çirçirandê!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 98,
+    "word": "Çirûk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jihatketî",
+        "example": "Kewê wan ziif û çirûkîn bûne."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kewê wan ziif û çirûkîn bûne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 99,
+    "word": "Çiv dan xwe",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xweberbadan",
+        "example": "Me karê xwe bi serî nekir, û me çiv da xwe em hatine mal."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me karê xwe bi serî nekir, û me çiv da xwe em hatine mal."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 100,
+    "word": "Cîngane",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Piraxêv",
+        "example": "Ji vê sibê da devî te neketê hev e, ma ti cîngane yî?"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ji vê sibê da devî te neketê hev e, ma ti cîngane yî?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 101,
+    "word": "Çikkil",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-hêz",
+        "example": "Azad-î dibê çikkil e!"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad-î dibê çikkil e!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 102,
+    "word": "Col",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Rezê-pezî",
+        "example": "Hîro colê bizinan di ber mala me ra derbas bû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Hîro colê bizinan di ber mala me ra derbas bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 103,
+    "word": "Çolbir",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kurtrê",
+        "example": "Rîya gund dûr bû, em çolbir hatin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Rîya gund dûr bû, em çolbir hatin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 104,
+    "word": "Çeqeçol",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Qireqêrî",
+        "example": "Çeqeçola we hîn tê?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Çeqeçola we hîn tê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 105,
+    "word": "Çîk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pîçkek",
+        "example": "Çîk nanî we hê ku em bixwin?"
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çîk nanî we hê ku em bixwin?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 106,
+    "word": "Çîşkek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pîçkek",
+        "example": "Çîşkek avî we hê ku em vexwin?"
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Çîşkek avî we hê ku em vexwin?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 107,
+    "word": "çiv kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xweberbadan",
+        "example": "Me karê xwe bi serî nekir, û me çiv da xwe em hatine mal."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me karê xwe bi serî nekir, û me çiv da xwe em hatine mal."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 108,
+    "word": "Çûçik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Biçûk",
+        "example": "Destî wî-yî çûçik e, bira ew destî xwe têkê hindir kasê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Destî wî-yî çûçik e, bira ew destî xwe têkê hindir kasê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 109,
+    "word": "Çûk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-çûk",
+        "example": "Ew kurê wan-yî çûk e; ne ê mezin e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew kurê wan-yî çûk e; ne ê mezin e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 110,
+    "word": "Dagerandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Vealîkirin",
+        "example": "Lezgîn û Narînê berê colê xwe bi ser me da dagerandin"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Lezgîn û Narînê berê colê xwe bi ser me da dagerandin"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 111,
+    "word": "Damîş bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ragirîn",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 112,
+    "word": "Dangî kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dema-pez-li-hev-kom-dibe-û-berxik-tên-guhanên-diya-xwe-dimijin",
+        "example": "Bizin û berxika me li hev dang bûne."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Bizin û berxika me li hev dang bûne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 113,
+    "word": "Dateqizandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihgirtin-zarok",
+        "example": "Va zariyana qe li ciyakî danateqizine ku!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va zariyana qe li ciyakî danateqizine ku!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 114,
+    "word": "De'wîkirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şerkirin",
+        "example": "De'wîkirina mê li ser erdan bû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "De'wîkirina mê li ser erdan bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 115,
+    "word": "Deşê kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bişûnde hiştin",
+        "example": "Me deşe welatê xwe kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me deşe welatê xwe kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 116,
+    "word": "Deleme",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Vizok",
+        "example": "Wexta em-e li wir bûn, me bi deleman dilîst."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Wexta em-e li wir bûn, me bi deleman dilîst."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 117,
+    "word": "Dergûş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Zarokê-Nûbûyî",
+        "example": "Dergûşê min-e nehmehîn e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Dergûşê min-e nehmehîn e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 118,
+    "word": "Dest çûnê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Qêmîş-bûn",
+        "example": "Destî min darê ku ez vî zêrî bifiroşim."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Destî min darê ku ez vî zêrî bifiroşim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 119,
+    "word": "Dest fere bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Rewşbaşbûn",
+        "example": "Hîsal jî me erdê xwe rakira, belkî hindekî destî me fere biba."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Hîsal jî me erdê xwe rakira, belkî hindekî destî me fere biba."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 120,
+    "word": "Desteposte hev(di) bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hevramûsan",
+        "example": "Me şto hev dî, em desteposte hev bûn."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me şto hev dî, em desteposte hev bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 121,
+    "word": "Dest neçûnê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Qêmîş-nebûn",
+        "example": "Destî min narê ku ez vî zêrî bifiroşim."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Destî min narê ku ez vî zêrî bifiroşim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 122,
+    "word": "Dews",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bandor",
+        "example": "Dewsa me li hev tinê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Dewsa me li hev tinê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 123,
+    "word": "Dezge",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Rewş-û-gêwil",
+        "example": "Halê te, dezgê te-yî ştonê ye?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Halê te, dezgê te-yî ştonê ye?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 124,
+    "word": "Dibê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dibe",
+        "example": "Dibê ku em nên, xwe telezar mekin û xwarinê pir çêmekin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Dibê ku em nên, xwe telezar mekin û xwarinê pir çêmekin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 125,
+    "word": "Dibê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "de-baş e",
+        "example": "Ti bi me ra ê! Dibê."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ti bi me ra ê! Dibê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 126,
+    "word": "Di zik hev da",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tevhevda",
+        "example": "Wan pênc mal di zik hev da kirîn."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan pênc mal di zik hev da kirîn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 127,
+    "word": "Diqet",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Duqet",
+        "example": "Diqet li zarê xwe binêre."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Diqet li zarê xwe binêre."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 128,
+    "word": "Dîlok",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Strana-li-ser-miriyan",
+        "example": "Jinikê li ser kurê xwe dîlok digotin"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Jinikê li ser kurê xwe dîlok digotin"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 129,
+    "word": "Dilêxweda",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Wiha-plan-kirî-bûn",
+        "example": "Dilêxweda em kê herine bajêr e."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Dilêxweda em kê herine bajêr e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 130,
+    "word": "Dizgîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hefsar-Li-Kobaniyê-Wateyeka-Xwe-Ya-Taybet-Heye",
+        "example": "Xwedê dizgîna xwe li hev dirêj bikê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Xwedê dizgîna xwe li hev dirêj bikê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 131,
+    "word": "Dizgirtî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Destgirtî",
+        "example": "Narîn dezgirtiya min e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Narîn dezgirtiya min e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 132,
+    "word": "Dizmîş kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwekarkirin",
+        "example": "Wan hîn xwe dizmîş dikir, em rabûn."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan hîn xwe dizmîş dikir, em rabûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 133,
+    "word": "Dîwane",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dînok",
+        "example": "Azad-î dîwanê, bira tiştekî nebêjê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad-î dîwanê, bira tiştekî nebêjê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 134,
+    "word": "Dolefîtk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Girêpirs",
+        "example": "Wî em kirine Dolefîtkê û dev ji me berda."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Wî em kirine Dolefîtkê û dev ji me berda."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 135,
+    "word": "Dolap",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Fen-proje",
+        "example": "Va dolapeke boş e, karekî xwe-yî din bibîne."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Va dolapeke boş e, karekî xwe-yî din bibîne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 136,
+    "word": "Dorxi",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-rastî",
+        "example": "Ku ez dorxi bêjim, tê-y biqeherê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ku ez dorxi bêjim, tê-y biqeherê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 137,
+    "word": "Doşemekirî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mal-rêxistî",
+        "example": "Mala wan-e doşemekirî bû û germ bû."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Mala wan-e doşemekirî bû û germ bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 138,
+    "word": "Dûm",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Her tim",
+        "example": "Te dûm destî xwe dida wan, wan jî li te dixist."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te dûm destî xwe dida wan, wan jî li te dixist."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 139,
+    "word": "Edxem",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dilreş",
+        "example": "Zarê wan kesekî wan-î edxem tine bû."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Zarê wan kesekî wan-î edxem tine bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 140,
+    "word": "Ekûre",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şovçêr",
+        "example": "Ekûrê mê mezin e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ekûrê mê mezin e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 141,
+    "word": "Emzik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mijmijik",
+        "example": "Ka emzika kurê te?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ka emzika kurê te?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 142,
+    "word": "Epêje",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-dirêj",
+        "example": "Me epeje li ser vê meselê şor kir."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me epeje li ser vê meselê şor kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 143,
+    "word": "Esben",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Naxwe",
+        "example": "Esben ti narî wir?"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Esben ti narî wir?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 144,
+    "word": "Etar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Firoşkarê-gerok",
+        "example": "Etar rê înê tê gund."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Etar rê înê tê gund."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 145,
+    "word": "Etûr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Nanê-pêjayî",
+        "example": "Ka ji min ra etûrekî dimis çêke!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Ka ji min ra etûrekî dimis çêke!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 146,
+    "word": "Eware kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dereng-xistin",
+        "example": "Wan em di rê da pir eware kirin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan em di rê da pir eware kirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 147,
+    "word": "Êc kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Vala-derxistin",
+        "example": "Ez nikanim karî we Êc bikim, we pir rind kirê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez nikanim karî we Êc bikim, we pir rind kirê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 148,
+    "word": "Êgle kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dereng-xistin",
+        "example": "Wan em di rê da pir Êgle kirin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan em di rê da pir Êgle kirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 149,
+    "word": "Êgsig",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jina-bê-hûde",
+        "example": "Narîn êgsigek e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Narîn êgsigek e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 150,
+    "word": "Êjandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hejandina-dergûşê",
+        "example": "Hele qîzikê hinekî bêjîne."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Hele qîzikê hinekî bêjîne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 151,
+    "word": "Êles",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Wê-demê",
+        "example": "Êles win-e ji wî gundî ne."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Êles win-e ji wî gundî ne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 152,
+    "word": "Êm",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwarina-pezî",
+        "example": "We êm da bizinan?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "We êm da bizinan?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 153,
+    "word": "Êmeg",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ked",
+        "example": "Êmegî xwe li me helal bikin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Êmegî xwe li me helal bikin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 154,
+    "word": "Ênda",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji nû ve",
+        "example": "Em lazim e ji ênda des pê bikin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em lazim e ji ênda des pê bikin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 155,
+    "word": "Êrgan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Nû-zewicî",
+        "example": "Azad-î hîn êrgan e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad-î hîn êrgan e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 156,
+    "word": "Êrmixan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kel-û-pel",
+        "example": "Me êrmixanê xwe hîsal jî rakir."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Me êrmixanê xwe hîsal jî rakir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 157,
+    "word": "'Errim",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwe-dîtin",
+        "example": "Qîzê wan xwe pir errim dikê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Qîzê wan xwe pir errim dikê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 158,
+    "word": "'Errînge kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Têkbirin-û-xerabkirin",
+        "example": "We dîsa karê me 'errînge kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We dîsa karê me 'errînge kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 159,
+    "word": "Feloq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihfireh",
+        "example": "Diranî min-î feloqîn e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Diranî min-î feloqîn e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 160,
+    "word": "Fêde",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Li-gor-xwe",
+        "example": "Narîn-e fêdê ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Narîn-e fêdê ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 161,
+    "word": "Ferişxane",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gemar-rêj",
+        "example": "Ferişxana mê li kur e?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ferişxana mê li kur e?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 162,
+    "word": "Feyd",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihê-lehî-li-dû-dihêle",
+        "example": "Li gundî wan feydeke mezin hê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Li gundî wan feydeke mezin hê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 163,
+    "word": "Firtlîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Lê-zivirîn",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 164,
+    "word": "Fişûlek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kiryar-û-reftar",
+        "example": "Te hîn dev ji va fişûlekê xwe bernedayê!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Te hîn dev ji va fişûlekê xwe bernedayê!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 165,
+    "word": "Fitlîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Lê-zivirîn",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 166,
+    "word": "Gawir",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kafir",
+        "example": "Win gawiran nas dikin?"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Win gawiran nas dikin?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 167,
+    "word": "Geç kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Li-hev-qeherîn",
+        "example": "Ma we li hev geç kirê?"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma we li hev geç kirê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 168,
+    "word": "Gemaroşkîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ne-pak",
+        "example": "Cilê min-e gemaroşkîn in."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Cilê min-e gemaroşkîn in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 169,
+    "word": "Genî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xerab-bûn",
+        "example": "Nan li ber baranê genî bû."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Nan li ber baranê genî bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 170,
+    "word": "Geres",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Divê",
+        "example": "Geres em jî îdî herine mal."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Geres em jî îdî herine mal."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 171,
+    "word": "Gêdûg",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xaçika-di-nav-gundan-da",
+        "example": "Gêdûgê gundî mê-ye dirêj in."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Gêdûgê gundî mê-ye dirêj in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 172,
+    "word": "Gêjgerîk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tiştên-lihevgeriyayî",
+        "example": "Me va mesela kire gêjgerîkekê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me va mesela kire gêjgerîkekê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 173,
+    "word": "Gewaze",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesê-pirbêj",
+        "example": "Azad-î gewazê ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad-î gewazê ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 174,
+    "word": "Gî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hemû-kes",
+        "example": "Ti tenê li wir bûyî yan gî?"
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ti tenê li wir bûyî yan gî?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 175,
+    "word": "Gosk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kaboka-Nigî",
+        "example": "Goskê min ji cî derketê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Goskê min ji cî derketê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 176,
+    "word": "Gorrim",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bûkên-bi-hev-guhertî",
+        "example": "Gorrimê me ji hev hez dikin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Gorrimê me ji hev hez dikin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 177,
+    "word": "Gullê kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-ya-kesekî-kirin",
+        "example": "Min gulle te kir, lê ti gulle min nakî."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Min gulle te kir, lê ti gulle min nakî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 178,
+    "word": "Guvîşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tişt-an-kesên-ku-baranê-lêkirî",
+        "example": "Cilê me di bin baranê da li me bûne guvîşk"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Cilê me di bin baranê da li me bûne guvîşk"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 179,
+    "word": "hatin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 180,
+    "word": "Haw kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Razer kirin",
+        "example": "We hawî min dikir, loma ez keniyam."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We hawî min dikir, loma ez keniyam."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 181,
+    "word": "Hawesî kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dil-xwestin",
+        "example": "Ew hawesê li kirînê malekê dikine."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew hawesê li kirînê malekê dikine."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 182,
+    "word": "Hemiqandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-binxistina-tiştekî-di-bin-avê-de",
+        "example": "We dara me di bin avê da hemiqand."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We dara me di bin avê da hemiqand."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 183,
+    "word": "Herrîşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Koma-gemarê",
+        "example": "Herrîşkê mê dûr-e mal e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Herrîşkê mê dûr-e mal e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 184,
+    "word": "Hevde",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Têla-por",
+        "example": "We hevdê por bi hev da nehêla!"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "We hevdê por bi hev da nehêla!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 185,
+    "word": "Hewş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Maweyeke-demê",
+        "example": "Em kê hewşekî din ji mal derkevin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Em kê hewşekî din ji mal derkevin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 186,
+    "word": "Hêl",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cih-alî",
+        "example": "Me berê xwe da hêlê rastê û em hatin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me berê xwe da hêlê rastê û em hatin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 187,
+    "word": "Hêwan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Alava-Kutanê",
+        "example": "Kemûn di hêwanê da hûr dibê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kemûn di hêwanê da hûr dibê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 188,
+    "word": "Hêvotin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Serî-germ-kirin",
+        "example": "Kesekî ji xeyrî wî ew nehêvotine."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kesekî ji xeyrî wî ew nehêvotine."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 189,
+    "word": "Heyyê kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Diran-çirkandin",
+        "example": "Ka hele carekê heyye vî kurî ke!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ka hele carekê heyye vî kurî ke!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 190,
+    "word": "hilanîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-tiştekî-aciz-bûn",
+        "example": "Min ji xwarinê sêvan hilanî."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Min ji xwarinê sêvan hilanî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 191,
+    "word": "Hîneqil",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Vê carê",
+        "example": "Te hîneqilê qale min nekir."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te hîneqilê qale min nekir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 192,
+    "word": "Hini",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji nûh ve",
+        "example": ""
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 193,
+    "word": "Hittim",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kor-taybet",
+        "example": "Ew hittimî kor bû."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew hittimî kor bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 194,
+    "word": "Holk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Maloka-zarokan",
+        "example": "Zariyan holkeke xwe çêkir."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Zariyan holkeke xwe çêkir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 195,
+    "word": "Honijîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mijûlbûn",
+        "example": "Em bi her halî xwe da hoijîn"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em bi her halî xwe da hoijîn"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 196,
+    "word": "Hoq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parçeyê-erdî",
+        "example": "Me hoqek tirpî xwe çand."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me hoqek tirpî xwe çand."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 197,
+    "word": "I’dale",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tiştê-necihgirtî",
+        "example": "Qapî me-yî i'dalê, em kê yekî mezintir pêda kin"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Qapî me-yî i'dalê, em kê yekî mezintir pêda kin"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 198,
+    "word": "Ilim-se'bî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesên-bi-fen-û-fût",
+        "example": "Narîn-e ilim-se'bî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Narîn-e ilim-se'bî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 199,
+    "word": "Istifil bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Wek-daxwaza-xwe-kirin",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 200,
+    "word": "Kad kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 201,
+    "word": "Kanî (li vir k bihilm e)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 202,
+    "word": "Kedî bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Stewîna-zêde-ya-gîhayekî",
+        "example": "Kemûna min kedî bû."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kemûna min kedî bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 203,
+    "word": "Kekec",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesê-ku-zimanê-wî-li-ber-hev-digere.",
+        "example": "Ew-î kekec e, loma li ber gorinan disekinê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew-î kekec e, loma li ber gorinan disekinê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 204,
+    "word": "Kekej",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesê-ku-zimanê-wî-li-ber-hev-digere.",
+        "example": "Ew-î kekec e, loma li ber gorinan disekinê."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew-î kekec e, loma li ber gorinan disekinê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 205,
+    "word": "Kelek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Wek-zebeşan-lê-zer",
+        "example": "Kelekek û zebeşekî bikire."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Kelekek û zebeşekî bikire."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 206,
+    "word": "Kelmîzek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mîzok",
+        "example": "wexta ew-î dehsalî bû, ew-î kelmîzek bû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "wexta ew-î dehsalî bû, ew-î kelmîzek bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 207,
+    "word": "Kerrik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ne-kemilî",
+        "example": "Hêjîzîrê mê hîn-e kerrik in."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Hêjîzîrê mê hîn-e kerrik in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 208,
+    "word": "Kêsrek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Loqê-herriyê",
+        "example": "Me erdê xwe cot kir, kêsrekine pir jê derketin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Me erdê xwe cot kir, kêsrekine pir jê derketin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 209,
+    "word": "Kevirkanî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Amûra-benî-ku-kevir-pê-tên-avêtin",
+        "example": "Legzîn kevirkaniyan dikirê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Legzîn kevirkaniyan dikirê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 210,
+    "word": "Kewkirandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Rabendêketin",
+        "example": "Wan em li ber xwe kewkirandin û natin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan em li ber xwe kewkirandin û natin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 211,
+    "word": "Kifikîn bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Lemgirtin",
+        "example": "Nanê me kifikîn bê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Nanê me kifikîn bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 212,
+    "word": "Kijûl",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "ziifbûn",
+        "example": "Ti pir xerab bê, ti kijûlîn bê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ti pir xerab bê, ti kijûlîn bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 213,
+    "word": "Kirkişî bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xerabûna-mastî",
+        "example": "Mastê we kirkişîn bê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Mastê we kirkişîn bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 214,
+    "word": "Kiskilot",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "pir-lezok",
+        "example": "Win zû hatin, win tew bûne kiskilot e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Win zû hatin, win tew bûne kiskilot e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 215,
+    "word": "Kûllik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bahozên-biçûk",
+        "example": "Havînê tim kûllik radibê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Havînê tim kûllik radibê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 216,
+    "word": "Kulmis",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Boxa-destî",
+        "example": "Wê kulmisek li wî xist."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Wê kulmisek li wî xist."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 217,
+    "word": "Kulor",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kulîçe",
+        "example": "Mala me berî sê riyan kulor çêkirin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Mala me berî sê riyan kulor çêkirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 218,
+    "word": "Kût kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-seriyan-li-hev-xistin",
+        "example": "Zariyan bi kûtan li hevdi xistin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Zariyan bi kûtan li hevdi xistin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 219,
+    "word": "kutêk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihekî-taybet-bo-xistina-pêdivîyên-malê",
+        "example": "Mastî di kutêkê da ye."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Mastî di kutêkê da ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 220,
+    "word": "kutik kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Boxkirina-kesekî-bi-destan",
+        "example": "Ku te ew kutik nekira, em wanî nadigiriya."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ku te ew kutik nekira, em wanî nadigiriya."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 221,
+    "word": "Kêlek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tenişt",
+        "example": "Em li kêlekî hevdi rûdinin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em li kêlekî hevdi rûdinin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 222,
+    "word": "Kêleqûç",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Li-ser-hev-danîna-tiştan",
+        "example": "Te blok li ser hev danîne, te kirê kêleqûç e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Te blok li ser hev danîne, te kirê kêleqûç e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 223,
+    "word": "Komedîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": "Komedîn-î me-yî mezin e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Komedîn-î me-yî mezin e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 224,
+    "word": "Koşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihekî-bilind-li-ber-malê-bo-serrazanê",
+        "example": "Em kê hîro li ser koşk rûnin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Em kê hîro li ser koşk rûnin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 225,
+    "word": "Kurûsandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "kirûsandin",
+        "example": "We porê Azêd kurûsande."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We porê Azêd kurûsande."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 226,
+    "word": "lax",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Henek",
+        "example": "Kê laxê xwe bi te kirin?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kê laxê xwe bi te kirin?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 227,
+    "word": "Legas",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-henok",
+        "example": "Filankesî legas e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Filankesî legas e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 228,
+    "word": "Lehf kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xwe-dîtin",
+        "example": "Narîn pri lehfan dikê, ew pir qale zêrî xwe dikê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Narîn pri lehfan dikê, ew pir qale zêrî xwe dikê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 229,
+    "word": "Leke",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şûnmaya-gemarê",
+        "example": "Lekake mezin-e li pantronî min e."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Lekake mezin-e li pantronî min e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 230,
+    "word": "Lem",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-av",
+        "example": "Pantronî min-î bi lem e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Pantronî min-î bi lem e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 231,
+    "word": "Lexm",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pîvana-bi-qasî-destî",
+        "example": "Ka lexmek ard bi wan din, bira ew jî nên bipêjin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ka lexmek ard bi wan din, bira ew jî nên bipêjin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 232,
+    "word": "Li hev hêvastin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 233,
+    "word": "Lihimandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 234,
+    "word": "lip bike!",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Daqurtandin-bizor",
+        "example": "Va zebeş e, lip bike!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va zebeş e, lip bike!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 235,
+    "word": "lip kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Daqurtandin-nebizorî",
+        "example": "Te zebeşek bi tenê lip kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te zebeşek bi tenê lip kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 236,
+    "word": "lipe vekirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şêweya-xwarina-xwarinekê",
+        "example": "Te zebeşek bi tenê lipe vekir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te zebeşek bi tenê lipe vekir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 237,
+    "word": "Libatgiran",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tevger-û-liv",
+        "example": "Filankesî pir libatgiran e"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Filankesî pir libatgiran e"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 238,
+    "word": "Lod",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Girskom",
+        "example": "Me lodek kemûn firot."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me lodek kemûn firot."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 239,
+    "word": "Los kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xapandin-bi-fenan",
+        "example": "Etêr los li me kir û va tasa bi bihayî firote me."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Etêr los li me kir û va tasa bi bihayî firote me."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 240,
+    "word": "Lûl bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gera-bê-armanc",
+        "example": "Em ji xwe ra li nav bajêr lûl bûn."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em ji xwe ra li nav bajêr lûl bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 241,
+    "word": "Lê simût kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Îsrarkirina-li-kirin-tiştekî.",
+        "example": "Wî lê simût kir ku vegerê mal."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wî lê simût kir ku vegerê mal."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 242,
+    "word": "Makîne",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Erebe",
+        "example": "Me makîna xwe firot."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me makîna xwe firot."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 243,
+    "word": "Max",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xaniyê-herrîn",
+        "example": "Narîn ji maxê derket û li wan venegerîya."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Narîn ji maxê derket û li wan venegerîya."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 244,
+    "word": "Mekr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-bo",
+        "example": "Xwedê malê mekra wan ra em jî ji mal derxistin."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Xwedê malê mekra wan ra em jî ji mal derxistin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 245,
+    "word": "Mektêb",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 246,
+    "word": "Mensûq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Fenbaz",
+        "example": "Kurî wan-î pir-î mensûq e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kurî wan-î pir-î mensûq e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 247,
+    "word": "Merî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Mirov",
+        "example": "Merî gulle wan kê, merî rê nabê mal jî."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Merî gulle wan kê, merî rê nabê mal jî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 248,
+    "word": "Mete'h",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-xwe-razî",
+        "example": "Ew jî qey mete'hekî mezin e!"
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew jî qey mete'hekî mezin e!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 249,
+    "word": "Mexsûz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-merem",
+        "example": "Em mexsûx narine wir."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em mexsûx narine wir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 250,
+    "word": "Mezaq kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Henek-kirin",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 251,
+    "word": "Misîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Avdank",
+        "example": "We misînê me-yî avê nedî?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "We misînê me-yî avê nedî?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 252,
+    "word": "Misteheq bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Li-gorê-bûn",
+        "example": "Kesek ji wî pêva ne misteheqî vî yekê bû."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kesek ji wî pêva ne misteheqî vî yekê bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 253,
+    "word": "Misqere",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Henek",
+        "example": "Ma win misqerê xwe bi me dikine?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Ma win misqerê xwe bi me dikine?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 254,
+    "word": "Mirdal",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-zikdir",
+        "example": "Va kurekî mirdal e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va kurekî mirdal e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 255,
+    "word": "Mirdar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-zikdir",
+        "example": "Va kurekî mirdar e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va kurekî mirdar e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 256,
+    "word": "Miz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-tirş",
+        "example": "Henarê wane pir-e miz in."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Henarê wane pir-e miz in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 257,
+    "word": "Mêjandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şîr-dayîn",
+        "example": "Ma te kurê xwe mêjand?"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma te kurê xwe mêjand?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 258,
+    "word": "Mêzmate",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Belayeke-mezin",
+        "example": "Em di mêzmatakê ra derbas bûn."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em di mêzmatakê ra derbas bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 259,
+    "word": "Mûdî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "kesê-tiştên-nebaş-bi-awayekî-niyazdar-dike",
+        "example": "Kurî wan-î pir-î mûdî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kurî wan-î pir-î mûdî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 260,
+    "word": "Navkel",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jor-zik",
+        "example": "Navkelê kê wanî-ye zirav e?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Navkelê kê wanî-ye zirav e?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 261,
+    "word": "Nebîran",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesa-bi-zarî-û-dilbijok",
+        "example": "Kesê bi zarî nebîranê xwarinê miz in."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kesê bi zarî nebîranê xwarinê miz in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 262,
+    "word": "Nebalix",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": "Ku ti ne wanî nebalix bayî, mê ji te ra jî bi zimanekî xweş şor kiriba."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ku ti ne wanî nebalix bayî, mê ji te ra jî bi zimanekî xweş şor kiriba."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 263,
+    "word": "Negs",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 264,
+    "word": "neks",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 265,
+    "word": "Neql",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 266,
+    "word": "Nêrdewan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Derenceyên-xaniyan",
+        "example": "Deh nêrdewan jî têre vê bilind nakin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Deh nêrdewan jî têre vê bilind nakin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 267,
+    "word": "Netê (li vir dengê ‘ê’ giran e)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ne-hesab",
+        "example": "Va hatinê we netê bû, win-e careke din jî werin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va hatinê we netê bû, win-e careke din jî werin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 268,
+    "word": "Nezerî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çavîn",
+        "example": "Anê ew nezerî kir."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Anê ew nezerî kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 269,
+    "word": "Nig",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ling",
+        "example": "Nigê min li ber darê ket û ez ketim."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Nigê min li ber darê ket û ez ketim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 270,
+    "word": "Nişêş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-av",
+        "example": "Bêtonê xanî me nişêş girtê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Bêtonê xanî me nişêş girtê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 271,
+    "word": "Nolê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Wekî",
+        "example": "Nolê niha tê bîrê min, te ew bi deh hezarî kirî."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Nolê niha tê bîrê min, te ew bi deh hezarî kirî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 272,
+    "word": "Noş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Maweyeke-demî",
+        "example": "Em noşekê li wir man."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Em noşekê li wir man."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 273,
+    "word": "Noşek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Maweyeke-demî",
+        "example": "Em noşekê li wir man."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Em noşekê li wir man."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 274,
+    "word": "Ocaxî kor",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ne-kêrhatî",
+        "example": "Va kura ocaxî kor e, werg ho nabê ku li xwe bigirî."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va kura ocaxî kor e, werg ho nabê ku li xwe bigirî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 275,
+    "word": "Odirkê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-hindik",
+        "example": "Ez kê odirkê xwê dikime nêv xwarinê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez kê odirkê xwê dikime nêv xwarinê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 276,
+    "word": "Oflaz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-cuda-û-lihevhatî",
+        "example": "Pantronî te-yî oflaz e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Pantronî te-yî oflaz e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 277,
+    "word": "On",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Carên-dubare",
+        "example": "Em ona berê nat1in, lê vê carê em e werin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em ona berê nat1in, lê vê carê em e werin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 278,
+    "word": "Palikandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dest-li-tiştekî-gerandin",
+        "example": "Min destê xwe lê palikand, lê tiştek li wir tine bû."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Min destê xwe lê palikand, lê tiştek li wir tine bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 279,
+    "word": "Pap",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bermaya-guvaştina-firingan",
+        "example": "Dewar papî firingan dixwê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Dewar papî firingan dixwê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 280,
+    "word": "Parzandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Derbaskirina-tiştekî-tîr-wek-şîr-di-cawekî-ra",
+        "example": "Ez şîr diparzinime, kê qeymêxê jê bigrim."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez şîr diparzinime, kê qeymêxê jê bigrim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 281,
+    "word": "Paşûl",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Paşpişt",
+        "example": "Wê qîza xwe kiribû paşûla xwe û pale dikir."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Wê qîza xwe kiribû paşûla xwe û pale dikir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 282,
+    "word": "Patoz (‚p‘ li vir bi hilm e)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çinok",
+        "example": "Me erê xwe hîsal zû patoz kir."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Me erê xwe hîsal zû patoz kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 283,
+    "word": "Patîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Veguhastina-lopên-hevîrê-stirayî-bo-nên.",
+        "example": "Kê va hevîra pat?"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kê va hevîra pat?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 284,
+    "word": "Payî bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şîyar-man",
+        "example": "Em heta destî sibê payî bûn."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em heta destî sibê payî bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 285,
+    "word": "Payî man",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Şîyar-man",
+        "example": "Em heta destî sibê payî man."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em heta destî sibê payî man."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 286,
+    "word": "Peheş kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Jê-birin",
+        "example": "Min navê xwe ji ser camê peheş kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Min navê xwe ji ser camê peheş kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 287,
+    "word": "Peltek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Zimangiranî",
+        "example": "Wexta ez nisax ketim, ez peltek bûm."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wexta ez nisax ketim, ez peltek bûm."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 288,
+    "word": "Pênov (spot)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parçeyekî-erdî",
+        "example": "Bav1e min pênovek erd jî neda min."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Bav1e min pênovek erd jî neda min."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 289,
+    "word": "Perlaq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Lihevhatî-û-ciwan",
+        "example": "Pantronî te-yî perlaq e."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Pantronî te-yî perlaq e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 290,
+    "word": "Pertel",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gurzê-tişan",
+        "example": "Me pertekel nan xwar."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me pertekel nan xwar."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 291,
+    "word": "Peya",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Zilam",
+        "example": "Peyak û jinikê di vir ra derbas bûn."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Peyak û jinikê di vir ra derbas bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 292,
+    "word": "Pêçî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tilî",
+        "example": "Kîjan pêçî te dêşê?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kîjan pêçî te dêşê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 293,
+    "word": "Pêçîya geçê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pêçîya-biçûk",
+        "example": "Pêçê min-e geçê xwar e."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Pêçê min-e geçê xwar e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 294,
+    "word": "Pêpirk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Sawîr",
+        "example": "Li ber çavê min dunya bû pêpirk."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Li ber çavê min dunya bû pêpirk."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 295,
+    "word": "Pêrî (li vir 'p' bi hilm e)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Perî",
+        "example": "Li me cin û pêrî derketin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Li me cin û pêrî derketin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 296,
+    "word": "Pêş kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Sûde-jê-nedîn",
+        "example": "Em kê te pêş kin, ti heqe karekî dernakevî!"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em kê te pêş kin, ti heqe karekî dernakevî!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 297,
+    "word": "Pêzo",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-pê-zan",
+        "example": "Alên xwe kirê pêzo ye."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Alên xwe kirê pêzo ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 298,
+    "word": "Pincar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gihakî-xurde",
+        "example": "Me li gund pincar beref kir."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me li gund pincar beref kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 299,
+    "word": "Pinik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-bi-çûk",
+        "example": "Va çi pinikî bi te da ye!"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va çi pinikî bi te da ye!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 300,
+    "word": "Pîn kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Lêdana-bi-lingan",
+        "example": "Me ew jî pîn kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me ew jî pîn kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 301,
+    "word": "Pinûs",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pir-bi-çûk",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 302,
+    "word": "Pintî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ne-pak",
+        "example": "Nar1in-e pintî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Nar1in-e pintî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 303,
+    "word": "Pîsk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dilopa-biçûk-ya-baranê",
+        "example": "Îdî pîskê baranê têne."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Îdî pîskê baranê têne."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 304,
+    "word": "Pixûrk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihê-çêkirina-nanî",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 305,
+    "word": "Poq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-seba",
+        "example": "Ew li poqa me li wir ma."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew li poqa me li wir ma."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 306,
+    "word": "Pozkurî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hêdî-birina-tiştan",
+        "example": "Wî dîsa pozkurî da perê me."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wî dîsa pozkurî da perê me."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 307,
+    "word": "qatme",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 308,
+    "word": "Qadan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bask",
+        "example": "We qadanê wê jê kirin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "We qadanê wê jê kirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 309,
+    "word": "Qanad",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bask-Bask",
+        "example": "We qanadê wê jê kirin."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "We qanadê wê jê kirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 310,
+    "word": "Qelp",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-karî-heznekirin",
+        "example": "Alan-î qelp e, karekî nake."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Alan-î qelp e, karekî nake."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 311,
+    "word": "Qemîş bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Destneçûna-tiştekî",
+        "example": "Ez qemîşe perê te nabim ku xerc bikim."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ez qemîşe perê te nabim ku xerc bikim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 312,
+    "word": "Qencik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Destmala-biçûka-a-ku-jin-di-serêşiyê-de-li-serê-xwe-digerînin.",
+        "example": "Jinikê qencika xwe li serê xwe gerand."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Jinikê qencika xwe li serê xwe gerand."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 313,
+    "word": "Qenewîç",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 314,
+    "word": "Qeremêrîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Kesêarandîn-an-bişehwet",
+        "example": "Azad qeremêrîn bê."
+      }
+    ],
+    "category": "Hoker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Azad qeremêrîn bê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 315,
+    "word": "Qerez",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pêşbirka-zikreşî",
+        "example": "Ma win bi hev ra ketine qerezan e?"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ma win bi hev ra ketine qerezan e?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 316,
+    "word": "Qerimî bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cemidî-bûn",
+        "example": "Ava me qerimî bû, me dîsa germ kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ava me qerimî bû, me dîsa germ kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 317,
+    "word": "Qîm kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Têrê-kirin",
+        "example": "Benî me qîme vê bîrê nakê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Benî me qîme vê bîrê nakê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 318,
+    "word": "Qîq bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-hûrgilî-an-hûrbînî-li-tiştekî-nihêrîn",
+        "example": "Ku bûk derket, em pê da qiq bûn."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ku bûk derket, em pê da qiq bûn."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 319,
+    "word": "Qiran",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Nexweşiyeke-giran",
+        "example": "Qiran vêketo!"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Qiran vêketo!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 320,
+    "word": "Qirr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çavşaş",
+        "example": "Kurê wan-î qirr bû."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kurê wan-î qirr bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 321,
+    "word": "Qirtmax",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ku-xwarinên-ron-sar-dibin-di-ser-wan-re-qirtmax-digire",
+        "example": "Xwarina me sera qirtmax girtê."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Xwarina me sera qirtmax girtê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 322,
+    "word": "Qitmir",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Nanşekir",
+        "example": "Em kê vê înê qitmiran bixwin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em kê vê înê qitmiran bixwin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 323,
+    "word": "Qîtsk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 324,
+    "word": "Qolayî ye",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hêsan e",
+        "example": "Va kara-yî qolayî ye."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Va kara-yî qolayî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 325,
+    "word": "Qolinc",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 326,
+    "word": "Qombiz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Piştxûz",
+        "example": "Te xwe qombiz kirê, wanî ne rind e."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te xwe qombiz kirê, wanî ne rind e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 327,
+    "word": "Qontaz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 328,
+    "word": "Qor",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Refê-blokan",
+        "example": "Me qorek blok lê kir."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me qorek blok lê kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 329,
+    "word": "Qorik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 330,
+    "word": "Qorînkirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Parastin",
+        "example": "Me va erda ji xwe ra qorîn kir."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me va erda ji xwe ra qorîn kir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 331,
+    "word": "Qote",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihê-herî-bilind-ê-girekî-an-kaşekî",
+        "example": "We li ser qote gul kom kirin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "We li ser qote gul kom kirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 332,
+    "word": "Qulpik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 333,
+    "word": "Qurf",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Qerf",
+        "example": "Kî qurfan bi te dikê?"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Kî qurfan bi te dikê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 334,
+    "word": "Qurr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 335,
+    "word": "Qurq",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 336,
+    "word": "Qewtandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bera-kesekî-dan",
+        "example": "Xwedê malê ew qewitandin"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Xwedê malê ew qewitandin"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 337,
+    "word": "Raben kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "pêşî-kirin",
+        "example": "Te mala xwe rabene me nekir!"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te mala xwe rabene me nekir!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 338,
+    "word": "Rahêl",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "hevrêyî",
+        "example": "Ew bi rahêla diya xwe ketin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew bi rahêla diya xwe ketin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 339,
+    "word": "rakêlek",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 340,
+    "word": "Ramedandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Danîn-erda-tiştekî",
+        "example": "ez kê vê dîregî ramedînime."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "ez kê vê dîregî ramedînime."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 341,
+    "word": "Ranandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gav-kirin",
+        "example": "Me sê gav ranandin."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me sê gav ranandin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 342,
+    "word": "Rep bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Çik-bûn",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 343,
+    "word": "Repin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 344,
+    "word": "Rentele",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Zirteboz",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 345,
+    "word": "Rîban",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Benikê-xemlê",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 346,
+    "word": "Rist",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Benê-cil-li-ser-raxistinê",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 347,
+    "word": "Roava",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Berêvaran",
+        "example": "Palî roava vedigerine mal."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Palî roava vedigerine mal."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 348,
+    "word": "Rû girtin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Fedî-nekirin",
+        "example": "Rûyî min bi xwe digirê ku ez jê ra bêjim."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Rûyî min bi xwe digirê ku ez jê ra bêjim."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 349,
+    "word": "Rûçik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 350,
+    "word": "Rewiqî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tirsiyayî",
+        "example": "Ew bû rovî rewiqî."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Ew bû rovî rewiqî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 351,
+    "word": "Saz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Stran",
+        "example": "Kî kê ji me ra sazekî bikê?"
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Kî kê ji me ra sazekî bikê?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 352,
+    "word": "Sebî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji bona",
+        "example": "Sebî ku em lê vegerin, wê li me nihêrî."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Sebî ku em lê vegerin, wê li me nihêrî."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 353,
+    "word": "Sêfar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 354,
+    "word": "Seknetor",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 355,
+    "word": "Sekreton",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 356,
+    "word": "Seko",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Cihekî-bilind-li-ber-malê-bo-serrazanê",
+        "example": "Seko-yî gerimê vê sibê, ka em herine hindir."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Seko-yî gerimê vê sibê, ka em herine hindir."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 357,
+    "word": "Sêfk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 358,
+    "word": "Serçavneşûştî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 359,
+    "word": "Serqorî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hay-jê-bûn",
+        "example": "Bira serqorê te li wan hebê!"
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Bira serqorê te li wan hebê!"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 360,
+    "word": "Sibîg",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pencereya-herî-bilind-a-di-kadînê-da",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 361,
+    "word": "Sîbat",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 362,
+    "word": "Sifteh",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Herî pêşîn",
+        "example": "Em sifteh des bi avê bikin vexwin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em sifteh des bi avê bikin vexwin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 363,
+    "word": "Sindif",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 364,
+    "word": "Siwax kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 365,
+    "word": "Sixure",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xizmet",
+        "example": "Te sixurê xwe gî bi min dikirin."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te sixurê xwe gî bi min dikirin."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 366,
+    "word": "Sol",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pêlav",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 367,
+    "word": "Sonxî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 368,
+    "word": "Sû",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 369,
+    "word": "Sûfet",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Serûçav",
+        "example": "Te sûfetî xwe bigirta, wê wanî neba."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Te sûfetî xwe bigirta, wê wanî neba."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 370,
+    "word": "Şaboş kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 371,
+    "word": "Şan",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Semptom",
+        "example": "Şanê vê yekê hene."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Şanê vê yekê hene."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 372,
+    "word": "Şeliqîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 373,
+    "word": "Şelt",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Doşeg-mitêl-be'lîf-û-betanî",
+        "example": "Şeltê mê mezin in."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Şeltê mê mezin in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 374,
+    "word": "Şemşaq kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 375,
+    "word": "Şemşûn (Bihêzê derewîn)",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 376,
+    "word": "Şe'itandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Xerabkirin",
+        "example": "Me xanê xwe-yî kevn şe'itand."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me xanê xwe-yî kevn şe'itand."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 377,
+    "word": "Şeqepîlîn bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 378,
+    "word": "Şeqitîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 379,
+    "word": "Şerikandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi-ser-ra-derbasbûn",
+        "example": ""
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 380,
+    "word": "Şîrevaçkîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 381,
+    "word": "Şîre vekirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Bi dawî kirin",
+        "example": "Me hîn meselak şîre venekirê."
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Me hîn meselak şîre venekirê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 382,
+    "word": "Şirre vekirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 383,
+    "word": "Şikêr",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 384,
+    "word": "Şingir-şopî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 385,
+    "word": "Şorkirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Axivîn",
+        "example": "Wan li ser kê şor kir?"
+      }
+    ],
+    "category": "Lêker",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Wan li ser kê şor kir?"
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 386,
+    "word": "Takêş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 387,
+    "word": "Talî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dawî",
+        "example": "Talê vê meselê nat."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Talê vê meselê nat."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 388,
+    "word": "Tamik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 389,
+    "word": "Tamaşe",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dawet",
+        "example": "Tamaşa me hîro bû."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Tamaşa me hîro bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 390,
+    "word": "Tapî kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 391,
+    "word": "Taret kirin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 392,
+    "word": "Taximdar",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Hemtixûb",
+        "example": "Em taximdarê hev in."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Em taximdarê hev in."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 393,
+    "word": "Tecal (ji erebî \"decal\")",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": "Narîn tecaleke qîzikan e."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Narîn tecaleke qîzikan e."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 394,
+    "word": "Tel",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 395,
+    "word": "Telezar bûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 396,
+    "word": "Telpetoz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 397,
+    "word": "Temsî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 398,
+    "word": "Tentel",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 399,
+    "word": "Teqa",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Pencer",
+        "example": "Teqa me êvarîn vekirî ma."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Teqa me êvarîn vekirî ma."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 400,
+    "word": "Terebêz",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 401,
+    "word": "Terepaş",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ber-bi-paş-ve",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 402,
+    "word": "terikandin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dev-jê-berdan",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 403,
+    "word": "Terikîn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 404,
+    "word": "Teşk",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 405,
+    "word": "Tevleşbûn",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Destdirêjî",
+        "example": "Kesekî xerîb tevleşî wê bû."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Mê",
+    "examples": [
+      "Kesekî xerîb tevleşî wê bû."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 406,
+    "word": "Tewkelî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Dînok",
+        "example": "Lezgîn-î tewkelî ye."
+      }
+    ],
+    "category": "Rengdêr",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Lezgîn-î tewkelî ye."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 407,
+    "word": "Tez",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 408,
+    "word": "Tî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Biramêr",
+        "example": "Tî min bi min ra şorê nakê."
+      }
+    ],
+    "category": "Navdêr",
+    "phonetic": "",
+    "gender": "Nêr",
+    "examples": [
+      "Tî min bi min ra şorê nakê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 409,
+    "word": "Tiling",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ji-bo-keçikên-jêhatî-tê-bikaranîn",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 410,
+    "word": "Tim ketin",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 411,
+    "word": "Tingirfîstanî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 412,
+    "word": "Tirbê",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Gorê",
+        "example": "Tirbê wan li ber malê mê."
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [
+      "Tirbê wan li ber malê mê."
+    ],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 413,
+    "word": "Tirfîndik",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 414,
+    "word": "Tirlellî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Ev-divê-were-sereratkirin",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 415,
+    "word": "Tirp",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "Tivir",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 474,
+    "word": "zarî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "zarok",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
+  },
+  {
+    "id": 475,
+    "word": "sebî",
+    "lang": "ku-kb",
+    "translations": [
+      {
+        "lang": "ku",
+        "text": "ji bo",
+        "example": ""
+      }
+    ],
+    "category": "",
+    "phonetic": "",
+    "gender": "",
+    "examples": [],
+    "dialect": "Kobani"
   }
 ]

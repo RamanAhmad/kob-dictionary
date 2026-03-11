@@ -64,9 +64,9 @@ app.get('/api/word/:id', (req, res) => {
   res.json(entry);
 });
 
-// GET /api/words?lang=de&category=Verb&page=1&limit=20
+// GET /api/words?lang=ku-kb&category=Navdêr&page=1&limit=20
 app.get('/api/words', (req, res) => {
-  const { lang = 'de', category, page = 1, limit = 20 } = req.query;
+  const { lang = 'ku-kb', category, page = 1, limit = 20 } = req.query;
   let filtered = wordsData.filter(w => w.lang === lang);
   if (category) filtered = filtered.filter(w => w.category === category);
 
@@ -80,11 +80,13 @@ app.get('/api/words', (req, res) => {
 // GET /api/languages
 app.get('/api/languages', (req, res) => {
   const langs = [
-    { code: 'de', name: 'Deutsch', flag: '🇩🇪' },
-    { code: 'en', name: 'English', flag: '🇬🇧' },
-    { code: 'fr', name: 'Français', flag: '🇫🇷' },
-    { code: 'es', name: 'Español', flag: '🇪🇸' },
-    { code: 'tr', name: 'Türkçe', flag: '🇹🇷' }
+    { code: 'ku-kb', name: 'Kurmancî (Kobanî)', flag: '🟡' },
+    { code: 'ku',    name: 'Kurmancî (Standard)', flag: '🔴' },
+    { code: 'de',    name: 'Deutsch', flag: '🇩🇪' },
+    { code: 'en',    name: 'English', flag: '🇬🇧' },
+    { code: 'fr',    name: 'Français', flag: '🇫🇷' },
+    { code: 'es',    name: 'Español', flag: '🇪🇸' },
+    { code: 'tr',    name: 'Türkçe', flag: '🇹🇷' }
   ];
   res.json(langs);
 });
