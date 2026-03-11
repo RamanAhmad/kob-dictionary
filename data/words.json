@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "word": "Haus",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "house", "example": "The house is big." },
+      { "lang": "fr", "text": "maison", "example": "La maison est grande." },
+      { "lang": "es", "text": "casa", "example": "La casa es grande." },
+      { "lang": "tr", "text": "ev", "example": "Ev büyük." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/haʊs/",
+    "examples": ["Das Haus ist groß.", "Wir bauen ein Haus."]
+  },
+  {
+    "id": 2,
+    "word": "Liebe",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "love", "example": "Love is beautiful." },
+      { "lang": "fr", "text": "amour", "example": "L'amour est beau." },
+      { "lang": "es", "text": "amor", "example": "El amor es bello." },
+      { "lang": "tr", "text": "aşk", "example": "Aşk güzeldir." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/ˈliːbə/",
+    "examples": ["Die Liebe ist schön.", "Ich empfinde Liebe."]
+  },
+  {
+    "id": 3,
+    "word": "Wasser",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "water", "example": "I drink water." },
+      { "lang": "fr", "text": "eau", "example": "Je bois de l'eau." },
+      { "lang": "es", "text": "agua", "example": "Bebo agua." },
+      { "lang": "tr", "text": "su", "example": "Su içiyorum." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/ˈvasɐ/",
+    "examples": ["Das Wasser ist kalt.", "Wasser ist Leben."]
+  },
+  {
+    "id": 4,
+    "word": "laufen",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "to run", "example": "I run every day." },
+      { "lang": "fr", "text": "courir", "example": "Je cours chaque jour." },
+      { "lang": "es", "text": "correr", "example": "Corro cada día." },
+      { "lang": "tr", "text": "koşmak", "example": "Her gün koşuyorum." }
+    ],
+    "category": "Verb",
+    "phonetic": "/ˈlaʊfən/",
+    "examples": ["Er läuft schnell.", "Wir laufen im Park."]
+  },
+  {
+    "id": 5,
+    "word": "schön",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "beautiful", "example": "It is beautiful." },
+      { "lang": "fr", "text": "beau", "example": "C'est beau." },
+      { "lang": "es", "text": "hermoso", "example": "Es hermoso." },
+      { "lang": "tr", "text": "güzel", "example": "Çok güzel." }
+    ],
+    "category": "Adjektiv",
+    "phonetic": "/ʃøːn/",
+    "examples": ["Das ist schön.", "Ein schöner Tag."]
+  },
+  {
+    "id": 6,
+    "word": "Buch",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "book", "example": "I read a book." },
+      { "lang": "fr", "text": "livre", "example": "Je lis un livre." },
+      { "lang": "es", "text": "libro", "example": "Leo un libro." },
+      { "lang": "tr", "text": "kitap", "example": "Kitap okuyorum." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/buːx/",
+    "examples": ["Das Buch ist interessant.", "Ich lese ein Buch."]
+  },
+  {
+    "id": 7,
+    "word": "essen",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "to eat", "example": "We eat together." },
+      { "lang": "fr", "text": "manger", "example": "Nous mangeons ensemble." },
+      { "lang": "es", "text": "comer", "example": "Comemos juntos." },
+      { "lang": "tr", "text": "yemek", "example": "Birlikte yiyoruz." }
+    ],
+    "category": "Verb",
+    "phonetic": "/ˈɛsən/",
+    "examples": ["Wir essen zusammen.", "Ich esse gerne."]
+  },
+  {
+    "id": 8,
+    "word": "Freund",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "friend", "example": "He is my friend." },
+      { "lang": "fr", "text": "ami", "example": "Il est mon ami." },
+      { "lang": "es", "text": "amigo", "example": "Él es mi amigo." },
+      { "lang": "tr", "text": "arkadaş", "example": "O benim arkadaşım." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/fʁɔʏnt/",
+    "examples": ["Er ist mein Freund.", "Gute Freunde sind wertvoll."]
+  },
+  {
+    "id": 9,
+    "word": "Zeit",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "time", "example": "Time flies." },
+      { "lang": "fr", "text": "temps", "example": "Le temps passe vite." },
+      { "lang": "es", "text": "tiempo", "example": "El tiempo vuela." },
+      { "lang": "tr", "text": "zaman", "example": "Zaman uçuyor." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/tsaɪt/",
+    "examples": ["Die Zeit vergeht schnell.", "Keine Zeit zu verlieren."]
+  },
+  {
+    "id": 10,
+    "word": "groß",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "big / tall", "example": "It is very big." },
+      { "lang": "fr", "text": "grand", "example": "C'est très grand." },
+      { "lang": "es", "text": "grande", "example": "Es muy grande." },
+      { "lang": "tr", "text": "büyük", "example": "Çok büyük." }
+    ],
+    "category": "Adjektiv",
+    "phonetic": "/ɡʁoːs/",
+    "examples": ["Das ist groß.", "Ein großes Haus."]
+  },
+  {
+    "id": 11,
+    "word": "Sonne",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "sun", "example": "The sun is shining." },
+      { "lang": "fr", "text": "soleil", "example": "Le soleil brille." },
+      { "lang": "es", "text": "sol", "example": "El sol brilla." },
+      { "lang": "tr", "text": "güneş", "example": "Güneş parlıyor." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/ˈzɔnə/",
+    "examples": ["Die Sonne scheint.", "Wir sitzen in der Sonne."]
+  },
+  {
+    "id": 12,
+    "word": "sprechen",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "to speak", "example": "She speaks German." },
+      { "lang": "fr", "text": "parler", "example": "Elle parle allemand." },
+      { "lang": "es", "text": "hablar", "example": "Ella habla alemán." },
+      { "lang": "tr", "text": "konuşmak", "example": "O Almanca konuşuyor." }
+    ],
+    "category": "Verb",
+    "phonetic": "/ˈʃpʁɛçən/",
+    "examples": ["Sie sprechen Deutsch.", "Ich spreche langsam."]
+  },
+  {
+    "id": 13,
+    "word": "Musik",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "music", "example": "I love music." },
+      { "lang": "fr", "text": "musique", "example": "J'aime la musique." },
+      { "lang": "es", "text": "música", "example": "Amo la música." },
+      { "lang": "tr", "text": "müzik", "example": "Müziği seviyorum." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/muˈziːk/",
+    "examples": ["Musik macht glücklich.", "Ich höre Musik."]
+  },
+  {
+    "id": 14,
+    "word": "Kind",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "child", "example": "The child is happy." },
+      { "lang": "fr", "text": "enfant", "example": "L'enfant est heureux." },
+      { "lang": "es", "text": "niño", "example": "El niño está feliz." },
+      { "lang": "tr", "text": "çocuk", "example": "Çocuk mutlu." }
+    ],
+    "category": "Substantiv",
+    "phonetic": "/kɪnt/",
+    "examples": ["Das Kind lacht.", "Kinder spielen gern."]
+  },
+  {
+    "id": 15,
+    "word": "lernen",
+    "lang": "de",
+    "translations": [
+      { "lang": "en", "text": "to learn", "example": "I learn every day." },
+      { "lang": "fr", "text": "apprendre", "example": "J'apprends chaque jour." },
+      { "lang": "es", "text": "aprender", "example": "Aprendo cada día." },
+      { "lang": "tr", "text": "öğrenmek", "example": "Her gün öğreniyorum." }
+    ],
+    "category": "Verb",
+    "phonetic": "/ˈlɛʁnən/",
+    "examples": ["Wir lernen Deutsch.", "Lernen macht Spaß."]
+  }
+]

@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexikon — Mehrsprachiges Wörterbuch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+  <style>
+    /* ── Reset & Base ──────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink:      #1a1714;
+      --paper:    #f5f0e8;
+      --cream:    #ede7d8;
+      --gold:     #c9a84c;
+      --gold-lt:  #e8d5a0;
+      --rust:     #8b3a2a;
+      --sage:     #4a6741;
+      --muted:    #7a6f62;
+      --border:   #d4c9b5;
+      --shadow:   rgba(26,23,20,0.12);
+      --serif:    'Playfair Display', Georgia, serif;
+      --mono:     'IBM Plex Mono', monospace;
+      --body:     'Literata', Georgia, serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--body);
+      background: var(--paper);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ── Header ────────────────────────────────────────────────── */
+    header {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.4);
+    }
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      height: 64px;
+    }
+    .logo {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .logo span {
+      color: var(--paper);
+      font-weight: 400;
+      font-style: italic;
+    }
+    nav {
+      display: flex;
+      gap: 0.25rem;
+      margin-left: auto;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: rgba(245,240,232,0.65);
+      font-family: var(--body);
+      font-size: 0.85rem;
+      padding: 0.4rem 0.9rem;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: all 0.2s;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    nav button:hover, nav button.active {
+      background: rgba(201,168,76,0.15);
+      color: var(--gold);
+    }
+
+    /* ── Hero Search ───────────────────────────────────────────── */
+    .hero {
+      background: var(--ink);
+      padding: 3.5rem 2rem 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: 
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 39px,
+          rgba(201,168,76,0.06) 39px,
+          rgba(201,168,76,0.06) 40px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          transparent,
+          transparent 39px,
+          rgba(201,168,76,0.04) 39px,
+          rgba(201,168,76,0.04) 40px
+        );
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--paper);
+      text-align: center;
+      margin-bottom: 0.4rem;
+      font-weight: 400;
+    }
+    .hero-title em {
+      color: var(--gold);
+    }
+    .hero-sub {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      font-style: italic;
+    }
+    .search-wrap {
+      position: relative;
+      display: flex;
+      gap: 0.5rem;
+      align-items: stretch;
+    }
+    #searchInput {
+      flex: 1;
+      padding: 1rem 1.25rem;
+      font-family: var(--body);
+      font-size: 1.1rem;
+      background: var(--paper);
+      color: var(--ink);
+      border: 2px solid transparent;
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    #searchInput:focus {
+      border-color: var(--gold);
+    }
+    #searchInput::placeholder {
+      color: var(--muted);
+      font-style: italic;
+    }
+    .search-btn {
+      padding: 1rem 1.5rem;
+      background: var(--gold);
+      color: var(--ink);
+      border: none;
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      letter-spacing: 0.05em;
+      transition: background 0.2s, transform 0.1s;
+    }
+    .search-btn:hover { background: var(--gold-lt); }
+    .search-btn:active { transform: scale(0.98); }
+
+    /* Language filters */
+    .lang-filter {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      padding: 0.35rem 0.8rem;
+      background: rgba(245,240,232,0.08);
+      color: rgba(245,240,232,0.6);
+      border: 1px solid rgba(245,240,232,0.15);
+      border-radius: 20px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: var(--mono);
+    }
+    .lang-btn:hover, .lang-btn.active {
+      background: rgba(201,168,76,0.2);
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    /* ── Layout ────────────────────────────────────────────────── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+    .content-area { padding: 2rem 0 4rem; }
+
+    /* ── Pages ─────────────────────────────────────────────────── */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* ── Results ───────────────────────────────────────────────── */
+    #resultsCount {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+
+    /* ── Word Card ─────────────────────────────────────────────── */
+    .word-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      cursor: pointer;
+      transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .word-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--rust));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s;
+    }
+    .word-card:hover {
+      box-shadow: 0 8px 30px var(--shadow);
+      transform: translateY(-2px);
+      border-color: var(--gold-lt);
+    }
+    .word-card:hover::before { transform: scaleX(1); }
+
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .card-word {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .card-cat {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--rust);
+      background: rgba(139,58,42,0.08);
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+      white-space: nowrap;
+      margin-top: 0.4rem;
+    }
+    .card-phonetic {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .card-translations {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .card-translations li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+    .lang-tag {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      font-weight: 500;
+      padding: 0.1rem 0.4rem;
+      border-radius: 3px;
+      min-width: 2.2rem;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .lang-tag.de { background: #dce8f0; color: #1a4d6e; }
+    .lang-tag.en { background: #dff0e4; color: #1a5c30; }
+    .lang-tag.fr { background: #f0e4dc; color: #6e2d1a; }
+    .lang-tag.es { background: #f5ecd6; color: #7a4d00; }
+    .lang-tag.tr { background: #f0dce0; color: #6e1a26; }
+
+    .translation-text { color: var(--ink); }
+
+    .card-example {
+      margin-top: 0.9rem;
+      padding-top: 0.9rem;
+      border-top: 1px dashed var(--border);
+      font-style: italic;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .card-example::before { content: '"'; color: var(--gold); font-size: 1.2em; }
+    .card-example::after  { content: '"'; color: var(--gold); font-size: 1.2em; }
+
+    /* ── Empty / Loading ───────────────────────────────────────── */
+    .state-msg {
+      text-align: center;
+      padding: 4rem 2rem;
+      color: var(--muted);
+    }
+    .state-msg .icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      display: block;
+      opacity: 0.5;
+    }
+    .state-msg h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ── Word Detail Modal ─────────────────────────────────────── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(26,23,20,0.65);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      animation: fadeIn 0.2s ease;
+    }
+    .modal-overlay.open { display: flex; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .modal {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 2.5rem;
+      position: relative;
+      animation: slideUp 0.25s ease;
+    }
+    @keyframes slideUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to   { transform: translateY(0);    opacity: 1; }
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem; right: 1rem;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+      color: var(--ink);
+    }
+    .modal-close:hover { background: var(--border); }
+
+    .modal-word {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+    .modal-meta {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .modal-phonetic {
+      font-family: var(--mono);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .section-title {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-translations {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .modal-trans-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .modal-trans-word {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    .modal-trans-example {
+      font-style: italic;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+    .modal-examples {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .modal-examples li {
+      padding-left: 1rem;
+      border-left: 2px solid var(--gold);
+      font-style: italic;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* ── Browse Page ───────────────────────────────────────────── */
+    .browse-controls {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .select-wrap {
+      position: relative;
+    }
+    .select-wrap select {
+      appearance: none;
+      padding: 0.5rem 2rem 0.5rem 0.9rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--body);
+      font-size: 0.9rem;
+      color: var(--ink);
+      cursor: pointer;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .select-wrap select:focus { border-color: var(--gold); }
+    .select-wrap::after {
+      content: '▾';
+      position: absolute;
+      right: 0.65rem;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
+
+    /* ── Alphabet Index ─────────────────────────────────────────── */
+    .alphabet-bar {
+      display: flex;
+      gap: 0.15rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .alpha-btn {
+      padding: 0.3rem 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.15s;
+      color: var(--ink);
+      min-width: 2rem;
+      text-align: center;
+    }
+    .alpha-btn:hover, .alpha-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+
+    /* ── Add Word Page ──────────────────────────────────────────── */
+    .form-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      max-width: 680px;
+    }
+    .form-title {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+    }
+    .form-desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1.25rem;
+    }
+    .form-group label {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 0.65rem 0.9rem;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--body);
+      font-size: 0.95rem;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+
+    .trans-block {
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 0.75rem;
+      background: var(--paper);
+    }
+    .trans-block-title {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .btn-primary {
+      padding: 0.75rem 2rem;
+      background: var(--gold);
+      color: var(--ink);
+      border: none;
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      letter-spacing: 0.05em;
+      transition: background 0.2s;
+    }
+    .btn-primary:hover { background: var(--gold-lt); }
+    .btn-secondary {
+      padding: 0.75rem 1.5rem;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--ink); color: var(--ink); }
+    .form-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
+
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--sage);
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s;
+      z-index: 300;
+    }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    /* ── Stats Page ─────────────────────────────────────────────── */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .stat-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 3rem;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .stat-label {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* ── Pagination ─────────────────────────────────────────────── */
+    .pagination {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-top: 2.5rem;
+    }
+    .page-btn {
+      padding: 0.4rem 0.85rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      color: var(--ink);
+    }
+    .page-btn:hover, .page-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+    .page-btn:disabled { opacity: 0.35; cursor: default; }
+
+    /* ── Responsive ─────────────────────────────────────────────── */
+    @media (max-width: 640px) {
+      .header-inner { gap: 0.75rem; }
+      .logo { font-size: 1.2rem; }
+      nav button { padding: 0.35rem 0.6rem; font-size: 0.75rem; }
+      .hero { padding: 2rem 1rem 1.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .modal { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo" onclick="showPage('search')">Lex<span>ikon</span></a>
+    <nav>
+      <button class="active" onclick="showPage('search')">Suche</button>
+      <button onclick="showPage('browse')">Durchsuchen</button>
+      <button onclick="showPage('add')">+ Hinzufügen</button>
+      <button onclick="showPage('stats')">Statistiken</button>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SEARCH -->
+<section class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">Mehrsprachiges <em>Wörterbuch</em></h1>
+    <p class="hero-sub">Suche in Deutsch, Englisch, Französisch, Spanisch und Türkisch</p>
+    <div class="search-wrap">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Suche nach einem Wort …"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button class="search-btn" onclick="doSearch()">SUCHEN</button>
+    </div>
+    <div class="lang-filter" id="langFilter"></div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="container content-area">
+
+  <!-- SEARCH PAGE -->
+  <div class="page active" id="page-search">
+    <div id="resultsCount"></div>
+    <div id="resultsGrid" class="results-grid"></div>
+    <div id="searchState" class="state-msg">
+      <span class="icon">📖</span>
+      <h3>Beginne mit der Suche</h3>
+      <p>Gib ein Wort oben ein, um Übersetzungen zu finden.</p>
+    </div>
+  </div>
+
+  <!-- BROWSE PAGE -->
+  <div class="page" id="page-browse">
+    <div class="browse-controls">
+      <div class="select-wrap">
+        <select id="browseCategory" onchange="loadBrowse()">
+          <option value="">Alle Kategorien</option>
+        </select>
+      </div>
+      <div style="margin-left:auto; font-family:var(--mono); font-size:0.8rem; color:var(--muted);" id="browseInfo"></div>
+    </div>
+    <div class="alphabet-bar" id="alphabetBar"></div>
+    <div id="browseGrid" class="results-grid"></div>
+    <div id="browsePagination" class="pagination"></div>
+  </div>
+
+  <!-- ADD WORD PAGE -->
+  <div class="page" id="page-add">
+    <div class="form-card">
+      <h2 class="form-title">Neues Wort hinzufügen</h2>
+      <p class="form-desc">Ergänze das Wörterbuch mit neuen Einträgen.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Wort *</label>
+          <input type="text" id="fWord" placeholder="z.B. Haus" />
+        </div>
+        <div class="form-group">
+          <label>Sprache *</label>
+          <select id="fLang">
+            <option value="de">🇩🇪 Deutsch</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="es">🇪🇸 Español</option>
+            <option value="tr">🇹🇷 Türkçe</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Kategorie</label>
+          <select id="fCat">
+            <option value="">– wählen –</option>
+            <option>Substantiv</option>
+            <option>Verb</option>
+            <option>Adjektiv</option>
+            <option>Adverb</option>
+            <option>Präposition</option>
+            <option>Konjunktion</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Lautschrift (IPA)</label>
+          <input type="text" id="fPhonetic" placeholder="z.B. /haʊs/" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Beispielsätze (ein Satz pro Zeile)</label>
+        <textarea id="fExamples" placeholder="Das Haus ist groß.&#10;Wir bauen ein Haus."></textarea>
+      </div>
+
+      <div class="section-title" style="margin-top:1.5rem">Übersetzungen</div>
+
+      <div id="transFields"></div>
+
+      <div class="form-actions">
+        <button class="btn-primary" onclick="submitWord()">Wort speichern</button>
+        <button class="btn-secondary" onclick="resetForm()">Zurücksetzen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS PAGE -->
+  <div class="page" id="page-stats">
+    <h2 style="font-family:var(--serif);font-weight:400;margin-bottom:2rem;">Wörterbuch Statistiken</h2>
+    <div id="statsGrid" class="stats-grid"></div>
+    <div id="statsByCat"></div>
+  </div>
+
+</main>
+
+<!-- WORD DETAIL MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modalContent">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ─── State ─────────────────────────────────────────────────────────────────
+const state = {
+  activeLang: 'de',
+  searchQuery: '',
+  browsePage: 1,
+  browseCategory: '',
+  browseLetter: '',
+  languages: []
+};
+
+// ─── Init ──────────────────────────────────────────────────────────────────
+async function init() {
+  await loadLanguages();
+  buildLangFilter();
+  buildAlphabet();
+  buildTransFields();
+  await loadCategories();
+  await loadBrowse();
+  await loadStats();
+
+  const input = document.getElementById('searchInput');
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
+  input.addEventListener('input', debounce(doSearch, 350));
+}
+
+// ─── Languages ─────────────────────────────────────────────────────────────
+async function loadLanguages() {
+  try {
+    const res = await fetch('/api/languages');
+    state.languages = await res.json();
+  } catch { state.languages = []; }
+}
+
+function buildLangFilter() {
+  const bar = document.getElementById('langFilter');
+  const allBtn = `<button class="lang-btn active" data-lang="" onclick="setLang(this,'')">Alle</button>`;
+  const btns = state.languages.map(l =>
+    `<button class="lang-btn" data-lang="${l.code}" onclick="setLang(this,'${l.code}')">${l.flag} ${l.name}</button>`
+  ).join('');
+  bar.innerHTML = allBtn + btns;
+}
+
+function setLang(btn, lang) {
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  state.activeLang = lang || 'de';
+  doSearch();
+}
+
+// ─── Search ────────────────────────────────────────────────────────────────
+let searchTimer;
+function debounce(fn, ms) { return (...args) => { clearTimeout(searchTimer); searchTimer = setTimeout(() => fn(...args), ms); }; }
+
+async function doSearch() {
+  const q = document.getElementById('searchInput').value.trim();
+  state.searchQuery = q;
+  if (!q) {
+    document.getElementById('resultsGrid').innerHTML = '';
+    document.getElementById('resultsCount').textContent = '';
+    document.getElementById('searchState').style.display = 'block';
+    return;
+  }
+  document.getElementById('searchState').style.display = 'none';
+  try {
+    const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&lang=${state.activeLang}`);
+    const words = await res.json();
+    renderResults(words);
+  } catch { showToast('Fehler bei der Suche'); }
+}
+
+function renderResults(words) {
+  const grid = document.getElementById('resultsGrid');
+  const count = document.getElementById('resultsCount');
+  count.textContent = `${words.length} Ergebnis${words.length !== 1 ? 'se' : ''} gefunden`;
+  if (!words.length) {
+    grid.innerHTML = '<div class="state-msg" style="grid-column:1/-1"><span class="icon">🔍</span><h3>Keine Ergebnisse</h3><p>Versuche einen anderen Begriff.</p></div>';
+    return;
+  }
+  grid.innerHTML = words.map(renderCard).join('');
+}
+
+function renderCard(w) {
+  const transHtml = w.translations.slice(0, 4).map(t =>
+    `<li><span class="lang-tag ${t.lang}">${t.lang.toUpperCase()}</span><span class="translation-text">${t.text}</span></li>`
+  ).join('');
+  const example = w.translations[0]?.example || (w.examples?.[0] || '');
+  return `
+    <div class="word-card" onclick="openWord(${w.id})">
+      <div class="card-head">
+        <div>
+          <div class="card-word">${w.word}</div>
+          ${w.phonetic ? `<div class="card-phonetic">${w.phonetic}</div>` : ''}
+        </div>
+        ${w.category ? `<span class="card-cat">${w.category}</span>` : ''}
+      </div>
+      <ul class="card-translations">${transHtml}</ul>
+      ${example ? `<div class="card-example">${example}</div>` : ''}
+    </div>`;
+}
+
+// ─── Browse ────────────────────────────────────────────────────────────────
+async function loadBrowse() {
+  const cat = document.getElementById('browseCategory')?.value || '';
+  state.browseCategory = cat;
+  try {
+    let url = `/api/words?lang=de&page=${state.browsePage}&limit=18`;
+    if (cat) url += `&category=${encodeURIComponent(cat)}`;
+    const res = await fetch(url);
+    const data = await res.json();
+    let words = data.words;
+    if (state.browseLetter) {
+      words = words.filter(w => w.word[0].toLowerCase() === state.browseLetter.toLowerCase());
+    }
+    document.getElementById('browseInfo').textContent = `${data.total} Wörter gesamt`;
+    document.getElementById('browseGrid').innerHTML = words.map(renderCard).join('') ||
+      '<div class="state-msg" style="grid-column:1/-1"><span class="icon">📂</span><h3>Keine Wörter gefunden</h3></div>';
+    renderPagination(data.total, 18);
+  } catch { console.error('Browse error'); }
+}
+
+function renderPagination(total, limit) {
+  const pages = Math.ceil(total / limit);
+  const pg = document.getElementById('browsePagination');
+  if (pages <= 1) { pg.innerHTML = ''; return; }
+  let html = `<button class="page-btn" onclick="goPage(${state.browsePage-1})" ${state.browsePage===1?'disabled':''}>←</button>`;
+  for (let i = 1; i <= pages; i++) {
+    html += `<button class="page-btn ${i===state.browsePage?'active':''}" onclick="goPage(${i})">${i}</button>`;
+  }
+  html += `<button class="page-btn" onclick="goPage(${state.browsePage+1})" ${state.browsePage===pages?'disabled':''}>→</button>`;
+  pg.innerHTML = html;
+}
+
+function goPage(p) { state.browsePage = p; loadBrowse(); }
+
+function buildAlphabet() {
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ'.split('');
+  const bar = document.getElementById('alphabetBar');
+  bar.innerHTML = `<button class="alpha-btn active" onclick="filterLetter(this,'')">Alle</button>` +
+    letters.map(l => `<button class="alpha-btn" onclick="filterLetter(this,'${l}')">${l}</button>`).join('');
+}
+
+function filterLetter(btn, letter) {
+  document.querySelectorAll('.alpha-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  state.browseLetter = letter;
+  state.browsePage = 1;
+  loadBrowse();
+}
+
+async function loadCategories() {
+  try {
+    const res = await fetch('/api/categories');
+    const cats = await res.json();
+    const sel = document.getElementById('browseCategory');
+    if (sel) cats.forEach(c => sel.innerHTML += `<option value="${c}">${c}</option>`);
+  } catch {}
+}
+
+// ─── Word Modal ────────────────────────────────────────────────────────────
+async function openWord(id) {
+  try {
+    const res = await fetch(`/api/word/${id}`);
+    const w = await res.json();
+    const transHtml = w.translations.map(t => `
+      <li class="modal-trans-item">
+        <span class="lang-tag ${t.lang}">${t.lang.toUpperCase()}</span>
+        <div>
+          <div class="modal-trans-word">${t.text}</div>
+          ${t.example ? `<div class="modal-trans-example">${t.example}</div>` : ''}
+        </div>
+      </li>`).join('');
+    const examplesHtml = (w.examples||[]).length
+      ? `<div class="section-title" style="margin-top:1.5rem">Beispielsätze</div>
+         <ul class="modal-examples">${w.examples.map(e => `<li>${e}</li>`).join('')}</ul>`
+      : '';
+    document.getElementById('modalBody').innerHTML = `
+      <div class="modal-word">${w.word}</div>
+      <div class="modal-meta">
+        ${w.phonetic ? `<span class="modal-phonetic">${w.phonetic}</span>` : ''}
+        ${w.category ? `<span class="card-cat">${w.category}</span>` : ''}
+        <span class="lang-tag ${w.lang}">${w.lang.toUpperCase()}</span>
+      </div>
+      <div class="section-title">Übersetzungen</div>
+      <ul class="modal-translations">${transHtml}</ul>
+      ${examplesHtml}
+    `;
+    document.getElementById('modalOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  } catch { showToast('Wort konnte nicht geladen werden'); }
+}
+
+function closeModal(e) {
+  if (e && e.target !== document.getElementById('modalOverlay') && !e.target.classList.contains('modal-close')) return;
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal({}); });
+
+// ─── Add Word ──────────────────────────────────────────────────────────────
+const TRANS_LANGS = [
+  { code:'en', label:'🇬🇧 English' },
+  { code:'fr', label:'🇫🇷 Français' },
+  { code:'es', label:'🇪🇸 Español' },
+  { code:'tr', label:'🇹🇷 Türkçe' }
+];
+
+function buildTransFields() {
+  const container = document.getElementById('transFields');
+  container.innerHTML = TRANS_LANGS.map(l => `
+    <div class="trans-block">
+      <div class="trans-block-title">${l.label}</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Übersetzung</label>
+          <input type="text" id="trans_${l.code}" placeholder="Übersetzung auf ${l.label.split(' ')[1]}" />
+        </div>
+        <div class="form-group">
+          <label>Beispielsatz</label>
+          <input type="text" id="ex_${l.code}" placeholder="Beispiel …" />
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+async function submitWord() {
+  const word = document.getElementById('fWord').value.trim();
+  const lang = document.getElementById('fLang').value;
+  const category = document.getElementById('fCat').value;
+  const phonetic = document.getElementById('fPhonetic').value.trim();
+  const examplesRaw = document.getElementById('fExamples').value.trim();
+  const examples = examplesRaw ? examplesRaw.split('\n').map(s => s.trim()).filter(Boolean) : [];
+
+  if (!word) { showToast('Bitte ein Wort eingeben'); return; }
+
+  const translations = TRANS_LANGS.map(l => ({
+    lang: l.code,
+    text: document.getElementById(`trans_${l.code}`).value.trim(),
+    example: document.getElementById(`ex_${l.code}`).value.trim()
+  })).filter(t => t.text);
+
+  if (!translations.length) { showToast('Mindestens eine Übersetzung erforderlich'); return; }
+
+  try {
+    const res = await fetch('/api/words', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ word, lang, category, phonetic, examples, translations })
+    });
+    if (res.ok) {
+      showToast('✓ Wort erfolgreich gespeichert!');
+      resetForm();
+      await loadStats();
+    } else {
+      showToast('Fehler beim Speichern');
+    }
+  } catch { showToast('Server nicht erreichbar'); }
+}
+
+function resetForm() {
+  document.getElementById('fWord').value = '';
+  document.getElementById('fPhonetic').value = '';
+  document.getElementById('fExamples').value = '';
+  TRANS_LANGS.forEach(l => {
+    document.getElementById(`trans_${l.code}`).value = '';
+    document.getElementById(`ex_${l.code}`).value = '';
+  });
+}
+
+// ─── Stats ─────────────────────────────────────────────────────────────────
+async function loadStats() {
+  try {
+    const res = await fetch('/api/stats');
+    const data = await res.json();
+    const langNames = { de:'Deutsch', en:'English', fr:'Français', es:'Español', tr:'Türkçe' };
+    const langFlags = { de:'🇩🇪', en:'🇬🇧', fr:'🇫🇷', es:'🇪🇸', tr:'🇹🇷' };
+
+    document.getElementById('statsGrid').innerHTML = `
+      <div class="stat-card">
+        <div class="stat-num">${data.total}</div>
+        <div class="stat-label">Einträge gesamt</div>
+      </div>
+      ${Object.entries(data.byLang||{}).map(([l,n]) => `
+        <div class="stat-card">
+          <div class="stat-num">${n}</div>
+          <div class="stat-label">${langFlags[l]||''} ${langNames[l]||l}</div>
+        </div>`).join('')}
+    `;
+    document.getElementById('statsByCat').innerHTML = `
+      <div class="section-title">Nach Kategorie</div>
+      <div class="stats-grid">
+        ${Object.entries(data.byCategory||{}).map(([c,n]) => `
+          <div class="stat-card">
+            <div class="stat-num" style="font-size:2rem">${n}</div>
+            <div class="stat-label">${c}</div>
+          </div>`).join('')}
+      </div>`;
+  } catch {}
+}
+
+// ─── Navigation ────────────────────────────────────────────────────────────
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(`page-${name}`).classList.add('active');
+  document.querySelectorAll('nav button').forEach((b, i) => {
+    const pages = ['search','browse','add','stats'];
+    b.classList.toggle('active', pages[i] === name);
+  });
+  if (name === 'browse') loadBrowse();
+  if (name === 'stats')  loadStats();
+}
+
+// ─── Toast ─────────────────────────────────────────────────────────────────
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ─── Start ─────────────────────────────────────────────────────────────────
+init();
+</script>
+</body>
+</html>
