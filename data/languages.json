@@ -1,0 +1,8 @@
+[
+  { "code": "ku-kb", "name": "Kurmancî (Kobanî)", "flag": "🟡", "dir": "ltr", "builtin": true },
+  { "code": "ku",    "name": "Kurmancî (Standard)", "flag": "🔴", "dir": "ltr", "builtin": true },
+  { "code": "ar",    "name": "Erebî (عربي)", "flag": "🟢", "dir": "rtl", "builtin": false },
+  { "code": "de",    "name": "Deutsch", "flag": "🇩🇪", "dir": "ltr", "builtin": false },
+  { "code": "en",    "name": "English", "flag": "🇬🇧", "dir": "ltr", "builtin": false },
+  { "code": "tr",    "name": "Türkçe",  "flag": "🇹🇷", "dir": "ltr", "builtin": false }
+]

@@ -1,313 +1,212 @@
 <!DOCTYPE html>
 <html lang="ku" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ferheng — Kurdî Kobanî / Kurmancî</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --ink:      #1a1714;
-      --paper:    #f7f3ec;
-      --cream:    #ede7d8;
-      --gold:     #c9860a;
-      --gold-lt:  #e8c070;
-      --red:      #a02020;
-      --green:    #2a6e3f;
-      --muted:    #7a6f62;
-      --border:   #d4c9b5;
-      --shadow:   rgba(26,23,20,0.12);
-      --serif:    'Playfair Display', Georgia, serif;
-      --mono:     'IBM Plex Mono', monospace;
-      --body:     'Literata', Georgia, serif;
-    }
-    html { scroll-behavior: smooth; }
-    body { font-family: var(--body); background: var(--paper); color: var(--ink); min-height: 100vh; line-height: 1.6; }
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Ferheng — Kurdî Kobanî</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1a1714;--paper:#f7f3ec;--cream:#ede7d8;
+  --gold:#c9860a;--gold-lt:#e8c070;--gold-bg:rgba(201,134,10,0.08);
+  --red:#a02020;--green:#2a6e3f;--blue:#1a4d8a;
+  --muted:#7a6f62;--border:#d4c9b5;--shadow:rgba(26,23,20,0.12);
+  --serif:'Playfair Display',Georgia,serif;
+  --mono:'IBM Plex Mono',monospace;
+  --body:'Literata',Georgia,serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);min-height:100vh;line-height:1.6}
 
-    /* ── HEADER ── */
-    header {
-      background: var(--ink);
-      color: var(--paper);
-      position: sticky; top: 0; z-index: 100;
-      box-shadow: 0 2px 20px rgba(0,0,0,0.4);
-    }
-    .header-inner {
-      max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
-      display: flex; align-items: center; gap: 1.5rem; height: 60px;
-    }
-    .logo {
-      font-family: var(--serif); font-size: 1.45rem; font-weight: 700;
-      color: var(--gold); text-decoration: none; white-space: nowrap; flex-shrink: 0;
-    }
-    .logo span { color: var(--paper); font-weight: 400; font-style: italic; }
-    nav { display: flex; gap: 0.15rem; margin-left: auto; }
-    nav button {
-      background: none; border: none; color: rgba(245,240,232,0.6);
-      font-family: var(--mono); font-size: 0.78rem; padding: 0.4rem 0.8rem;
-      cursor: pointer; border-radius: 4px; transition: all 0.2s;
-      letter-spacing: 0.04em; text-transform: uppercase;
-    }
-    nav button:hover, nav button.active { background: rgba(201,134,10,0.18); color: var(--gold); }
+/* ── HEADER ── */
+header{background:var(--ink);position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.4)}
+.header-inner{max-width:1280px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;gap:1rem;height:58px}
+.logo{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--gold);text-decoration:none;white-space:nowrap;flex-shrink:0}
+.logo span{color:var(--paper);font-weight:400;font-style:italic}
+nav{display:flex;gap:.1rem;margin-left:auto}
+nav button{background:none;border:none;color:rgba(245,240,232,.6);font-family:var(--mono);font-size:.75rem;padding:.38rem .75rem;cursor:pointer;border-radius:4px;transition:all .2s;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--gold)}
+.gh-status{display:flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.7rem;padding:.25rem .6rem;border-radius:4px;margin-left:.5rem;flex-shrink:0}
+.gh-status.ok{background:rgba(42,110,63,.2);color:#5cb878}
+.gh-status.warn{background:rgba(201,134,10,.15);color:var(--gold)}
 
-    /* ── HERO ── */
-    .hero {
-      background: var(--ink); padding: 3rem 1.5rem 2rem;
-      position: relative; overflow: hidden;
-    }
-    .hero::before {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background:
-        repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(201,134,10,0.05) 40px),
-        repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(201,134,10,0.03) 40px);
-    }
-    /* Kurdish decorative band */
-    .hero::after {
-      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px;
-      background: linear-gradient(90deg, var(--red) 33%, var(--gold) 33% 66%, var(--green) 66%);
-    }
-    .hero-inner { max-width: 700px; margin: 0 auto; position: relative; }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: rgba(201,134,10,0.12); border: 1px solid rgba(201,134,10,0.3);
-      color: var(--gold-lt); padding: 0.3rem 0.9rem; border-radius: 20px;
-      font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em;
-      text-transform: uppercase; margin-bottom: 1rem;
-    }
-    .hero-title {
-      font-family: var(--serif); font-size: clamp(1.7rem, 4vw, 2.6rem);
-      color: var(--paper); text-align: center; margin-bottom: 0.3rem; font-weight: 400;
-    }
-    .hero-title em { color: var(--gold); font-style: italic; }
-    .hero-sub { text-align: center; color: rgba(245,240,232,0.45); margin-bottom: 1.8rem; font-size: 0.9rem; }
-    .search-wrap { position: relative; display: flex; gap: 0.5rem; align-items: stretch; }
-    #searchInput {
-      flex: 1; padding: 0.9rem 1.2rem; font-family: var(--body); font-size: 1.05rem;
-      background: var(--paper); color: var(--ink); border: 2px solid transparent;
-      border-radius: 6px; outline: none; transition: border-color 0.2s;
-    }
-    #searchInput:focus { border-color: var(--gold); }
-    #searchInput::placeholder { color: var(--muted); font-style: italic; }
-    .search-btn {
-      padding: 0.9rem 1.4rem; background: var(--gold); color: #fff; border: none;
-      border-radius: 6px; font-family: var(--mono); font-size: 0.85rem; font-weight: 500;
-      cursor: pointer; letter-spacing: 0.06em; transition: background 0.2s, transform 0.1s;
-    }
-    .search-btn:hover { background: #b87608; }
-    .search-btn:active { transform: scale(0.98); }
+/* ── HERO ── */
+.hero{background:var(--ink);padding:2.5rem 1.5rem 1.75rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(201,134,10,.04) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(201,134,10,.03) 40px);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--red) 33%,var(--gold) 33% 66%,var(--green) 66%)}
+.hero-inner{max-width:680px;margin:0 auto;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(201,134,10,.1);border:1px solid rgba(201,134,10,.25);color:var(--gold-lt);padding:.25rem .85rem;border-radius:20px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.85rem}
+.hero-title{font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.5rem);color:var(--paper);text-align:center;margin-bottom:.3rem;font-weight:400}
+.hero-title em{color:var(--gold)}
+.hero-sub{text-align:center;color:rgba(245,240,232,.4);margin-bottom:1.6rem;font-size:.88rem}
+.search-wrap{display:flex;gap:.45rem}
+#searchInput{flex:1;padding:.85rem 1.1rem;font-family:var(--body);font-size:1rem;background:var(--paper);color:var(--ink);border:2px solid transparent;border-radius:6px;outline:none;transition:border-color .2s}
+#searchInput:focus{border-color:var(--gold)}
+#searchInput::placeholder{color:var(--muted);font-style:italic}
+.search-btn{padding:.85rem 1.3rem;background:var(--gold);color:#fff;border:none;border-radius:6px;font-family:var(--mono);font-size:.82rem;font-weight:500;cursor:pointer;letter-spacing:.06em;transition:background .2s}
+.search-btn:hover{background:#b87608}
+.lang-chips{display:flex;gap:.35rem;justify-content:center;margin-top:.9rem;flex-wrap:wrap}
+.lang-chip{padding:.25rem .7rem;background:rgba(245,240,232,.07);color:rgba(245,240,232,.55);border:1px solid rgba(245,240,232,.12);border-radius:20px;font-size:.75rem;cursor:pointer;transition:all .2s;font-family:var(--mono)}
+.lang-chip:hover,.lang-chip.active{background:rgba(201,134,10,.2);color:var(--gold);border-color:rgba(201,134,10,.45)}
 
-    /* Lang filter chips */
-    .lang-filter { display: flex; gap: 0.4rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap; }
-    .lang-btn {
-      padding: 0.3rem 0.75rem; background: rgba(245,240,232,0.07);
-      color: rgba(245,240,232,0.55); border: 1px solid rgba(245,240,232,0.13);
-      border-radius: 20px; font-size: 0.78rem; cursor: pointer; transition: all 0.2s;
-      font-family: var(--mono);
-    }
-    .lang-btn:hover, .lang-btn.active {
-      background: rgba(201,134,10,0.2); color: var(--gold); border-color: rgba(201,134,10,0.5);
-    }
+/* ── LAYOUT ── */
+.container{max-width:1280px;margin:0 auto;padding:0 1.5rem}
+.content-area{padding:1.75rem 0 4rem}
+.page{display:none}.page.active{display:block}
 
-    /* ── LAYOUT ── */
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-    .content-area { padding: 2rem 0 4rem; }
-    .page { display: none; }
-    .page.active { display: block; }
+/* ── RESULTS ── */
+#resultsCount{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin-bottom:1.25rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.results-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1rem}
 
-    /* ── RESULTS COUNT ── */
-    #resultsCount {
-      font-family: var(--mono); font-size: 0.78rem; color: var(--muted);
-      margin-bottom: 1.5rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--border);
-    }
-    .results-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem; }
+/* ── WORD CARD ── */
+.word-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1.25rem;cursor:pointer;transition:box-shadow .2s,transform .2s,border-color .2s;position:relative;overflow:hidden}
+.word-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--red) 33%,var(--gold) 33% 66%,var(--green) 66%);transform:scaleX(0);transform-origin:left;transition:transform .28s}
+.word-card:hover{box-shadow:0 6px 22px var(--shadow);transform:translateY(-2px);border-color:var(--gold-lt)}
+.word-card:hover::before{transform:scaleX(1)}
+.edit-card-btn{position:absolute;top:.55rem;right:.55rem;background:var(--cream);border:1px solid var(--border);border-radius:5px;padding:.18rem .38rem;font-size:.72rem;cursor:pointer;opacity:0;transition:opacity .15s;line-height:1;z-index:2}
+.word-card:hover .edit-card-btn{opacity:1}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem;margin-bottom:.55rem}
+.card-word{font-family:var(--serif);font-size:1.45rem;color:var(--ink);line-height:1.2}
+.card-badges{display:flex;flex-direction:column;align-items:flex-end;gap:.2rem;flex-shrink:0;margin-top:.25rem}
+.badge{font-family:var(--mono);font-size:.63rem;padding:.12rem .4rem;border-radius:3px;white-space:nowrap}
+.badge-pos{background:rgba(160,32,32,.07);color:var(--red)}
+.badge-gender{background:rgba(26,77,138,.07);color:var(--blue)}
+.badge-dial{background:rgba(42,110,63,.07);color:var(--green)}
+.card-phonetic{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-bottom:.55rem}
+.card-translations{list-style:none;display:flex;flex-direction:column;gap:.28rem}
+.card-translations li{display:flex;align-items:center;gap:.45rem;font-size:.86rem}
+.lang-tag{font-family:var(--mono);font-size:.62rem;font-weight:500;padding:.08rem .35rem;border-radius:3px;min-width:2.6rem;text-align:center;flex-shrink:0}
+.lt-ku-kb{background:#fef3d0;color:#7a4800}
+.lt-ku{background:#fee;color:#800}
+.lt-ar{background:#e8f5e9;color:#1a5c2a}
+.lt-de{background:#dce8f0;color:#1a4d6e}
+.lt-en{background:#dff0e4;color:#1a5c30}
+.lt-fr{background:#f0e4dc;color:#6e2d1a}
+.lt-es{background:#f5ecd6;color:#7a4d00}
+.lt-tr{background:#f0dce0;color:#6e1a26}
+.lt-default{background:#ede7d8;color:#5a4f42}
+.card-example{margin-top:.75rem;padding-top:.75rem;border-top:1px dashed var(--border);font-style:italic;font-size:.81rem;color:var(--muted);line-height:1.45}
+.state-msg{text-align:center;padding:3.5rem 2rem;color:var(--muted)}
+.state-msg .icon{font-size:2.6rem;margin-bottom:.9rem;display:block;opacity:.4}
+.state-msg h3{font-family:var(--serif);font-weight:400;margin-bottom:.35rem}
 
-    /* ── WORD CARD ── */
-    .word-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 8px;
-      padding: 1.35rem; cursor: pointer; transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
-      position: relative; overflow: hidden;
-    }
-    .word-card::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, var(--red) 33%, var(--gold) 33% 66%, var(--green) 66%);
-      transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
-    }
-    .word-card:hover { box-shadow: 0 6px 24px var(--shadow); transform: translateY(-2px); border-color: var(--gold-lt); }
-    .word-card:hover::before { transform: scaleX(1); }
-    .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.6rem; }
-    .card-word { font-family: var(--serif); font-size: 1.5rem; color: var(--ink); line-height: 1.2; }
-    .card-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 0.25rem; flex-shrink: 0; margin-top: 0.3rem; }
-    .card-cat {
-      font-family: var(--mono); font-size: 0.68rem; color: var(--red);
-      background: rgba(160,32,32,0.07); padding: 0.15rem 0.45rem; border-radius: 3px; white-space: nowrap;
-    }
-    .card-gender {
-      font-family: var(--mono); font-size: 0.65rem; color: var(--muted);
-      background: var(--cream); padding: 0.1rem 0.4rem; border-radius: 3px;
-    }
-    .card-dialect {
-      font-family: var(--mono); font-size: 0.65rem; color: var(--green);
-      background: rgba(42,110,63,0.08); padding: 0.1rem 0.4rem; border-radius: 3px;
-    }
-    .card-translations { list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
-    .card-translations li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.88rem; }
-    .lang-tag {
-      font-family: var(--mono); font-size: 0.66rem; font-weight: 500;
-      padding: 0.1rem 0.38rem; border-radius: 3px; min-width: 2.8rem; text-align: center; flex-shrink: 0;
-    }
-    .lang-tag.ku-kb { background: #fef3d0; color: #7a4800; }
-    .lang-tag.ku    { background: #fee; color: #800; }
-    .lang-tag.de    { background: #dce8f0; color: #1a4d6e; }
-    .lang-tag.en    { background: #dff0e4; color: #1a5c30; }
-    .lang-tag.fr    { background: #f0e4dc; color: #6e2d1a; }
-    .lang-tag.es    { background: #f5ecd6; color: #7a4d00; }
-    .lang-tag.tr    { background: #f0dce0; color: #6e1a26; }
-    .translation-text { color: var(--ink); }
-    .card-example {
-      margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border);
-      font-style: italic; font-size: 0.82rem; color: var(--muted); line-height: 1.5;
-    }
+/* ── DETAIL MODAL ── */
+.modal-overlay{position:fixed;inset:0;background:rgba(26,23,20,.65);backdrop-filter:blur(4px);z-index:200;display:none;align-items:center;justify-content:center;padding:1.5rem}
+.modal-overlay.open{display:flex;animation:fadeIn .2s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal{background:var(--paper);border:1px solid var(--border);border-radius:12px;max-width:560px;width:100%;max-height:88vh;overflow-y:auto;padding:2rem;position:relative;animation:slideUp .25s ease}
+@keyframes slideUp{from{transform:translateY(18px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-close{position:absolute;top:.85rem;right:.85rem;background:var(--cream);border:1px solid var(--border);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:.85rem;display:flex;align-items:center;justify-content:center;transition:background .2s;color:var(--ink)}
+.modal-close:hover{background:var(--border)}
+.modal-band{height:4px;border-radius:2px;margin-bottom:1.35rem;background:linear-gradient(90deg,var(--red) 33%,var(--gold) 33% 66%,var(--green) 66%)}
+.modal-word{font-family:var(--serif);font-size:2.1rem;margin-bottom:.25rem}
+.modal-meta{display:flex;gap:.5rem;align-items:center;margin-bottom:1.1rem;flex-wrap:wrap}
+.sec-title{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:.65rem;padding-bottom:.3rem;border-bottom:1px solid var(--border)}
+.modal-translations{list-style:none;display:flex;flex-direction:column;gap:.65rem;margin-bottom:1.5rem}
+.modal-trans-item{display:flex;gap:.8rem;align-items:flex-start}
+.modal-trans-word{font-weight:600;font-size:.98rem}
+.modal-trans-ex{font-style:italic;font-size:.81rem;color:var(--muted);margin-top:.1rem}
+.modal-examples{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.modal-examples li{padding-left:.9rem;border-left:2px solid var(--gold);font-style:italic;font-size:.86rem;color:var(--muted)}
+.modal-ling-grid{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .9rem;margin-bottom:1rem}
+.ling-item{font-size:.82rem}
+.ling-key{font-family:var(--mono);font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:.05rem}
+.modal-btn-edit{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1.1rem;background:var(--gold-bg);border:1px solid rgba(201,134,10,.3);border-radius:6px;color:var(--gold);font-family:var(--mono);font-size:.78rem;cursor:pointer;transition:all .2s;margin-top:.5rem}
+.modal-btn-edit:hover{background:rgba(201,134,10,.14);border-color:var(--gold)}
 
-    /* ── STATE MSG ── */
-    .state-msg { text-align: center; padding: 4rem 2rem; color: var(--muted); }
-    .state-msg .icon { font-size: 2.8rem; margin-bottom: 1rem; display: block; opacity: 0.45; }
-    .state-msg h3 { font-family: var(--serif); font-weight: 400; margin-bottom: 0.4rem; }
+/* ── BROWSE ── */
+.browse-controls{display:flex;gap:.75rem;margin-bottom:1.5rem;flex-wrap:wrap;align-items:center}
+.sel-wrap{position:relative}
+.sel-wrap select{appearance:none;padding:.45rem 1.9rem .45rem .8rem;background:#fff;border:1px solid var(--border);border-radius:6px;font-family:var(--body);font-size:.86rem;color:var(--ink);cursor:pointer;outline:none;transition:border-color .2s}
+.sel-wrap select:focus{border-color:var(--gold)}
+.sel-wrap::after{content:'▾';position:absolute;right:.55rem;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted);font-size:.7rem}
+.alpha-bar{display:flex;gap:.1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.alpha-btn{padding:.22rem .42rem;font-family:var(--mono);font-size:.72rem;background:var(--cream);border:1px solid var(--border);border-radius:4px;cursor:pointer;transition:all .15s;color:var(--ink);min-width:1.8rem;text-align:center}
+.alpha-btn:hover,.alpha-btn.active{background:var(--gold);border-color:var(--gold);color:#fff}
+.pagination{display:flex;gap:.35rem;justify-content:center;margin-top:2rem;flex-wrap:wrap}
+.pg-btn{padding:.35rem .75rem;background:#fff;border:1px solid var(--border);border-radius:4px;font-family:var(--mono);font-size:.76rem;cursor:pointer;transition:all .2s;color:var(--ink)}
+.pg-btn:hover,.pg-btn.active{background:var(--gold);border-color:var(--gold);color:#fff}
+.pg-btn:disabled{opacity:.3;cursor:default}
 
-    /* ── MODAL ── */
-    .modal-overlay {
-      position: fixed; inset: 0; background: rgba(26,23,20,0.65);
-      backdrop-filter: blur(4px); z-index: 200; display: none;
-      align-items: center; justify-content: center; padding: 1.5rem;
-    }
-    .modal-overlay.open { display: flex; animation: fadeIn 0.2s ease; }
-    @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
-    .modal {
-      background: var(--paper); border: 1px solid var(--border); border-radius: 12px;
-      max-width: 580px; width: 100%; max-height: 85vh; overflow-y: auto;
-      padding: 2.25rem; position: relative; animation: slideUp 0.25s ease;
-    }
-    @keyframes slideUp { from { transform:translateY(20px); opacity:0; } to { transform:translateY(0); opacity:1; } }
-    .modal-close {
-      position: absolute; top: 1rem; right: 1rem;
-      background: var(--cream); border: 1px solid var(--border);
-      width: 30px; height: 30px; border-radius: 50%; cursor: pointer;
-      font-size: 0.9rem; display: flex; align-items: center; justify-content: center;
-      transition: background 0.2s; color: var(--ink);
-    }
-    .modal-close:hover { background: var(--border); }
-    .modal-word { font-family: var(--serif); font-size: 2.3rem; color: var(--ink); margin-bottom: 0.3rem; }
-    .modal-meta { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; }
-    .section-title {
-      font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase;
-      letter-spacing: 0.1em; color: var(--gold); margin-bottom: 0.7rem;
-      padding-bottom: 0.35rem; border-bottom: 1px solid var(--border);
-    }
-    .modal-translations { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.75rem; }
-    .modal-trans-item { display: flex; gap: 0.85rem; align-items: flex-start; }
-    .modal-trans-word { font-weight: 600; font-size: 1rem; }
-    .modal-trans-example { font-style: italic; font-size: 0.83rem; color: var(--muted); margin-top: 0.1rem; }
-    .modal-examples { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
-    .modal-examples li {
-      padding-left: 1rem; border-left: 2px solid var(--gold);
-      font-style: italic; font-size: 0.88rem; color: var(--muted);
-    }
-    /* Kurdish band on modal */
-    .modal-band { height: 4px; border-radius: 2px; margin-bottom: 1.5rem;
-      background: linear-gradient(90deg, var(--red) 33%, var(--gold) 33% 66%, var(--green) 66%); }
+/* ── SHARED FORM STYLES ── */
+.form-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:2rem;max-width:720px}
+.form-card-title{font-family:var(--serif);font-size:1.45rem;margin-bottom:.2rem}
+.form-card-desc{color:var(--muted);font-size:.86rem;margin-bottom:1.6rem}
+.fg{display:flex;flex-direction:column;gap:.3rem;margin-bottom:1rem}
+.fg label{font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.fg input,.fg select,.fg textarea{padding:.55rem .8rem;background:var(--paper);border:1px solid var(--border);border-radius:6px;font-family:var(--body);font-size:.9rem;color:var(--ink);outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold)}
+.fg textarea{resize:vertical;min-height:70px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}
+.form-section{margin-bottom:1.5rem}
+.form-section-title{font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);padding-bottom:.35rem;border-bottom:1px solid var(--border);margin-bottom:1rem}
 
-    /* ── BROWSE ── */
-    .browse-controls { display: flex; gap: 0.9rem; margin-bottom: 1.75rem; flex-wrap: wrap; align-items: center; }
-    .select-wrap { position: relative; }
-    .select-wrap select {
-      appearance: none; padding: 0.5rem 2rem 0.5rem 0.85rem;
-      background: #fff; border: 1px solid var(--border); border-radius: 6px;
-      font-family: var(--body); font-size: 0.88rem; color: var(--ink);
-      cursor: pointer; outline: none; transition: border-color 0.2s;
-    }
-    .select-wrap select:focus { border-color: var(--gold); }
-    .select-wrap::after {
-      content: '▾'; position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%);
-      pointer-events: none; color: var(--muted); font-size: 0.72rem;
-    }
-    .alphabet-bar { display: flex; gap: 0.12rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
-    .alpha-btn {
-      padding: 0.25rem 0.45rem; font-family: var(--mono); font-size: 0.75rem;
-      background: var(--cream); border: 1px solid var(--border); border-radius: 4px;
-      cursor: pointer; transition: all 0.15s; color: var(--ink); min-width: 1.9rem; text-align: center;
-    }
-    .alpha-btn:hover, .alpha-btn.active { background: var(--gold); border-color: var(--gold); color: #fff; }
-    .pagination { display: flex; gap: 0.4rem; justify-content: center; margin-top: 2.5rem; flex-wrap: wrap; }
-    .page-btn {
-      padding: 0.38rem 0.8rem; background: #fff; border: 1px solid var(--border);
-      border-radius: 4px; font-family: var(--mono); font-size: 0.78rem;
-      cursor: pointer; transition: all 0.2s; color: var(--ink);
-    }
-    .page-btn:hover, .page-btn.active { background: var(--gold); border-color: var(--gold); color: #fff; }
-    .page-btn:disabled { opacity: 0.3; cursor: default; }
+/* Trans rows */
+.trans-row{border:1px solid var(--border);border-radius:8px;padding:.9rem;margin-bottom:.6rem;background:#fff;position:relative}
+.trans-row-head{display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+.trans-row-head select{appearance:none;padding:.3rem 1.7rem .3rem .6rem;border:1px solid var(--border);border-radius:5px;font-family:var(--body);font-size:.83rem;background:var(--paper);color:var(--ink);outline:none;cursor:pointer}
+.trans-row-head select:focus{border-color:var(--gold)}
+.btn-rm-trans{margin-left:auto;padding:.22rem .6rem;background:transparent;color:var(--red);border:1px solid rgba(160,32,32,.25);border-radius:4px;font-family:var(--mono);font-size:.68rem;cursor:pointer;transition:all .2s}
+.btn-rm-trans:hover{background:rgba(160,32,32,.07);border-color:var(--red)}
+.btn-add-trans{width:100%;padding:.45rem;background:transparent;color:var(--gold);border:1px dashed rgba(201,134,10,.45);border-radius:6px;font-family:var(--mono);font-size:.76rem;cursor:pointer;transition:all .2s;margin-top:.2rem}
+.btn-add-trans:hover{background:var(--gold-bg);border-color:var(--gold)}
 
-    /* ── ADD FORM ── */
-    .form-card {
-      background: #fff; border: 1px solid var(--border);
-      border-radius: 12px; padding: 2.25rem; max-width: 660px;
-    }
-    .form-title { font-family: var(--serif); font-size: 1.55rem; margin-bottom: 0.2rem; }
-    .form-desc { color: var(--muted); font-size: 0.88rem; margin-bottom: 1.75rem; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .form-group { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1.1rem; }
-    .form-group label {
-      font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--muted);
-    }
-    .form-group input, .form-group select, .form-group textarea {
-      padding: 0.6rem 0.85rem; background: var(--paper); border: 1px solid var(--border);
-      border-radius: 6px; font-family: var(--body); font-size: 0.92rem; color: var(--ink);
-      outline: none; transition: border-color 0.2s;
-    }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); }
-    .form-group textarea { resize: vertical; min-height: 75px; }
-    .trans-block {
-      border: 1px dashed var(--border); border-radius: 8px; padding: 1.1rem;
-      margin-bottom: 0.7rem; background: var(--paper);
-    }
-    .trans-block-title { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); margin-bottom: 0.7rem; text-transform: uppercase; }
-    .btn-primary {
-      padding: 0.7rem 1.8rem; background: var(--gold); color: #fff; border: none;
-      border-radius: 6px; font-family: var(--mono); font-size: 0.88rem; font-weight: 500;
-      cursor: pointer; letter-spacing: 0.05em; transition: background 0.2s;
-    }
-    .btn-primary:hover { background: #b87608; }
-    .btn-secondary {
-      padding: 0.7rem 1.3rem; background: transparent; color: var(--muted);
-      border: 1px solid var(--border); border-radius: 6px; font-family: var(--mono);
-      font-size: 0.82rem; cursor: pointer; transition: all 0.2s;
-    }
-    .btn-secondary:hover { border-color: var(--ink); color: var(--ink); }
-    .form-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
+/* Buttons */
+.btn-primary{padding:.65rem 1.7rem;background:var(--gold);color:#fff;border:none;border-radius:6px;font-family:var(--mono);font-size:.86rem;font-weight:500;cursor:pointer;letter-spacing:.05em;transition:background .2s}
+.btn-primary:hover{background:#b87608}
+.btn-secondary{padding:.65rem 1.2rem;background:transparent;color:var(--muted);border:1px solid var(--border);border-radius:6px;font-family:var(--mono);font-size:.8rem;cursor:pointer;transition:all .2s}
+.btn-secondary:hover{border-color:var(--ink);color:var(--ink)}
+.form-actions{display:flex;gap:.85rem;margin-top:1.5rem;flex-wrap:wrap}
+.delete-zone{background:rgba(160,32,32,.04);border:1px dashed rgba(160,32,32,.2);border-radius:8px;padding:.9rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:.85rem;margin-top:1.5rem;flex-wrap:wrap}
+.delete-zone-text{font-size:.83rem;color:var(--muted)}
+.delete-zone-text strong{color:var(--red);display:block;margin-bottom:.12rem;font-size:.86rem}
+.btn-delete{padding:.5rem 1.1rem;background:var(--red);color:#fff;border:none;border-radius:6px;font-family:var(--mono);font-size:.8rem;cursor:pointer;white-space:nowrap;transition:background .2s;flex-shrink:0}
+.btn-delete:hover{background:#8a1818}
 
-    /* ── STATS ── */
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.1rem; margin-bottom: 2.25rem; }
-    .stat-card { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 1.4rem; text-align: center; }
-    .stat-num { font-family: var(--serif); font-size: 2.7rem; color: var(--gold); line-height: 1; margin-bottom: 0.4rem; }
-    .stat-label { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+/* ── LANGUAGES PAGE ── */
+.lang-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.9rem;margin-bottom:2rem}
+.lang-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1.1rem;display:flex;align-items:center;gap:.9rem}
+.lang-flag{font-size:1.6rem;flex-shrink:0}
+.lang-info{flex:1}
+.lang-name{font-weight:600;font-size:.95rem;margin-bottom:.15rem}
+.lang-code{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
+.lang-builtin{font-family:var(--mono);font-size:.63rem;background:var(--cream);color:var(--muted);padding:.1rem .4rem;border-radius:3px}
+.btn-icon{background:none;border:none;cursor:pointer;padding:.3rem;border-radius:4px;transition:background .15s;color:var(--muted);font-size:.9rem}
+.btn-icon:hover{background:var(--cream);color:var(--ink)}
+.btn-icon.del:hover{background:rgba(160,32,32,.08);color:var(--red)}
 
-    /* ── TOAST ── */
-    .toast {
-      position: fixed; bottom: 2rem; right: 2rem; background: var(--green);
-      color: #fff; padding: 0.7rem 1.2rem; border-radius: 8px; font-family: var(--mono);
-      font-size: 0.82rem; transform: translateY(100px); opacity: 0; transition: all 0.3s; z-index: 300;
-    }
-    .toast.show { transform: translateY(0); opacity: 1; }
+/* ── STATS ── */
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem;margin-bottom:2rem}
+.stat-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:1.3rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:2.5rem;color:var(--gold);line-height:1;margin-bottom:.35rem}
+.stat-label{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
 
-    @media (max-width: 640px) {
-      .header-inner { gap: 0.5rem; }
-      .logo { font-size: 1.15rem; }
-      nav button { padding: 0.35rem 0.5rem; font-size: 0.7rem; }
-      .form-row { grid-template-columns: 1fr; }
-      .modal { padding: 1.5rem; }
-      .hero { padding: 2rem 1rem 1.5rem; }
-    }
-  </style>
+/* ── TOAST ── */
+.toast{position:fixed;bottom:1.75rem;right:1.75rem;padding:.65rem 1.1rem;border-radius:8px;font-family:var(--mono);font-size:.8rem;transform:translateY(100px);opacity:0;transition:all .3s;z-index:400;max-width:300px}
+.toast.show{transform:translateY(0);opacity:1}
+.toast.success{background:var(--green);color:#fff}
+.toast.error{background:var(--red);color:#fff}
+.toast.info{background:var(--blue);color:#fff}
+
+/* ── OVERLAY MODAL (edit/add lang) ── */
+.overlay{position:fixed;inset:0;background:rgba(26,23,20,.7);backdrop-filter:blur(4px);z-index:300;display:none;align-items:flex-start;justify-content:center;padding:2rem 1rem;overflow-y:auto}
+.overlay.open{display:flex;animation:fadeIn .2s ease}
+.overlay-box{background:var(--paper);border:1px solid var(--border);border-radius:12px;width:100%;max-width:720px;padding:2rem;position:relative;animation:slideUp .25s ease;margin:auto}
+.overlay-close{position:absolute;top:.85rem;right:.85rem;background:var(--cream);border:1px solid var(--border);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:.85rem;display:flex;align-items:center;justify-content:center;transition:background .2s;color:var(--ink)}
+.overlay-close:hover{background:var(--border)}
+
+@media(max-width:640px){
+  .header-inner{gap:.4rem}
+  .logo{font-size:1.1rem}
+  nav button{padding:.3rem .45rem;font-size:.68rem}
+  .form-row,.form-row-3{grid-template-columns:1fr}
+  .modal,.overlay-box{padding:1.4rem}
+  .hero{padding:1.75rem 1rem 1.4rem}
+  .gh-status span:last-child{display:none}
+}
+</style>
 </head>
 <body>
 
@@ -318,29 +217,33 @@
       <button class="active" onclick="showPage('search')">Lêgerîn</button>
       <button onclick="showPage('browse')">Berfireh</button>
       <button onclick="showPage('add')">+ Zêde bike</button>
+      <button onclick="showPage('langs')">Ziman</button>
       <button onclick="showPage('stats')">Statîstîk</button>
     </nav>
+    <div class="gh-status warn" id="ghStatus" title="GitHub Sync">
+      <span>⟳</span><span>GitHub</span>
+    </div>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero-inner">
-    <div style="text-align:center; margin-bottom:0.75rem;">
+    <div style="text-align:center;margin-bottom:.75rem">
       <span class="hero-badge">🟡 Kobanî · Kurmancî · Kurdî</span>
     </div>
     <h1 class="hero-title">Ferhengê <em>Kobanî</em></h1>
-    <p class="hero-sub">Kurmanciya Kobanî — Kurmanciya Standard · 460+ Peyvên Diyalektî</p>
+    <p class="hero-sub">Kurmanciya Kobanî — Ferhengê Diyalektî · 400+ Peyvên Kobanî</p>
     <div class="search-wrap">
-      <input type="text" id="searchInput" placeholder="Peyva xwe binivîse …" autocomplete="off" spellcheck="false" />
+      <input type="text" id="searchInput" placeholder="Peyva xwe binivîse …" autocomplete="off" spellcheck="false"/>
       <button class="search-btn" onclick="doSearch()">LÊGERÎN</button>
     </div>
-    <div class="lang-filter" id="langFilter"></div>
+    <div class="lang-chips" id="langChips"></div>
   </div>
 </section>
 
 <main class="container content-area">
 
-  <!-- SEARCH PAGE -->
+  <!-- SEARCH -->
   <div class="page active" id="page-search">
     <div id="resultsCount"></div>
     <div id="resultsGrid" class="results-grid"></div>
@@ -351,405 +254,718 @@
     </div>
   </div>
 
-  <!-- BROWSE PAGE -->
+  <!-- BROWSE -->
   <div class="page" id="page-browse">
     <div class="browse-controls">
-      <div class="select-wrap">
-        <select id="browseLang" onchange="loadBrowse()">
-          <option value="ku-kb">🟡 Kurmancî (Kobanî)</option>
-          <option value="ku">🔴 Kurmancî (Standard)</option>
-          <option value="de">🇩🇪 Deutsch</option>
-          <option value="en">🇬🇧 English</option>
+      <div class="sel-wrap">
+        <select id="browseLang" onchange="state.browsePage=1;loadBrowse()">
+          <option value="ku-kb">🟡 Kobanî</option>
         </select>
       </div>
-      <div class="select-wrap">
-        <select id="browseCategory" onchange="loadBrowse()">
-          <option value="">Hemû Kategorî</option>
+      <div class="sel-wrap">
+        <select id="browsePOS" onchange="state.browsePage=1;loadBrowse()">
+          <option value="">Hemû POS</option>
         </select>
       </div>
-      <div style="margin-left:auto; font-family:var(--mono); font-size:0.78rem; color:var(--muted);" id="browseInfo"></div>
+      <div id="browseInfo" style="margin-left:auto;font-family:var(--mono);font-size:.76rem;color:var(--muted)"></div>
     </div>
-    <div class="alphabet-bar" id="alphabetBar"></div>
+    <div class="alpha-bar" id="alphaBar"></div>
     <div id="browseGrid" class="results-grid"></div>
     <div id="browsePagination" class="pagination"></div>
   </div>
 
-  <!-- ADD WORD PAGE -->
+  <!-- ADD WORD -->
   <div class="page" id="page-add">
     <div class="form-card">
-      <h2 class="form-title">Peyva nû zêde bike</h2>
-      <p class="form-desc">Ferhengê bi têketinên nû dewlemend bike.</p>
-      <div class="form-row">
-        <div class="form-group">
-          <label>Peyv *</label>
-          <input type="text" id="fWord" placeholder="mînak: Amojin" />
-        </div>
-        <div class="form-group">
-          <label>Ziman *</label>
-          <select id="fLang">
-            <option value="ku-kb">🟡 Kurmancî (Kobanî)</option>
-            <option value="ku">🔴 Kurmancî (Standard)</option>
-            <option value="de">🇩🇪 Deutsch</option>
-            <option value="en">🇬🇧 English</option>
-            <option value="fr">🇫🇷 Français</option>
-            <option value="es">🇪🇸 Español</option>
-            <option value="tr">🇹🇷 Türkçe</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label>Kategorî</label>
-          <select id="fCat">
-            <option value="">– hilbijêre –</option>
-            <option>Navdêr</option>
-            <option>Lêker</option>
-            <option>Rengdêr</option>
-            <option>Hoker</option>
-            <option>Partikel</option>
-            <option>Noun</option>
-            <option>Verb</option>
-            <option>Adjective</option>
-            <option>Adverb</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Cins (Gender)</label>
-          <select id="fGender">
-            <option value="">–</option>
-            <option value="Mê">Mê (Feminin)</option>
-            <option value="Nêr">Nêr (Maskulin)</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-group">
-        <label>Nimûne (Mînak ji bo peyv bikar bîne)</label>
-        <textarea id="fExamples" placeholder="Narîn amojina wî ye."></textarea>
-      </div>
-      <div class="section-title" style="margin-top:1.5rem">Wergera Peyvê</div>
-      <div id="transFields"></div>
-      <div class="form-actions">
-        <button class="btn-primary" onclick="submitWord()">Peyv tomar bike</button>
-        <button class="btn-secondary" onclick="resetForm()">Sifir bike</button>
-      </div>
+      <h2 class="form-card-title">Peyva nû zêde bike</h2>
+      <p class="form-card-desc">Hemû têketin di ferhengê de tên tomarkirin û bi GitHub re tên hevdengkirin.</p>
+      <div id="addForm"></div>
     </div>
   </div>
 
-  <!-- STATS PAGE -->
+  <!-- LANGUAGES -->
+  <div class="page" id="page-langs">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;flex-wrap:wrap;gap:.75rem">
+      <h2 style="font-family:var(--serif);font-weight:400">Rêvebiriya Zimanan</h2>
+      <button class="btn-primary" onclick="openAddLang()">+ Zimanekî nû zêde bike</button>
+    </div>
+    <div id="langList" class="lang-list"></div>
+    <div style="background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:1rem 1.25rem;font-size:.84rem;color:var(--muted);max-width:600px">
+      <strong style="color:var(--ink);display:block;margin-bottom:.3rem">💡 Ziman çawa tê bikar anîn?</strong>
+      Zimanan ku li vir hatine zêdekirin dikarin wekî werger di peyvan de bên hilbijartin. Zimanên avakirî (Kobanî, Kurmancî) nayên jêbirin.
+    </div>
+  </div>
+
+  <!-- STATS -->
   <div class="page" id="page-stats">
-    <h2 style="font-family:var(--serif);font-weight:400;margin-bottom:2rem;">Statîstîkên Ferhengê</h2>
+    <h2 style="font-family:var(--serif);font-weight:400;margin-bottom:1.75rem">Statîstîkên Ferhengê</h2>
     <div id="statsGrid" class="stats-grid"></div>
-    <div id="statsByCat"></div>
+    <div id="statsByPos"></div>
+    <div style="margin-top:1.5rem">
+      <a href="/api/export" class="btn-secondary" style="display:inline-flex;align-items:center;gap:.4rem;text-decoration:none">
+        ⬇ Daneyan dakêşin (JSON)
+      </a>
+    </div>
   </div>
 
 </main>
 
-<!-- MODAL -->
-<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
-  <div class="modal" id="modalContent">
-    <button class="modal-close" onclick="closeModal()">✕</button>
+<!-- DETAIL MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeDetailModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeDetailModal()">✕</button>
     <div class="modal-band"></div>
     <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- EDIT OVERLAY -->
+<div class="overlay" id="editOverlay">
+  <div class="overlay-box">
+    <button class="overlay-close" onclick="closeEdit()">✕</button>
+    <h2 class="form-card-title" id="editTitle">Peyv biguherîne</h2>
+    <p class="form-card-desc">Guhertinan bike û hilîne — dê rasterast di GitHub de jî bê nûkirin.</p>
+    <input type="hidden" id="editId"/>
+    <div id="editForm"></div>
+  </div>
+</div>
+
+<!-- ADD LANG OVERLAY -->
+<div class="overlay" id="addLangOverlay">
+  <div class="overlay-box" style="max-width:480px">
+    <button class="overlay-close" onclick="closeAddLang()">✕</button>
+    <h2 class="form-card-title">Zimanekî nû zêde bike</h2>
+    <p class="form-card-desc">Ev ziman dê wekî vebijark di wergerên peyvan de xuya bibe.</p>
+    <div class="form-row">
+      <div class="fg"><label>Koda zimên (mînak: fr, ar, fa) *</label>
+        <input type="text" id="nlCode" placeholder="ku-sorani" maxlength="10"/>
+      </div>
+      <div class="fg"><label>Nava zimên *</label>
+        <input type="text" id="nlName" placeholder="Soranî"/>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="fg"><label>Emoji / Ala</label>
+        <input type="text" id="nlFlag" placeholder="🟣" maxlength="4"/>
+      </div>
+      <div class="fg"><label>Rêber</label>
+        <select id="nlDir"><option value="ltr">Çepê → Rastê (LTR)</option><option value="rtl">Rastê → Çepê (RTL)</option></select>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn-primary" onclick="submitAddLang()">Ziman hilîne</button>
+      <button class="btn-secondary" onclick="closeAddLang()">Betal bike</button>
+    </div>
   </div>
 </div>
 
 <div class="toast" id="toast"></div>
 
 <script>
-const state = {
-  activeLang: '',
-  browsePage: 1,
-  browseCategory: '',
-  browseLetter: '',
-  languages: []
+// ── State ──────────────────────────────────────────────────────────────────
+const S = { activeLang:'', browsePage:1, browseLetter:'', languages:[] };
+
+// ── Linguistic option sets ─────────────────────────────────────────────────
+const LING = {
+  pos: ['Navdêr','Lêker','Rengdêr','Hoker','Daçek','Gihanek','Cînavk','Hejmar','Bangkirin','Partikel','Pêşgir'],
+  gender: ['Mê','Nêr','Hevpar'],
+  number: ['Yekjimar','Pirjimar','Berhevok'],
+  case_: ['Nominatîv','Oblîk','Ergatîv','Absolutîv','Daîv','Lokatîv','Vokativ'],
+  tense: ['Niha','Borî','Bê','Dûrborî','Nêzborî'],
+  aspect: ['Temam','Netemam','Domdar','Kêlî','Pirişk'],
+  mood: ['Nîşanî','Şertî','Xwest/Emrî','Pirsiyarî','Neyînî','Îmkânî'],
+  transitivity: ['Transitîv','Nâtransitîv','Dûtransitîv'],
+  voice: ['Çalak','Pasîv','Navend','Nêvkarî'],
+  person: ['Yekem Yek','Yekem Pirr','Duem Yek','Duem Pirr','Sêyem Yek M','Sêyem Yek F','Sêyem Pirr'],
+  register: ['Standard','Devokî','Zimanê Xwendinê','Zimanê Devkî','Kevnar','Biyanî','Zanistî','Dînî'],
+  semantic_field: ['Bedan','Malbat','Xwarin','Cil','Xanî','Sruştê','Heywanan','Giha','Dema','Hijmar','Reng','Têkilî','Çalakî','Hest','Fikar','Ol','Zanist','Siyaset','Bazirganî','Huner','Werzîş','Rêwîtî','Nexweşî','Xwezayê','Dirûn','Avahî'],
+  dialect_note_opts: ['Kobanî Merkez','Kobanî Bakur','Kobanî Başûr','Serêkaniyê','Efrîn'],
 };
 
-const LANG_NAMES = {
-  'ku-kb': 'Kobanî', 'ku': 'Kurmancî', 'de': 'Deutsch',
-  'en': 'English', 'fr': 'Français', 'es': 'Español', 'tr': 'Türkçe'
-};
-const LANG_FLAGS = {
-  'ku-kb': '🟡', 'ku': '🔴', 'de': '🇩🇪',
-  'en': '🇬🇧', 'fr': '🇫🇷', 'es': '🇪🇸', 'tr': '🇹🇷'
-};
+const LANG_NAMES={'ku-kb':'Kobanî','ku':'Kurmancî','ar':'Erebî','de':'Deutsch','en':'English','fr':'Français','es':'Español','tr':'Türkçe'};
+const LANG_FLAGS={'ku-kb':'🟡','ku':'🔴','ar':'🟢','de':'🇩🇪','en':'🇬🇧','fr':'🇫🇷','es':'🇪🇸','tr':'🇹🇷'};
 
+function langTag(code) {
+  const cl = `lang-tag lt-${code}`;
+  const lbl = code.replace('-','_');
+  const hasCls = document.querySelector(`.lt-${lbl}`);
+  return `<span class="lang-tag lt-${hasCls ? lbl : 'default'}">${code.toUpperCase()}</span>`;
+}
+
+// ── Init ───────────────────────────────────────────────────────────────────
 async function init() {
   await loadLanguages();
-  buildLangFilter();
-  buildAlphabet();
-  buildTransFields();
+  buildLangChips();
+  buildAlpha();
+  buildAddForm();
+  buildBrowseLangSelect();
   await loadCategories();
   await loadBrowse();
   await loadStats();
-  const input = document.getElementById('searchInput');
-  input.addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
-  input.addEventListener('input', debounce(doSearch, 320));
+  checkGitHub();
+
+  const inp = document.getElementById('searchInput');
+  inp.addEventListener('keydown', e => { if(e.key==='Enter') doSearch(); });
+  inp.addEventListener('input', debounce(doSearch, 320));
 }
 
 async function loadLanguages() {
-  try {
-    const res = await fetch('/api/languages');
-    state.languages = await res.json();
-  } catch { state.languages = []; }
+  try { const r=await fetch('/api/languages'); S.languages=await r.json(); }
+  catch { S.languages=[]; }
 }
 
-function buildLangFilter() {
-  const bar = document.getElementById('langFilter');
-  bar.innerHTML = `<button class="lang-btn active" onclick="setLang(this,'')">Hemû</button>` +
-    state.languages.map(l =>
-      `<button class="lang-btn" onclick="setLang(this,'${l.code}')">${l.flag} ${l.name}</button>`
-    ).join('');
+async function checkGitHub() {
+  try {
+    const r = await fetch('/api/github-status');
+    const d = await r.json();
+    const el = document.getElementById('ghStatus');
+    if(d.configured) {
+      el.className='gh-status ok';
+      el.innerHTML=`<span>✓</span><span>${d.owner}/${d.repo}</span>`;
+      el.title=`GitHub sync aktîv: ${d.owner}/${d.repo} (${d.branch})`;
+    } else {
+      el.className='gh-status warn';
+      el.innerHTML=`<span>⚠</span><span>GitHub ne mîheng</span>`;
+      el.title='GITHUB_TOKEN, GITHUB_OWNER, GITHUB_REPO env vars ne hatine danîn';
+    }
+  } catch {}
+}
+
+function buildLangChips() {
+  const bar = document.getElementById('langChips');
+  bar.innerHTML=`<button class="lang-chip active" onclick="setLang(this,'')">Hemû</button>`+
+    S.languages.map(l=>`<button class="lang-chip" onclick="setLang(this,'${l.code}')">${l.flag} ${l.name}</button>`).join('');
 }
 
 function setLang(btn, lang) {
-  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.lang-chip').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
-  state.activeLang = lang;
+  S.activeLang=lang;
   doSearch();
 }
 
-let searchTimer;
-function debounce(fn, ms) { return (...args) => { clearTimeout(searchTimer); searchTimer = setTimeout(() => fn(...args), ms); }; }
+let _st;
+function debounce(fn,ms){return(...a)=>{clearTimeout(_st);_st=setTimeout(()=>fn(...a),ms);}}
 
+// ── Search ─────────────────────────────────────────────────────────────────
 async function doSearch() {
-  const q = document.getElementById('searchInput').value.trim();
-  if (!q) {
-    document.getElementById('resultsGrid').innerHTML = '';
-    document.getElementById('resultsCount').textContent = '';
-    document.getElementById('searchState').style.display = 'block';
+  const q=document.getElementById('searchInput').value.trim();
+  if(!q){
+    document.getElementById('resultsGrid').innerHTML='';
+    document.getElementById('resultsCount').textContent='';
+    document.getElementById('searchState').style.display='block';
     return;
   }
-  document.getElementById('searchState').style.display = 'none';
+  document.getElementById('searchState').style.display='none';
   try {
-    const lang = state.activeLang || 'ku-kb';
-    const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&lang=${lang}`);
-    const words = await res.json();
-    renderResults(words);
-  } catch { showToast('Xeletî di lêgerînê de'); }
+    const lang=S.activeLang||'ku-kb';
+    const r=await fetch(`/api/search?q=${encodeURIComponent(q)}&lang=${lang}`);
+    renderResults(await r.json());
+  } catch { toast('Xeletî di lêgerînê de','error'); }
 }
 
 function renderResults(words) {
-  const grid = document.getElementById('resultsGrid');
-  const count = document.getElementById('resultsCount');
-  count.textContent = `${words.length} encam hat dîtin`;
-  if (!words.length) {
-    grid.innerHTML = '<div class="state-msg" style="grid-column:1/-1"><span class="icon">🔍</span><h3>Encam nehat dîtin</h3><p>Peyva din biceribîne.</p></div>';
+  const grid=document.getElementById('resultsGrid');
+  document.getElementById('resultsCount').textContent=`${words.length} encam hat dîtin`;
+  if(!words.length){
+    grid.innerHTML='<div class="state-msg" style="grid-column:1/-1"><span class="icon">🔍</span><h3>Encam nehat dîtin</h3><p>Peyva din biceribîne.</p></div>';
     return;
   }
-  grid.innerHTML = words.map(renderCard).join('');
+  grid.innerHTML=words.map(card).join('');
 }
 
-function renderCard(w) {
-  const transHtml = (w.translations || []).slice(0, 3).map(t =>
-    `<li><span class="lang-tag ${t.lang}">${t.lang.toUpperCase()}</span><span class="translation-text">${t.text}</span></li>`
+function card(w) {
+  const trans=(w.translations||[]).slice(0,3).map(t=>
+    `<li>${langTag(t.lang)}<span class="translation-text">${t.text}</span></li>`
   ).join('');
-  const example = w.translations?.[0]?.example || w.examples?.[0] || '';
-  const dialectBadge = w.dialect ? `<span class="card-dialect">${w.dialect}</span>` : '';
-  const genderBadge = w.gender ? `<span class="card-gender">${w.gender}</span>` : '';
-  return `
-    <div class="word-card" onclick="openWord(${w.id})">
-      <div class="card-head">
-        <div>
-          <div class="card-word">${w.word}</div>
-        </div>
-        <div class="card-meta">
-          ${w.category ? `<span class="card-cat">${w.category}</span>` : ''}
-          ${dialectBadge}
-          ${genderBadge}
-        </div>
+  const ex=w.translations?.[0]?.example||w.examples?.[0]||'';
+  return `<div class="word-card" onclick="openDetail(${w.id})">
+    <button class="edit-card-btn" onclick="event.stopPropagation();openEdit(${w.id})" title="Biguherîne">✏️</button>
+    <div class="card-head">
+      <div>
+        <div class="card-word">${w.word}</div>
+        ${w.phonetic?`<div class="card-phonetic">${w.phonetic}</div>`:''}
       </div>
-      <ul class="card-translations">${transHtml}</ul>
-      ${example ? `<div class="card-example">${example}</div>` : ''}
-    </div>`;
+      <div class="card-badges">
+        ${w.pos?`<span class="badge badge-pos">${w.pos}</span>`:''}
+        ${w.gender?`<span class="badge badge-gender">${w.gender}</span>`:''}
+        ${w.dialect?`<span class="badge badge-dial">${w.dialect}</span>`:''}
+      </div>
+    </div>
+    <ul class="card-translations">${trans}</ul>
+    ${ex?`<div class="card-example">${ex}</div>`:''}
+  </div>`;
+}
+
+// ── Browse ─────────────────────────────────────────────────────────────────
+function buildBrowseLangSelect() {
+  const sel=document.getElementById('browseLang');
+  sel.innerHTML=S.languages.map(l=>`<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
 }
 
 async function loadBrowse() {
-  const lang = document.getElementById('browseLang')?.value || 'ku-kb';
-  const cat = document.getElementById('browseCategory')?.value || '';
-  state.browseCategory = cat;
+  const lang=document.getElementById('browseLang')?.value||'ku-kb';
+  const pos=document.getElementById('browsePOS')?.value||'';
   try {
-    let url = `/api/words?lang=${lang}&page=${state.browsePage}&limit=18`;
-    if (cat) url += `&category=${encodeURIComponent(cat)}`;
-    const res = await fetch(url);
-    const data = await res.json();
-    let words = data.words;
-    if (state.browseLetter) {
-      words = words.filter(w => w.word[0].toLowerCase() === state.browseLetter.toLowerCase());
-    }
-    document.getElementById('browseInfo').textContent = `${data.total} peyv`;
-    document.getElementById('browseGrid').innerHTML = words.map(renderCard).join('') ||
+    let url=`/api/words?lang=${lang}&page=${S.browsePage}&limit=18`;
+    if(pos) url+=`&pos=${encodeURIComponent(pos)}`;
+    const r=await fetch(url);
+    const d=await r.json();
+    let words=d.words;
+    if(S.browseLetter) words=words.filter(w=>w.word[0]?.toLowerCase()===S.browseLetter.toLowerCase());
+    document.getElementById('browseInfo').textContent=`${d.total} peyv`;
+    document.getElementById('browseGrid').innerHTML=words.map(card).join('')||
       '<div class="state-msg" style="grid-column:1/-1"><span class="icon">📂</span><h3>Peyv nehat dîtin</h3></div>';
-    renderPagination(data.total, 18);
-  } catch { console.error('Browse error'); }
+    renderPagination(d.total,18);
+  } catch {}
 }
 
-function renderPagination(total, limit) {
-  const pages = Math.ceil(total / limit);
-  const pg = document.getElementById('browsePagination');
-  if (pages <= 1) { pg.innerHTML = ''; return; }
-  let html = `<button class="page-btn" onclick="goPage(${state.browsePage-1})" ${state.browsePage===1?'disabled':''}>←</button>`;
-  const start = Math.max(1, state.browsePage - 2);
-  const end = Math.min(pages, state.browsePage + 2);
-  if (start > 1) html += `<button class="page-btn" onclick="goPage(1)">1</button><span style="padding:0 0.3rem;color:var(--muted)">…</span>`;
-  for (let i = start; i <= end; i++) {
-    html += `<button class="page-btn ${i===state.browsePage?'active':''}" onclick="goPage(${i})">${i}</button>`;
-  }
-  if (end < pages) html += `<span style="padding:0 0.3rem;color:var(--muted)">…</span><button class="page-btn" onclick="goPage(${pages})">${pages}</button>`;
-  html += `<button class="page-btn" onclick="goPage(${state.browsePage+1})" ${state.browsePage===pages?'disabled':''}>→</button>`;
-  pg.innerHTML = html;
+function renderPagination(total,limit) {
+  const pages=Math.ceil(total/limit);
+  const pg=document.getElementById('browsePagination');
+  if(pages<=1){pg.innerHTML='';return;}
+  let h=`<button class="pg-btn" onclick="goPage(${S.browsePage-1})" ${S.browsePage===1?'disabled':''}>←</button>`;
+  const s=Math.max(1,S.browsePage-2),e=Math.min(pages,S.browsePage+2);
+  if(s>1) h+=`<button class="pg-btn" onclick="goPage(1)">1</button><span style="padding:0 .3rem;color:var(--muted)">…</span>`;
+  for(let i=s;i<=e;i++) h+=`<button class="pg-btn ${i===S.browsePage?'active':''}" onclick="goPage(${i})">${i}</button>`;
+  if(e<pages) h+=`<span style="padding:0 .3rem;color:var(--muted)">…</span><button class="pg-btn" onclick="goPage(${pages})">${pages}</button>`;
+  h+=`<button class="pg-btn" onclick="goPage(${S.browsePage+1})" ${S.browsePage===pages?'disabled':''}>→</button>`;
+  pg.innerHTML=h;
 }
-function goPage(p) { state.browsePage = p; loadBrowse(); }
+function goPage(p){S.browsePage=p;loadBrowse();}
 
-function buildAlphabet() {
-  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ'.split('');
-  const bar = document.getElementById('alphabetBar');
-  bar.innerHTML = `<button class="alpha-btn active" onclick="filterLetter(this,'')">Hemû</button>` +
-    letters.map(l => `<button class="alpha-btn" onclick="filterLetter(this,'${l}')">${l}</button>`).join('');
+function buildAlpha() {
+  const letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  document.getElementById('alphaBar').innerHTML=
+    `<button class="alpha-btn active" onclick="filterLetter(this,'')">Hemû</button>`+
+    letters.map(l=>`<button class="alpha-btn" onclick="filterLetter(this,'${l}')">${l}</button>`).join('');
 }
-function filterLetter(btn, letter) {
-  document.querySelectorAll('.alpha-btn').forEach(b => b.classList.remove('active'));
+function filterLetter(btn,l) {
+  document.querySelectorAll('.alpha-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
-  state.browseLetter = letter;
-  state.browsePage = 1;
-  loadBrowse();
+  S.browseLetter=l;S.browsePage=1;loadBrowse();
 }
 
 async function loadCategories() {
   try {
-    const res = await fetch('/api/categories');
-    const cats = await res.json();
-    const sel = document.getElementById('browseCategory');
-    if (sel) cats.forEach(c => { if(c) sel.innerHTML += `<option value="${c}">${c}</option>`; });
+    const r=await fetch('/api/categories');
+    const cats=await r.json();
+    const sel=document.getElementById('browsePOS');
+    if(sel) cats.forEach(c=>{if(c)sel.innerHTML+=`<option value="${c}">${c}</option>`;});
   } catch {}
 }
 
-async function openWord(id) {
+// ── Detail Modal ───────────────────────────────────────────────────────────
+async function openDetail(id) {
   try {
-    const res = await fetch(`/api/word/${id}`);
-    const w = await res.json();
-    const transHtml = (w.translations || []).map(t => `
+    const r=await fetch(`/api/word/${id}`);
+    const w=await r.json();
+    const trans=(w.translations||[]).map(t=>`
       <li class="modal-trans-item">
-        <span class="lang-tag ${t.lang}">${t.lang.toUpperCase()}</span>
+        ${langTag(t.lang)}
         <div>
           <div class="modal-trans-word">${t.text}</div>
-          ${t.example ? `<div class="modal-trans-example">${t.example}</div>` : ''}
+          ${t.example?`<div class="modal-trans-ex">${t.example}</div>`:''}
         </div>
       </li>`).join('');
-    const exHtml = (w.examples||[]).filter(Boolean).length
-      ? `<div class="section-title" style="margin-top:1.4rem">Nimûne</div>
-         <ul class="modal-examples">${(w.examples||[]).filter(Boolean).map(e=>`<li>${e}</li>`).join('')}</ul>`
-      : '';
-    document.getElementById('modalBody').innerHTML = `
+
+    const lingFields=[
+      ['Kategorî',w.pos],['Cins',w.gender],['Hejmar',w.number],['Hal',w.case],
+      ['Dem',w.tense],['Aspekt',w.aspect],['Mod',w.mood],['Gerandin',w.transitivity],
+      ['Deng',w.voice],['Kok',w.root],['Etîmolojî',w.etymology],
+      ['Qada Manayê',w.semantic_field],['Register',w.register],['Diyalekt Not',w.dialect_note]
+    ].filter(([,v])=>v);
+
+    const lingHtml=lingFields.length?`
+      <div class="sec-title" style="margin-top:1.25rem">Zaniyariyên Ziman-Zanistî</div>
+      <div class="modal-ling-grid">
+        ${lingFields.map(([k,v])=>`<div class="ling-item"><span class="ling-key">${k}</span>${v}</div>`).join('')}
+      </div>`:'';
+
+    const exHtml=(w.examples||[]).filter(Boolean).length?`
+      <div class="sec-title" style="margin-top:1.25rem">Nimûne</div>
+      <ul class="modal-examples">${w.examples.filter(Boolean).map(e=>`<li>${e}</li>`).join('')}</ul>`:'';
+
+    const notesHtml=w.notes?`<div style="margin-top:1rem;font-size:.83rem;color:var(--muted);font-style:italic">${w.notes}</div>`:'';
+
+    document.getElementById('modalBody').innerHTML=`
       <div class="modal-word">${w.word}</div>
       <div class="modal-meta">
-        <span class="lang-tag ${w.lang}">${w.lang.toUpperCase()}</span>
-        ${w.category ? `<span class="card-cat">${w.category}</span>` : ''}
-        ${w.gender ? `<span class="card-gender">${w.gender}</span>` : ''}
-        ${w.dialect ? `<span class="card-dialect">${w.dialect}</span>` : ''}
+        ${langTag(w.lang)}
+        ${w.pos?`<span class="badge badge-pos">${w.pos}</span>`:''}
+        ${w.gender?`<span class="badge badge-gender">${w.gender}</span>`:''}
+        ${w.dialect?`<span class="badge badge-dial">${w.dialect}</span>`:''}
+        ${w.phonetic?`<span style="font-family:var(--mono);font-size:.82rem;color:var(--muted)">${w.phonetic}</span>`:''}
       </div>
-      <div class="section-title">Wergera Peyvê</div>
-      <ul class="modal-translations">${transHtml}</ul>
-      ${exHtml}
+      ${trans?`<div class="sec-title">Werger</div><ul class="modal-translations">${trans}</ul>`:''}
+      ${lingHtml}${exHtml}${notesHtml}
+      <button class="modal-btn-edit" onclick="closeDetailModal();openEdit(${w.id})">✏️ Biguherîne</button>
     `;
     document.getElementById('modalOverlay').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  } catch { showToast('Peyv nehat barkirin'); }
+    document.body.style.overflow='hidden';
+  } catch { toast('Peyv nehat barkirin','error'); }
 }
-function closeModal(e) {
-  if (e && e.target !== document.getElementById('modalOverlay') && !e.target.classList.contains('modal-close')) return;
+function closeDetailModal(e) {
+  if(e&&e.target!==document.getElementById('modalOverlay')&&!e.target.classList.contains('modal-close')) return;
   document.getElementById('modalOverlay').classList.remove('open');
-  document.body.style.overflow = '';
+  document.body.style.overflow='';
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal({}); });
 
-const TRANS_LANGS = [
-  { code:'ku',   label:'🔴 Kurmancî (Standard)' },
-  { code:'de',   label:'🇩🇪 Deutsch' },
-  { code:'en',   label:'🇬🇧 English' },
-  { code:'tr',   label:'🇹🇷 Türkçe' }
-];
-function buildTransFields() {
-  document.getElementById('transFields').innerHTML = TRANS_LANGS.map(l => `
-    <div class="trans-block">
-      <div class="trans-block-title">${l.label}</div>
-      <div class="form-row">
-        <div class="form-group"><label>Werger</label>
-          <input type="text" id="trans_${l.code}" placeholder="${l.label.split(' ').slice(1).join(' ')}" />
-        </div>
-        <div class="form-group"><label>Nimûne</label>
-          <input type="text" id="ex_${l.code}" placeholder="Mînak …" />
-        </div>
+// ── Word Form Builder ──────────────────────────────────────────────────────
+function sel(id, label, opts, val='') {
+  return `<div class="fg"><label>${label}</label>
+    <select id="${id}">
+      <option value="">—</option>
+      ${opts.map(o=>`<option value="${o}" ${val===o?'selected':''}>${o}</option>`).join('')}
+    </select></div>`;
+}
+function inp(id, label, val='', placeholder='') {
+  return `<div class="fg"><label>${label}</label>
+    <input type="text" id="${id}" value="${(val||'').replace(/"/g,'&quot;')}" placeholder="${placeholder}"/></div>`;
+}
+
+function buildWordForm(prefix, w={}, transIdStart=0) {
+  const langOpts=S.languages.map(l=>
+    `<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
+
+  let transHtml='';
+  let tc=transIdStart;
+  (w.translations||[]).forEach(t=>{
+    transHtml+=transRowHtml(prefix,tc,langOpts,t.lang,t.text,t.example);tc++;
+  });
+  if(!transHtml) { transHtml=transRowHtml(prefix,tc,langOpts,'ku','',''); tc++; }
+
+  window[`_transCount_${prefix}`]=tc;
+
+  return `
+  <!-- BÊŞA 1: Sereke -->
+  <div class="form-section">
+    <div class="form-section-title">Agahiyên Bingehîn</div>
+    <div class="form-row">
+      ${inp(`${prefix}_word`,'Peyv *',w.word,'Amojin')}
+      <div class="fg"><label>Ziman *</label>
+        <select id="${prefix}_lang">
+          ${S.languages.map(l=>`<option value="${l.code}" ${(w.lang||'ku-kb')===l.code?'selected':''}>${l.flag} ${l.name}</option>`).join('')}
+        </select>
       </div>
+    </div>
+    <div class="form-row">
+      ${inp(`${prefix}_phonetic`,'Lautschrift / Ferq-Xwendin',w.phonetic,'/a.mo.ʒin/')}
+      ${inp(`${prefix}_root`,'Kok (Reh)',w.root,'')}
+    </div>
+  </div>
+
+  <!-- BÊŞA 2: Morfolojî -->
+  <div class="form-section">
+    <div class="form-section-title">Zaniyariyên Morfolojîk</div>
+    <div class="form-row-3">
+      ${sel(`${prefix}_pos`,'Beşa Peyvan (POS)',LING.pos,w.pos)}
+      ${sel(`${prefix}_gender`,'Cins',LING.gender,w.gender)}
+      ${sel(`${prefix}_number`,'Hejmar',LING.number,w.number)}
+    </div>
+    <div class="form-row-3">
+      ${sel(`${prefix}_case`,'Hal (Kasus)',LING.case_,w.case)}
+      ${sel(`${prefix}_tense`,'Dem (Tense)',LING.tense,w.tense)}
+      ${sel(`${prefix}_aspect`,'Aspekt',LING.aspect,w.aspect)}
+    </div>
+    <div class="form-row-3">
+      ${sel(`${prefix}_mood`,'Mod (Mood)',LING.mood,w.mood)}
+      ${sel(`${prefix}_transitivity`,'Têçûyin',LING.transitivity,w.transitivity)}
+      ${sel(`${prefix}_voice`,'Deng (Voice)',LING.voice,w.voice)}
+    </div>
+    <div class="form-row">
+      ${sel(`${prefix}_person`,'Kes (Person)',LING.person,w.person)}
+      ${inp(`${prefix}_etymology`,'Etîmolojî',w.etymology,'ji erebî …')}
+    </div>
+  </div>
+
+  <!-- BÊŞA 3: Dîyalekt û Qad -->
+  <div class="form-section">
+    <div class="form-section-title">Diyalekt û Qada Semantîk</div>
+    <div class="form-row-3">
+      ${sel(`${prefix}_register`,'Register / Asteng',LING.register,w.register)}
+      ${sel(`${prefix}_semantic_field`,'Qada Manayê',LING.semantic_field,w.semantic_field)}
+      ${sel(`${prefix}_dialect_note`,'Diyalekt Not',LING.dialect_note_opts,w.dialect_note)}
+    </div>
+    ${inp(`${prefix}_dialect`,'Diyalekt',w.dialect||'Kobanî','')}
+    ${inp(`${prefix}_source`,'Çavkanî',w.source,'')}
+  </div>
+
+  <!-- BÊŞA 4: Nimûne -->
+  <div class="form-section">
+    <div class="form-section-title">Nimûne û Not</div>
+    <div class="fg"><label>Mînak (her rêzek yek hevok)</label>
+      <textarea id="${prefix}_examples" rows="3">${(w.examples||[]).filter(Boolean).join('\n')}</textarea>
+    </div>
+    <div class="fg"><label>Notên Giştî</label>
+      <textarea id="${prefix}_notes" rows="2">${w.notes||''}</textarea>
+    </div>
+  </div>
+
+  <!-- BÊŞA 5: Werger -->
+  <div class="form-section">
+    <div class="form-section-title">Werger</div>
+    <div id="${prefix}_transContainer">${transHtml}</div>
+    <button class="btn-add-trans" onclick="addTransRow('${prefix}')">+ Wergerek nû zêde bike</button>
+  </div>
+  `;
+}
+
+function transRowHtml(prefix, id, langOpts, lang, text, example) {
+  const safeText=(text||'').replace(/"/g,'&quot;');
+  const safeEx=(example||'').replace(/"/g,'&quot;');
+  return `<div class="trans-row" id="${prefix}_tr_${id}">
+    <div class="trans-row-head">
+      <select id="${prefix}_tlang_${id}">${langOpts.replace(`value="${lang}"`,`value="${lang}" selected`)}</select>
+      <button class="btn-rm-trans" onclick="document.getElementById('${prefix}_tr_${id}').remove()">Jê bibe</button>
+    </div>
+    <div class="form-row">
+      <div class="fg" style="margin-bottom:0"><label>Werger</label>
+        <input type="text" id="${prefix}_ttext_${id}" value="${safeText}" placeholder="Werger …"/>
+      </div>
+      <div class="fg" style="margin-bottom:0"><label>Mînak</label>
+        <input type="text" id="${prefix}_tex_${id}" value="${safeEx}" placeholder="Nimûneyek …"/>
+      </div>
+    </div>
+  </div>`;
+}
+
+function addTransRow(prefix) {
+  const c=window[`_transCount_${prefix}`]||0;
+  const langOpts=S.languages.map(l=>`<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
+  document.getElementById(`${prefix}_transContainer`).insertAdjacentHTML('beforeend',
+    transRowHtml(prefix,c,langOpts,'','',''));
+  window[`_transCount_${prefix}`]=c+1;
+}
+
+function collectWordData(prefix) {
+  const g=id=>document.getElementById(`${prefix}_${id}`)?.value?.trim()||'';
+  const ga=id=>{const el=document.getElementById(`${prefix}_${id}`);return el?(el.value||'').split('\n').map(s=>s.trim()).filter(Boolean):[];};
+
+  // Collect translations
+  const tc=window[`_transCount_${prefix}`]||0;
+  const translations=[];
+  for(let i=0;i<tc+20;i++){
+    const row=document.getElementById(`${prefix}_tr_${i}`);
+    if(!row) continue;
+    const lang=document.getElementById(`${prefix}_tlang_${i}`)?.value||'';
+    const text=(document.getElementById(`${prefix}_ttext_${i}`)?.value||'').trim();
+    const example=(document.getElementById(`${prefix}_tex_${i}`)?.value||'').trim();
+    if(text) translations.push({lang,text,example});
+  }
+
+  return {
+    word:g('word'),lang:g('lang'),phonetic:g('phonetic'),root:g('root'),
+    pos:g('pos'),gender:g('gender'),number:g('number'),case:g('case'),
+    tense:g('tense'),aspect:g('aspect'),mood:g('mood'),
+    transitivity:g('transitivity'),voice:g('voice'),person:g('person'),
+    etymology:g('etymology'),semantic_field:g('semantic_field'),
+    register:g('register'),dialect_note:g('dialect_note'),
+    dialect:g('dialect'),source:g('source'),
+    examples:ga('examples'),notes:g('notes'),
+    translations
+  };
+}
+
+// ── Add Word Page ──────────────────────────────────────────────────────────
+function buildAddForm() {
+  document.getElementById('addForm').innerHTML=buildWordForm('add')+
+    `<div class="form-actions">
+      <button class="btn-primary" onclick="submitAdd()">Peyv hilîne</button>
+      <button class="btn-secondary" onclick="resetAdd()">Sifir bike</button>
+    </div>`;
+}
+
+async function submitAdd() {
+  const data=collectWordData('add');
+  if(!data.word){toast('Peyv binivîse','error');return;}
+  try {
+    const r=await fetch('/api/words',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+    if(r.ok){
+      const d=await r.json();
+      toast(d._sync?.ok?'✓ Peyv hat tomarkirin û GitHub hate nûkirin!':'✓ Peyv hat tomarkirin (GitHub sync: '+( d._sync?.reason||'?')+')','success');
+      resetAdd();
+      await loadStats();
+      checkGitHub();
+    } else toast('Xeletî di tomarkirinê de','error');
+  } catch { toast('Server nayê gihîştin','error'); }
+}
+
+function resetAdd() {
+  document.getElementById('addForm').innerHTML='';
+  buildAddForm();
+}
+
+// ── Edit ───────────────────────────────────────────────────────────────────
+async function openEdit(id) {
+  try {
+    const r=await fetch(`/api/word/${id}`);
+    const w=await r.json();
+    document.getElementById('editId').value=w.id;
+    document.getElementById('editTitle').textContent='Biguherîne: '+w.word;
+    document.getElementById('editForm').innerHTML=buildWordForm('edit',w)+
+      `<div class="delete-zone">
+        <div class="delete-zone-text"><strong>Peyv jê bibe</strong>Ev nayê vegerandin.</div>
+        <button class="btn-delete" onclick="deleteWord(${w.id},'${w.word.replace(/'/g,"\\'")}')">Jê bibe</button>
+      </div>
+      <div class="form-actions">
+        <button class="btn-primary" onclick="saveEdit()">Guhertinan hilîne</button>
+        <button class="btn-secondary" onclick="closeEdit()">Betal bike</button>
+      </div>`;
+    document.getElementById('editOverlay').classList.add('open');
+    document.body.style.overflow='hidden';
+  } catch { toast('Peyv nehat barkirin','error'); }
+}
+
+async function saveEdit() {
+  const id=document.getElementById('editId').value;
+  const data=collectWordData('edit');
+  if(!data.word){toast('Peyv binivîse','error');return;}
+  try {
+    const r=await fetch(`/api/words/${id}`,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+    if(r.ok){
+      const d=await r.json();
+      toast(d._sync?.ok?'✓ Guhertin hatin hilandin û GitHub hate nûkirin!':'✓ Guhertin hatin hilandin (GitHub: '+(d._sync?.reason||'?')+')','success');
+      closeEdit();
+      if(document.getElementById('page-search').classList.contains('active')) doSearch();
+      if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
+      checkGitHub();
+    } else toast('Xeletî di hilandinê de','error');
+  } catch { toast('Server nayê gihîştin','error'); }
+}
+
+async function deleteWord(id,word) {
+  if(!confirm(`Peyva "${word}" jê bibe? Ev nayê vegerandin.`)) return;
+  try {
+    const r=await fetch(`/api/words/${id}`,{method:'DELETE'});
+    if(r.ok){
+      toast('✓ Peyv hat jêbirin','success');
+      closeEdit();
+      if(document.getElementById('page-search').classList.contains('active')) doSearch();
+      if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
+      await loadStats();
+    } else toast('Xeletî di jêbirinê de','error');
+  } catch { toast('Server nayê gihîştin','error'); }
+}
+
+function closeEdit() {
+  document.getElementById('editOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// ── Languages Page ─────────────────────────────────────────────────────────
+async function renderLangList() {
+  const list=document.getElementById('langList');
+  list.innerHTML=S.languages.map(l=>`
+    <div class="lang-card">
+      <div class="lang-flag">${l.flag||'🌐'}</div>
+      <div class="lang-info">
+        <div class="lang-name">${l.name}</div>
+        <div class="lang-code">${l.code} · ${l.dir==='rtl'?'RTL':'LTR'}</div>
+      </div>
+      ${l.builtin?`<span class="lang-builtin">Avakî</span>`:`
+        <button class="btn-icon del" onclick="deleteLang('${l.code}','${l.name.replace(/'/g,"\\'")}')">🗑</button>
+      `}
     </div>`).join('');
 }
 
-async function submitWord() {
-  const word = document.getElementById('fWord').value.trim();
-  const lang = document.getElementById('fLang').value;
-  const category = document.getElementById('fCat').value;
-  const gender = document.getElementById('fGender').value;
-  const examplesRaw = document.getElementById('fExamples').value.trim();
-  const examples = examplesRaw ? examplesRaw.split('\n').map(s=>s.trim()).filter(Boolean) : [];
-  if (!word) { showToast('Peyv binivîse'); return; }
-  const translations = TRANS_LANGS.map(l => ({
-    lang: l.code,
-    text: document.getElementById(`trans_${l.code}`).value.trim(),
-    example: document.getElementById(`ex_${l.code}`).value.trim()
-  })).filter(t => t.text);
-  if (!translations.length) { showToast('Herî kêm yek werger hewce ye'); return; }
-  try {
-    const res = await fetch('/api/words', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ word, lang, category, gender, examples, translations })
-    });
-    if (res.ok) { showToast('✓ Peyv hat tomarkirin!'); resetForm(); await loadStats(); }
-    else showToast('Xeletî di tomarkirinê de');
-  } catch { showToast('Server nayê gihîştin'); }
+function openAddLang() {
+  document.getElementById('nlCode').value='';
+  document.getElementById('nlName').value='';
+  document.getElementById('nlFlag').value='';
+  document.getElementById('addLangOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
 }
-function resetForm() {
-  ['fWord','fExamples'].forEach(id => document.getElementById(id).value = '');
-  TRANS_LANGS.forEach(l => {
-    document.getElementById(`trans_${l.code}`).value = '';
-    document.getElementById(`ex_${l.code}`).value = '';
-  });
+function closeAddLang() {
+  document.getElementById('addLangOverlay').classList.remove('open');
+  document.body.style.overflow='';
 }
 
+async function submitAddLang() {
+  const code=document.getElementById('nlCode').value.trim();
+  const name=document.getElementById('nlName').value.trim();
+  const flag=document.getElementById('nlFlag').value.trim();
+  const dir=document.getElementById('nlDir').value;
+  if(!code||!name){toast('Kod û nav pêwîst in','error');return;}
+  try {
+    const r=await fetch('/api/languages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,name,flag,dir})});
+    if(r.ok){
+      toast('✓ Ziman hat zêdekirin','success');
+      closeAddLang();
+      await loadLanguages();
+      buildLangChips();
+      renderLangList();
+      buildBrowseLangSelect();
+      buildAddForm(); // rebuild add form with new language
+    } else {
+      const e=await r.json();
+      toast(e.error||'Xeletî','error');
+    }
+  } catch { toast('Server nayê gihîştin','error'); }
+}
+
+async function deleteLang(code,name) {
+  if(!confirm(`Zimana "${name}" jê bibe?`)) return;
+  try {
+    const r=await fetch(`/api/languages/${code}`,{method:'DELETE'});
+    if(r.ok){
+      toast('✓ Ziman hat jêbirin','success');
+      await loadLanguages();
+      buildLangChips();
+      renderLangList();
+      buildBrowseLangSelect();
+    } else {
+      const e=await r.json();
+      toast(e.error||'Xeletî','error');
+    }
+  } catch { toast('Server nayê gihîştin','error'); }
+}
+
+// ── Stats ──────────────────────────────────────────────────────────────────
 async function loadStats() {
   try {
-    const res = await fetch('/api/stats');
-    const data = await res.json();
-    document.getElementById('statsGrid').innerHTML = `
-      <div class="stat-card"><div class="stat-num">${data.total}</div><div class="stat-label">Hemû têketin</div></div>
-      ${Object.entries(data.byLang||{}).map(([l,n]) => `
+    const r=await fetch('/api/stats');
+    const d=await r.json();
+    document.getElementById('statsGrid').innerHTML=`
+      <div class="stat-card"><div class="stat-num">${d.total}</div><div class="stat-label">Hemû peyv</div></div>
+      ${Object.entries(d.byLang||{}).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`
         <div class="stat-card">
           <div class="stat-num">${n}</div>
-          <div class="stat-label">${LANG_FLAGS[l]||''} ${LANG_NAMES[l]||l}</div>
+          <div class="stat-label">${LANG_FLAGS[l]||'🌐'} ${LANG_NAMES[l]||l}</div>
         </div>`).join('')}`;
-    document.getElementById('statsByCat').innerHTML = `
-      <div class="section-title">Li gorî Kategorî</div>
-      <div class="stats-grid">${Object.entries(data.byCategory||{}).map(([c,n]) => `
-        <div class="stat-card"><div class="stat-num" style="font-size:1.9rem">${n}</div><div class="stat-label">${c}</div></div>`).join('')}
-      </div>`;
+    document.getElementById('statsByPos').innerHTML=Object.keys(d.byPos||{}).length?`
+      <div class="sec-title" style="margin-top:1.5rem">Li gorî Beşa Peyvan</div>
+      <div class="stats-grid">${Object.entries(d.byPos).sort((a,b)=>b[1]-a[1]).map(([p,n])=>`
+        <div class="stat-card"><div class="stat-num" style="font-size:1.8rem">${n}</div><div class="stat-label">${p}</div></div>`).join('')}</div>`:'';
   } catch {}
 }
 
+// ── Navigation ─────────────────────────────────────────────────────────────
 function showPage(name) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.getElementById(`page-${name}`).classList.add('active');
-  document.querySelectorAll('nav button').forEach((b, i) => {
-    b.classList.toggle('active', ['search','browse','add','stats'][i] === name);
+  document.querySelectorAll('nav button').forEach((b,i)=>{
+    b.classList.toggle('active',['search','browse','add','langs','stats'][i]===name);
   });
-  if (name === 'browse') loadBrowse();
-  if (name === 'stats')  loadStats();
+  if(name==='browse'){loadBrowse();}
+  if(name==='stats'){loadStats();}
+  if(name==='langs'){renderLangList();}
 }
 
-let toastTimer;
-function showToast(msg) {
-  const t = document.getElementById('toast');
-  t.textContent = msg; t.classList.add('show');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    closeDetailModal({});closeEdit();closeAddLang();
+  }
+});
+
+// ── Toast ──────────────────────────────────────────────────────────────────
+let _tt;
+function toast(msg,type='info'){
+  const t=document.getElementById('toast');
+  t.textContent=msg;
+  t.className=`toast ${type} show`;
+  clearTimeout(_tt);
+  _tt=setTimeout(()=>t.classList.remove('show'),3500);
 }
 
 init();

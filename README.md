@@ -1,82 +1,42 @@
-# 📖 Lexikon — Mehrsprachiges Wörterbuch
+# 📖 Ferheng — Kurdî Kobanî
 
-Eine vollständige Wörterbuch-Plattform mit Deutsch, Englisch, Französisch, Spanisch und Türkisch.
+Ferhengê diyalektî Kobanî, bi hevdengkirina GitHub re.
 
-## Features
-- 🔍 Echtzeit-Suche in allen Sprachen
-- 📂 Wörter durchsuchen (nach Kategorie, Alphabet)
-- ➕ Neue Wörter hinzufügen
-- 📊 Statistik-Übersicht
-- 📱 Mobilfreundlich
-- 🚀 REST-API für alle Operationen
+## 🚀 Deployment auf Render
 
-## Lokale Entwicklung
-
-```bash
-npm install
-npm start
-# → http://localhost:3000
-```
-
-## Deployment auf Render
-
-### Option 1: Via render.yaml (empfohlen)
 1. Repo auf GitHub pushen
-2. render.com → "New +" → "Web Service"
-3. GitHub-Repo verbinden
-4. Render erkennt `render.yaml` automatisch
-5. Klick auf "Deploy" — fertig!
+2. render.com → "New +" → "Web Service" → Repo verbinden
+3. Build: `npm install` | Start: `npm start`
+4. **Environment Variables setzen** (wichtig für GitHub-Sync!):
 
-### Option 2: Manuell
-1. render.com → "New +" → "Web Service"
-2. GitHub-Repo verbinden
-3. Settings:
-   - **Build Command:** `npm install`
-   - **Start Command:** `npm start`
-   - **Environment:** Node
-4. "Create Web Service"
+| Variable | Beschreibung | Beispiel |
+|----------|-------------|---------|
+| `GITHUB_TOKEN` | Personal Access Token (Scope: `repo`) | `ghp_xxxx...` |
+| `GITHUB_OWNER` | Dein GitHub-Benutzername | `meinname` |
+| `GITHUB_REPO`  | Repository-Name | `ferheng` |
+| `GITHUB_BRANCH`| Branch (default: `main`) | `main` |
 
-## API Endpoints
+### GitHub Token erstellen:
+1. GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic)
+2. "Generate new token" → Scope: `repo` aktivieren
+3. Token kopieren → bei Render als `GITHUB_TOKEN` eintragen
 
-| Method | Endpoint | Beschreibung |
-|--------|----------|-------------|
-| GET | `/api/search?q=Haus` | Suche |
-| GET | `/api/words?lang=de` | Alle Wörter |
-| GET | `/api/word/:id` | Einzelnes Wort |
-| POST | `/api/words` | Wort hinzufügen |
-| PUT | `/api/words/:id` | Wort bearbeiten |
-| DELETE | `/api/words/:id` | Wort löschen |
-| GET | `/api/languages` | Sprachen |
-| GET | `/api/categories` | Kategorien |
-| GET | `/api/stats` | Statistiken |
+## Warum GitHub Sync?
 
-## Wörter hinzufügen (API)
+Render Free Plan setzt Dateien bei jedem Neustart zurück.
+Mit GitHub Sync werden alle Änderungen (neue Wörter, Bearbeitungen, Löschen) 
+direkt als Commit ins Repo gepusht — so gehen keine Daten verloren.
 
-```bash
-curl -X POST https://deine-app.onrender.com/api/words \
-  -H "Content-Type: application/json" \
-  -d '{
-    "word": "Welt",
-    "lang": "de",
-    "category": "Substantiv",
-    "phonetic": "/vɛlt/",
-    "examples": ["Die Welt ist rund."],
-    "translations": [
-      { "lang": "en", "text": "world", "example": "The world is round." },
-      { "lang": "fr", "text": "monde", "example": "Le monde est rond." }
-    ]
-  }'
-```
+## Linguistische Felder
 
-## Hinweis zur Datenpersistenz
-
-Die Wörter werden in `data/words.json` gespeichert. Auf Render Free Plan werden Dateien beim Neustart zurückgesetzt. Für dauerhafte Datenspeicherung empfehlen wir:
-- **Upgrade auf Render Paid Plan** (persistenter Speicher)
-- **Oder** eine externe Datenbank wie MongoDB Atlas (kostenlos) verwenden
-
-## Erweiterungsideen
-- Benutzer-Authentifizierung
-- Mehr Sprachen (Kurdisch, Arabisch, etc.)
-- Audio-Aussprache
-- Import/Export CSV
-- Sprachlern-Modus mit Karteikarten
+Jedes Wort hat folgende Felder:
+- **Beşa Peyvan (POS)**: Navdêr, Lêker, Rengdêr, Hoker, Partikel, ...
+- **Cins (Genus)**: Mê, Nêr, Hevpar
+- **Hejmar**: Yekjimar, Pirjimar, Berhevok
+- **Hal (Kasus)**: Nominatîv, Oblîk, Ergatîv, Absolutîv, ...
+- **Dem (Tempus)**: Niha, Borî, Bê, ...
+- **Aspekt**: Temam, Netemam, Domdar, ...
+- **Mod**: Nîşanî, Şertî, Xwest/Emrî, ...
+- **Têçûyin**: Transitîv, Nâtransitîv
+- **Deng (Diathese)**: Çalak, Pasîv, Navend
+- **Etîmolojî**, **Register**, **Qada Manayê**, **Diyalekt Not**
