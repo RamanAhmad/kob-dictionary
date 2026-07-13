@@ -1,0 +1,13 @@
+node_modules/
+.env
+data/history.jsonl
+
+# Local planning/ops notes — never meant for the public repo. Real server details,
+# infra layout, and process notes live here on disk only, not on GitHub.
+server_setup_info.md
+questions.md
+actual_migration_work.md
+DEPLOY.md
+SERVER_DEPLOYMENT_STEPS.md
+TODO.md
+.env.example

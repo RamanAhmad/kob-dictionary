@@ -1,0 +1,18 @@
+services:
+  kob-dictionary:
+    build: .
+    container_name: kob-dictionary
+    env_file:
+      - .env
+    ports:
+      # Bound to localhost only — nginx on the host is what the outside world talks to.
+      # Change the host-side "3000" if that port is already taken (see server_setup_info.md).
+      - "127.0.0.1:3000:3000"
+    volumes:
+      # Bind-mounted so words.json/languages.json/history.jsonl persist on the host
+      # and survive image rebuilds.
+      - ./data:/app/data
+
+    # Deliberately no restart policy — this is a short-lived annotation project, not a
+    # service that needs to survive crashes unattended. `docker compose up -d` again
+    # after a reboot is enough. Add `restart: unless-stopped` here if that ever changes.

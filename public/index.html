@@ -27,9 +27,7 @@ header{background:var(--ink);position:sticky;top:0;z-index:100;box-shadow:0 2px 
 nav{display:flex;gap:.1rem;margin-left:auto}
 nav button{background:none;border:none;color:rgba(245,240,232,.6);font-family:var(--mono);font-size:.75rem;padding:.38rem .75rem;cursor:pointer;border-radius:4px;transition:all .2s;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
 nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--gold)}
-.gh-status{display:flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.7rem;padding:.25rem .6rem;border-radius:4px;margin-left:.5rem;flex-shrink:0}
-.gh-status.ok{background:rgba(42,110,63,.2);color:#5cb878}
-.gh-status.warn{background:rgba(201,134,10,.15);color:var(--gold)}
+.annotator-badge{display:flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.7rem;padding:.25rem .6rem;border-radius:4px;margin-left:.5rem;flex-shrink:0;background:rgba(201,134,10,.15);color:var(--gold);cursor:pointer;border:none}
 
 /* ── HERO ── */
 .hero{background:var(--ink);padding:2.5rem 1.5rem 1.75rem;position:relative;overflow:hidden}
@@ -114,6 +112,11 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
 .ling-key{font-family:var(--mono);font-size:.66rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:.05rem}
 .modal-btn-edit{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1.1rem;background:var(--gold-bg);border:1px solid rgba(201,134,10,.3);border-radius:6px;color:var(--gold);font-family:var(--mono);font-size:.78rem;cursor:pointer;transition:all .2s;margin-top:.5rem}
 .modal-btn-edit:hover{background:rgba(201,134,10,.14);border-color:var(--gold)}
+
+/* ── HISTORY ── */
+.hist-item{border:1px solid var(--border);border-radius:8px;padding:.7rem .9rem;margin-bottom:.55rem;background:#fff;font-size:.8rem}
+.hist-meta{color:var(--muted);margin-bottom:.3rem}
+.hist-change{display:block;font-family:var(--mono);font-size:.76rem;color:var(--ink);margin-bottom:.3rem}
 
 /* ── BROWSE ── */
 .browse-controls{display:flex;gap:.75rem;margin-bottom:1.5rem;flex-wrap:wrap;align-items:center}
@@ -204,7 +207,7 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
   .form-row,.form-row-3{grid-template-columns:1fr}
   .modal,.overlay-box{padding:1.4rem}
   .hero{padding:1.75rem 1rem 1.4rem}
-  .gh-status span:last-child{display:none}
+  .annotator-badge span:last-child{display:none}
 }
 </style>
 </head>
@@ -220,9 +223,9 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
       <button onclick="showPage('langs')">Ziman</button>
       <button onclick="showPage('stats')">Statîstîk</button>
     </nav>
-    <div class="gh-status warn" id="ghStatus" title="GitHub Sync">
-      <span>⟳</span><span>GitHub</span>
-    </div>
+    <button class="annotator-badge" id="annotatorBadge" title="Guhertina navê/PIN" onclick="openAuthOverlay()">
+      <span>👤</span><span id="annotatorBadgeName">Têketin</span>
+    </button>
   </div>
 </header>
 
@@ -278,7 +281,7 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
   <div class="page" id="page-add">
     <div class="form-card">
       <h2 class="form-card-title">Peyva nû zêde bike</h2>
-      <p class="form-card-desc">Hemû têketin di ferhengê de tên tomarkirin û bi GitHub re tên hevdengkirin.</p>
+      <p class="form-card-desc">Hemû têketin rasterast di ferhengê de tên tomarkirin.</p>
       <div id="addForm"></div>
     </div>
   </div>
@@ -302,7 +305,7 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
     <div id="statsGrid" class="stats-grid"></div>
     <div id="statsByPos"></div>
     <div style="margin-top:1.5rem">
-      <a href="/api/export" class="btn-secondary" style="display:inline-flex;align-items:center;gap:.4rem;text-decoration:none">
+      <a href="api/export" class="btn-secondary" style="display:inline-flex;align-items:center;gap:.4rem;text-decoration:none">
         ⬇ Daneyan dakêşin (JSON)
       </a>
     </div>
@@ -324,7 +327,7 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
   <div class="overlay-box">
     <button class="overlay-close" onclick="closeEdit()">✕</button>
     <h2 class="form-card-title" id="editTitle">Peyv biguherîne</h2>
-    <p class="form-card-desc">Guhertinan bike û hilîne — dê rasterast di GitHub de jî bê nûkirin.</p>
+    <p class="form-card-desc">Guhertinan bike û hilîne — rewşa berê tê tomarkirin, tu dikarî her gav vegerî.</p>
     <input type="hidden" id="editId"/>
     <div id="editForm"></div>
   </div>
@@ -359,6 +362,24 @@ nav button:hover,nav button.active{background:rgba(201,134,10,.18);color:var(--g
   </div>
 </div>
 
+<!-- AUTH OVERLAY -->
+<div class="overlay" id="authOverlay">
+  <div class="overlay-box" style="max-width:400px">
+    <button class="overlay-close" onclick="closeAuthOverlay()">✕</button>
+    <h2 class="form-card-title">Têketin</h2>
+    <p class="form-card-desc">Ji kerema xwe navê xwe û koda destûrê (PIN) binivîse da tu karibî têkevî û biguherînî.</p>
+    <div class="fg"><label>Navê te</label>
+      <input type="text" id="authName" placeholder="Nav..." autocomplete="off"/>
+    </div>
+    <div class="fg"><label>PIN</label>
+      <input type="password" id="authPin" placeholder="••••" autocomplete="off"/>
+    </div>
+    <div class="form-actions">
+      <button class="btn-primary" onclick="submitAuth()">Bidome</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
@@ -386,14 +407,70 @@ const LANG_NAMES={'ku-kb':'Kobanî','ku':'Kurmancî','ar':'Erebî','de':'Deutsch
 const LANG_FLAGS={'ku-kb':'🟡','ku':'🔴','ar':'🟢','de':'🇩🇪','en':'🇬🇧','fr':'🇫🇷','es':'🇪🇸','tr':'🇹🇷'};
 
 function langTag(code) {
-  const cl = `lang-tag lt-${code}`;
-  const lbl = code.replace('-','_');
-  const hasCls = document.querySelector(`.lt-${lbl}`);
-  return `<span class="lang-tag lt-${hasCls ? lbl : 'default'}">${code.toUpperCase()}</span>`;
+  const safeCode = String(code||'');
+  const lbl = safeCode.replace(/[^a-z0-9_-]/gi,'_').replace(/-/g,'_');
+  const hasCls = document.querySelector(`.lt-${CSS.escape(lbl)}`);
+  return `<span class="lang-tag lt-${hasCls ? lbl : 'default'}">${esc(safeCode.toUpperCase())}</span>`;
+}
+
+// ── HTML escaping (user-submitted content must never be inserted raw) ───────
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+// ── Auth (shared PIN gates writes; name is just for attribution) ────────────
+function authHeaders() {
+  return {
+    'X-Annotator-Name': localStorage.getItem('annotatorName') || '',
+    'X-Annotator-Pin': localStorage.getItem('annotatorPin') || ''
+  };
+}
+async function authFetch(url, opts={}) {
+  opts.headers = { ...(opts.headers||{}), ...authHeaders() };
+  const r = await fetch(url, opts);
+  if (r.status === 401) {
+    localStorage.removeItem('annotatorPin');
+    toast('PIN xelet e — ji nû ve binivîse','error');
+    updateAnnotatorBadge();
+  }
+  return r;
+}
+let _pendingAuthAction = null;
+function withAuth(action) {
+  if (localStorage.getItem('annotatorName') && localStorage.getItem('annotatorPin')) { action(); return; }
+  _pendingAuthAction = action;
+  openAuthOverlay();
+}
+function openAuthOverlay() {
+  document.getElementById('authName').value = localStorage.getItem('annotatorName') || '';
+  document.getElementById('authPin').value = '';
+  document.getElementById('authOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeAuthOverlay() {
+  document.getElementById('authOverlay').classList.remove('open');
+  document.body.style.overflow='';
+  _pendingAuthAction=null;
+}
+function submitAuth() {
+  const name = document.getElementById('authName').value.trim();
+  const pin = document.getElementById('authPin').value.trim();
+  if (!name || !pin) { toast('Nav û PIN pêwîst in','error'); return; }
+  localStorage.setItem('annotatorName', name);
+  localStorage.setItem('annotatorPin', pin);
+  updateAnnotatorBadge();
+  document.getElementById('authOverlay').classList.remove('open');
+  document.body.style.overflow='';
+  const fn=_pendingAuthAction; _pendingAuthAction=null;
+  if (fn) fn();
+}
+function updateAnnotatorBadge() {
+  document.getElementById('annotatorBadgeName').textContent = localStorage.getItem('annotatorName') || 'Têketin';
 }
 
 // ── Init ───────────────────────────────────────────────────────────────────
 async function init() {
+  updateAnnotatorBadge();
   await loadLanguages();
   buildLangChips();
   buildAlpha();
@@ -402,7 +479,6 @@ async function init() {
   await loadCategories();
   await loadBrowse();
   await loadStats();
-  checkGitHub();
 
   const inp = document.getElementById('searchInput');
   inp.addEventListener('keydown', e => { if(e.key==='Enter') doSearch(); });
@@ -410,31 +486,14 @@ async function init() {
 }
 
 async function loadLanguages() {
-  try { const r=await fetch('/api/languages'); S.languages=await r.json(); }
+  try { const r=await fetch('api/languages'); S.languages=await r.json(); }
   catch { S.languages=[]; }
-}
-
-async function checkGitHub() {
-  try {
-    const r = await fetch('/api/github-status');
-    const d = await r.json();
-    const el = document.getElementById('ghStatus');
-    if(d.configured) {
-      el.className='gh-status ok';
-      el.innerHTML=`<span>✓</span><span>${d.owner}/${d.repo}</span>`;
-      el.title=`GitHub sync aktîv: ${d.owner}/${d.repo} (${d.branch})`;
-    } else {
-      el.className='gh-status warn';
-      el.innerHTML=`<span>⚠</span><span>GitHub ne mîheng</span>`;
-      el.title='GITHUB_TOKEN, GITHUB_OWNER, GITHUB_REPO env vars ne hatine danîn';
-    }
-  } catch {}
 }
 
 function buildLangChips() {
   const bar = document.getElementById('langChips');
   bar.innerHTML=`<button class="lang-chip active" onclick="setLang(this,'')">Hemû</button>`+
-    S.languages.map(l=>`<button class="lang-chip" onclick="setLang(this,'${l.code}')">${l.flag} ${l.name}</button>`).join('');
+    S.languages.map(l=>`<button class="lang-chip" onclick="setLang(this,'${esc(l.code)}')">${esc(l.flag)} ${esc(l.name)}</button>`).join('');
 }
 
 function setLang(btn, lang) {
@@ -459,7 +518,7 @@ async function doSearch() {
   document.getElementById('searchState').style.display='none';
   try {
     const lang=S.activeLang||'ku-kb';
-    const r=await fetch(`/api/search?q=${encodeURIComponent(q)}&lang=${lang}`);
+    const r=await fetch(`api/search?q=${encodeURIComponent(q)}&lang=${encodeURIComponent(lang)}`);
     renderResults(await r.json());
   } catch { toast('Xeletî di lêgerînê de','error'); }
 }
@@ -476,38 +535,38 @@ function renderResults(words) {
 
 function card(w) {
   const trans=(w.translations||[]).slice(0,3).map(t=>
-    `<li>${langTag(t.lang)}<span class="translation-text">${t.text}</span></li>`
+    `<li>${langTag(t.lang)}<span class="translation-text">${esc(t.text)}</span></li>`
   ).join('');
   const ex=w.translations?.[0]?.example||w.examples?.[0]||'';
   return `<div class="word-card" onclick="openDetail(${w.id})">
     <button class="edit-card-btn" onclick="event.stopPropagation();openEdit(${w.id})" title="Biguherîne">✏️</button>
     <div class="card-head">
       <div>
-        <div class="card-word">${w.word}</div>
-        ${w.phonetic?`<div class="card-phonetic">${w.phonetic}</div>`:''}
+        <div class="card-word">${esc(w.word)}</div>
+        ${w.phonetic?`<div class="card-phonetic">${esc(w.phonetic)}</div>`:''}
       </div>
       <div class="card-badges">
-        ${w.pos?`<span class="badge badge-pos">${w.pos}</span>`:''}
-        ${w.gender?`<span class="badge badge-gender">${w.gender}</span>`:''}
-        ${w.dialect?`<span class="badge badge-dial">${w.dialect}</span>`:''}
+        ${w.pos?`<span class="badge badge-pos">${esc(w.pos)}</span>`:''}
+        ${w.gender?`<span class="badge badge-gender">${esc(w.gender)}</span>`:''}
+        ${w.dialect?`<span class="badge badge-dial">${esc(w.dialect)}</span>`:''}
       </div>
     </div>
     <ul class="card-translations">${trans}</ul>
-    ${ex?`<div class="card-example">${ex}</div>`:''}
+    ${ex?`<div class="card-example">${esc(ex)}</div>`:''}
   </div>`;
 }
 
 // ── Browse ─────────────────────────────────────────────────────────────────
 function buildBrowseLangSelect() {
   const sel=document.getElementById('browseLang');
-  sel.innerHTML=S.languages.map(l=>`<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
+  sel.innerHTML=S.languages.map(l=>`<option value="${esc(l.code)}">${esc(l.flag)} ${esc(l.name)}</option>`).join('');
 }
 
 async function loadBrowse() {
   const lang=document.getElementById('browseLang')?.value||'ku-kb';
   const pos=document.getElementById('browsePOS')?.value||'';
   try {
-    let url=`/api/words?lang=${lang}&page=${S.browsePage}&limit=18`;
+    let url=`api/words?lang=${encodeURIComponent(lang)}&page=${S.browsePage}&limit=18`;
     if(pos) url+=`&pos=${encodeURIComponent(pos)}`;
     const r=await fetch(url);
     const d=await r.json();
@@ -548,24 +607,24 @@ function filterLetter(btn,l) {
 
 async function loadCategories() {
   try {
-    const r=await fetch('/api/categories');
+    const r=await fetch('api/categories');
     const cats=await r.json();
     const sel=document.getElementById('browsePOS');
-    if(sel) cats.forEach(c=>{if(c)sel.innerHTML+=`<option value="${c}">${c}</option>`;});
+    if(sel) cats.forEach(c=>{if(c)sel.innerHTML+=`<option value="${esc(c)}">${esc(c)}</option>`;});
   } catch {}
 }
 
 // ── Detail Modal ───────────────────────────────────────────────────────────
 async function openDetail(id) {
   try {
-    const r=await fetch(`/api/word/${id}`);
+    const r=await fetch(`api/word/${id}`);
     const w=await r.json();
     const trans=(w.translations||[]).map(t=>`
       <li class="modal-trans-item">
         ${langTag(t.lang)}
         <div>
-          <div class="modal-trans-word">${t.text}</div>
-          ${t.example?`<div class="modal-trans-ex">${t.example}</div>`:''}
+          <div class="modal-trans-word">${esc(t.text)}</div>
+          ${t.example?`<div class="modal-trans-ex">${esc(t.example)}</div>`:''}
         </div>
       </li>`).join('');
 
@@ -579,23 +638,23 @@ async function openDetail(id) {
     const lingHtml=lingFields.length?`
       <div class="sec-title" style="margin-top:1.25rem">Zaniyariyên Ziman-Zanistî</div>
       <div class="modal-ling-grid">
-        ${lingFields.map(([k,v])=>`<div class="ling-item"><span class="ling-key">${k}</span>${v}</div>`).join('')}
+        ${lingFields.map(([k,v])=>`<div class="ling-item"><span class="ling-key">${esc(k)}</span>${esc(v)}</div>`).join('')}
       </div>`:'';
 
     const exHtml=(w.examples||[]).filter(Boolean).length?`
       <div class="sec-title" style="margin-top:1.25rem">Nimûne</div>
-      <ul class="modal-examples">${w.examples.filter(Boolean).map(e=>`<li>${e}</li>`).join('')}</ul>`:'';
+      <ul class="modal-examples">${w.examples.filter(Boolean).map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`:'';
 
-    const notesHtml=w.notes?`<div style="margin-top:1rem;font-size:.83rem;color:var(--muted);font-style:italic">${w.notes}</div>`:'';
+    const notesHtml=w.notes?`<div style="margin-top:1rem;font-size:.83rem;color:var(--muted);font-style:italic">${esc(w.notes)}</div>`:'';
 
     document.getElementById('modalBody').innerHTML=`
-      <div class="modal-word">${w.word}</div>
+      <div class="modal-word">${esc(w.word)}</div>
       <div class="modal-meta">
         ${langTag(w.lang)}
-        ${w.pos?`<span class="badge badge-pos">${w.pos}</span>`:''}
-        ${w.gender?`<span class="badge badge-gender">${w.gender}</span>`:''}
-        ${w.dialect?`<span class="badge badge-dial">${w.dialect}</span>`:''}
-        ${w.phonetic?`<span style="font-family:var(--mono);font-size:.82rem;color:var(--muted)">${w.phonetic}</span>`:''}
+        ${w.pos?`<span class="badge badge-pos">${esc(w.pos)}</span>`:''}
+        ${w.gender?`<span class="badge badge-gender">${esc(w.gender)}</span>`:''}
+        ${w.dialect?`<span class="badge badge-dial">${esc(w.dialect)}</span>`:''}
+        ${w.phonetic?`<span style="font-family:var(--mono);font-size:.82rem;color:var(--muted)">${esc(w.phonetic)}</span>`:''}
       </div>
       ${trans?`<div class="sec-title">Werger</div><ul class="modal-translations">${trans}</ul>`:''}
       ${lingHtml}${exHtml}${notesHtml}
@@ -613,20 +672,20 @@ function closeDetailModal(e) {
 
 // ── Word Form Builder ──────────────────────────────────────────────────────
 function sel(id, label, opts, val='') {
-  return `<div class="fg"><label>${label}</label>
+  return `<div class="fg"><label>${esc(label)}</label>
     <select id="${id}">
       <option value="">—</option>
-      ${opts.map(o=>`<option value="${o}" ${val===o?'selected':''}>${o}</option>`).join('')}
+      ${opts.map(o=>`<option value="${esc(o)}" ${val===o?'selected':''}>${esc(o)}</option>`).join('')}
     </select></div>`;
 }
 function inp(id, label, val='', placeholder='') {
-  return `<div class="fg"><label>${label}</label>
-    <input type="text" id="${id}" value="${(val||'').replace(/"/g,'&quot;')}" placeholder="${placeholder}"/></div>`;
+  return `<div class="fg"><label>${esc(label)}</label>
+    <input type="text" id="${id}" value="${esc(val)}" placeholder="${esc(placeholder)}"/></div>`;
 }
 
 function buildWordForm(prefix, w={}, transIdStart=0) {
   const langOpts=S.languages.map(l=>
-    `<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
+    `<option value="${esc(l.code)}">${esc(l.flag)} ${esc(l.name)}</option>`).join('');
 
   let transHtml='';
   let tc=transIdStart;
@@ -645,7 +704,7 @@ function buildWordForm(prefix, w={}, transIdStart=0) {
       ${inp(`${prefix}_word`,'Peyv *',w.word,'Amojin')}
       <div class="fg"><label>Ziman *</label>
         <select id="${prefix}_lang">
-          ${S.languages.map(l=>`<option value="${l.code}" ${(w.lang||'ku-kb')===l.code?'selected':''}>${l.flag} ${l.name}</option>`).join('')}
+          ${S.languages.map(l=>`<option value="${esc(l.code)}" ${(w.lang||'ku-kb')===l.code?'selected':''}>${esc(l.flag)} ${esc(l.name)}</option>`).join('')}
         </select>
       </div>
     </div>
@@ -695,10 +754,10 @@ function buildWordForm(prefix, w={}, transIdStart=0) {
   <div class="form-section">
     <div class="form-section-title">Nimûne û Not</div>
     <div class="fg"><label>Mînak (her rêzek yek hevok)</label>
-      <textarea id="${prefix}_examples" rows="3">${(w.examples||[]).filter(Boolean).join('\n')}</textarea>
+      <textarea id="${prefix}_examples" rows="3">${esc((w.examples||[]).filter(Boolean).join('\n'))}</textarea>
     </div>
     <div class="fg"><label>Notên Giştî</label>
-      <textarea id="${prefix}_notes" rows="2">${w.notes||''}</textarea>
+      <textarea id="${prefix}_notes" rows="2">${esc(w.notes||'')}</textarea>
     </div>
   </div>
 
@@ -712,8 +771,8 @@ function buildWordForm(prefix, w={}, transIdStart=0) {
 }
 
 function transRowHtml(prefix, id, langOpts, lang, text, example) {
-  const safeText=(text||'').replace(/"/g,'&quot;');
-  const safeEx=(example||'').replace(/"/g,'&quot;');
+  const safeText=esc(text||'');
+  const safeEx=esc(example||'');
   return `<div class="trans-row" id="${prefix}_tr_${id}">
     <div class="trans-row-head">
       <select id="${prefix}_tlang_${id}">${langOpts.replace(`value="${lang}"`,`value="${lang}" selected`)}</select>
@@ -732,7 +791,7 @@ function transRowHtml(prefix, id, langOpts, lang, text, example) {
 
 function addTransRow(prefix) {
   const c=window[`_transCount_${prefix}`]||0;
-  const langOpts=S.languages.map(l=>`<option value="${l.code}">${l.flag} ${l.name}</option>`).join('');
+  const langOpts=S.languages.map(l=>`<option value="${esc(l.code)}">${esc(l.flag)} ${esc(l.name)}</option>`).join('');
   document.getElementById(`${prefix}_transContainer`).insertAdjacentHTML('beforeend',
     transRowHtml(prefix,c,langOpts,'','',''));
   window[`_transCount_${prefix}`]=c+1;
@@ -776,19 +835,19 @@ function buildAddForm() {
     </div>`;
 }
 
-async function submitAdd() {
+function submitAdd() {
   const data=collectWordData('add');
   if(!data.word){toast('Peyv binivîse','error');return;}
-  try {
-    const r=await fetch('/api/words',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
-    if(r.ok){
-      const d=await r.json();
-      toast(d._sync?.ok?'✓ Peyv hat tomarkirin û GitHub hate nûkirin!':'✓ Peyv hat tomarkirin (GitHub sync: '+( d._sync?.reason||'?')+')','success');
-      resetAdd();
-      await loadStats();
-      checkGitHub();
-    } else toast('Xeletî di tomarkirinê de','error');
-  } catch { toast('Server nayê gihîştin','error'); }
+  withAuth(async () => {
+    try {
+      const r=await authFetch('api/words',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      if(r.ok){
+        toast('✓ Peyv hat tomarkirin','success');
+        resetAdd();
+        await loadStats();
+      } else if(r.status!==401) toast('Xeletî di tomarkirinê de','error');
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
 }
 
 function resetAdd() {
@@ -799,53 +858,58 @@ function resetAdd() {
 // ── Edit ───────────────────────────────────────────────────────────────────
 async function openEdit(id) {
   try {
-    const r=await fetch(`/api/word/${id}`);
+    const r=await fetch(`api/word/${id}`);
     const w=await r.json();
     document.getElementById('editId').value=w.id;
     document.getElementById('editTitle').textContent='Biguherîne: '+w.word;
     document.getElementById('editForm').innerHTML=buildWordForm('edit',w)+
       `<div class="delete-zone">
-        <div class="delete-zone-text"><strong>Peyv jê bibe</strong>Ev nayê vegerandin.</div>
-        <button class="btn-delete" onclick="deleteWord(${w.id},'${w.word.replace(/'/g,"\\'")}')">Jê bibe</button>
+        <div class="delete-zone-text"><strong>Peyv jê bibe</strong>Rewşa berê di dîrokê de dimîne.</div>
+        <button class="btn-delete" onclick="deleteWord(${w.id})">Jê bibe</button>
       </div>
       <div class="form-actions">
         <button class="btn-primary" onclick="saveEdit()">Guhertinan hilîne</button>
         <button class="btn-secondary" onclick="closeEdit()">Betal bike</button>
-      </div>`;
+      </div>
+      <div id="editHistory"></div>`;
     document.getElementById('editOverlay').classList.add('open');
     document.body.style.overflow='hidden';
+    loadWordHistory(w.id);
   } catch { toast('Peyv nehat barkirin','error'); }
 }
 
-async function saveEdit() {
+function saveEdit() {
   const id=document.getElementById('editId').value;
   const data=collectWordData('edit');
   if(!data.word){toast('Peyv binivîse','error');return;}
-  try {
-    const r=await fetch(`/api/words/${id}`,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
-    if(r.ok){
-      const d=await r.json();
-      toast(d._sync?.ok?'✓ Guhertin hatin hilandin û GitHub hate nûkirin!':'✓ Guhertin hatin hilandin (GitHub: '+(d._sync?.reason||'?')+')','success');
-      closeEdit();
-      if(document.getElementById('page-search').classList.contains('active')) doSearch();
-      if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
-      checkGitHub();
-    } else toast('Xeletî di hilandinê de','error');
-  } catch { toast('Server nayê gihîştin','error'); }
+  withAuth(async () => {
+    try {
+      const r=await authFetch(`api/words/${id}`,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      if(r.ok){
+        toast('✓ Guhertin hatin hilandin','success');
+        closeEdit();
+        if(document.getElementById('page-search').classList.contains('active')) doSearch();
+        if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
+      } else if(r.status!==401) toast('Xeletî di hilandinê de','error');
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
 }
 
-async function deleteWord(id,word) {
-  if(!confirm(`Peyva "${word}" jê bibe? Ev nayê vegerandin.`)) return;
-  try {
-    const r=await fetch(`/api/words/${id}`,{method:'DELETE'});
-    if(r.ok){
-      toast('✓ Peyv hat jêbirin','success');
-      closeEdit();
-      if(document.getElementById('page-search').classList.contains('active')) doSearch();
-      if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
-      await loadStats();
-    } else toast('Xeletî di jêbirinê de','error');
-  } catch { toast('Server nayê gihîştin','error'); }
+function deleteWord(id) {
+  const word=document.getElementById('edit_word')?.value||'';
+  if(!confirm(`Peyva "${word}" jê bibe? Rewşa berê di dîrokê de dimîne û tu dikarî vegerînî.`)) return;
+  withAuth(async () => {
+    try {
+      const r=await authFetch(`api/words/${id}`,{method:'DELETE'});
+      if(r.ok){
+        toast('✓ Peyv hat jêbirin','success');
+        closeEdit();
+        if(document.getElementById('page-search').classList.contains('active')) doSearch();
+        if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
+        await loadStats();
+      } else if(r.status!==401) toast('Xeletî di jêbirinê de','error');
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
 }
 
 function closeEdit() {
@@ -853,18 +917,60 @@ function closeEdit() {
   document.body.style.overflow='';
 }
 
+// ── History ───────────────────────────────────────────────────────────────
+async function loadWordHistory(id) {
+  const box=document.getElementById('editHistory');
+  if(!box) return;
+  box.innerHTML='<div class="sec-title" style="margin-top:1.5rem">Dîrok</div><div style="font-size:.8rem;color:var(--muted)">Bar dibe…</div>';
+  try {
+    const r=await fetch(`api/words/${id}/history`);
+    const hist=await r.json();
+    if(!hist.length){
+      box.innerHTML='<div class="sec-title" style="margin-top:1.5rem">Dîrok</div><div style="font-size:.8rem;color:var(--muted)">Dîrokek tune ye.</div>';
+      return;
+    }
+    const labels={create:'Hate afirandin',update:'Hate guherandin',delete:'Hate jêbirin',restore:'Hate vegerandin'};
+    box.innerHTML='<div class="sec-title" style="margin-top:1.5rem">Dîrok</div><div class="history-list">'+
+      hist.map(h=>{
+        const wb=h.before?.word, wa=h.after?.word;
+        const change=(wb!==wa)?`<span class="hist-change">${esc(wb||'—')} → ${esc(wa||'—')}</span>`:'';
+        return `<div class="hist-item">
+          <div class="hist-meta"><strong>${esc(labels[h.action]||h.action)}</strong> · ${esc(h.user)} · ${esc(new Date(h.at).toLocaleString('de-DE'))}</div>
+          ${change}
+          <button class="btn-secondary" style="font-size:.7rem;padding:.3rem .6rem" onclick="restoreVersion(${id},'${h.at}')">Vê rewşê vegerîne</button>
+        </div>`;
+      }).join('')+'</div>';
+  } catch { box.innerHTML=''; }
+}
+
+function restoreVersion(id, at) {
+  if(!confirm('Vê guhertinê vegerîne? Rewşa heyî dê biguhere (lê ew jî di dîrokê de dimîne).')) return;
+  withAuth(async () => {
+    try {
+      const r=await authFetch(`api/words/${id}/restore`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({at})});
+      if(r.ok){
+        toast('✓ Hat vegerandin','success');
+        closeEdit();
+        if(document.getElementById('page-search').classList.contains('active')) doSearch();
+        if(document.getElementById('page-browse').classList.contains('active')) loadBrowse();
+        await loadStats();
+      } else if(r.status!==401) toast('Xeletî di vegerandinê de','error');
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
+}
+
 // ── Languages Page ─────────────────────────────────────────────────────────
 async function renderLangList() {
   const list=document.getElementById('langList');
   list.innerHTML=S.languages.map(l=>`
     <div class="lang-card">
-      <div class="lang-flag">${l.flag||'🌐'}</div>
+      <div class="lang-flag">${esc(l.flag||'🌐')}</div>
       <div class="lang-info">
-        <div class="lang-name">${l.name}</div>
-        <div class="lang-code">${l.code} · ${l.dir==='rtl'?'RTL':'LTR'}</div>
+        <div class="lang-name">${esc(l.name)}</div>
+        <div class="lang-code">${esc(l.code)} · ${l.dir==='rtl'?'RTL':'LTR'}</div>
       </div>
       ${l.builtin?`<span class="lang-builtin">Avakî</span>`:`
-        <button class="btn-icon del" onclick="deleteLang('${l.code}','${l.name.replace(/'/g,"\\'")}')">🗑</button>
+        <button class="btn-icon del" onclick="deleteLang('${esc(l.code)}')">🗑</button>
       `}
     </div>`).join('');
 }
@@ -881,62 +987,67 @@ function closeAddLang() {
   document.body.style.overflow='';
 }
 
-async function submitAddLang() {
+function submitAddLang() {
   const code=document.getElementById('nlCode').value.trim();
   const name=document.getElementById('nlName').value.trim();
   const flag=document.getElementById('nlFlag').value.trim();
   const dir=document.getElementById('nlDir').value;
   if(!code||!name){toast('Kod û nav pêwîst in','error');return;}
-  try {
-    const r=await fetch('/api/languages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,name,flag,dir})});
-    if(r.ok){
-      toast('✓ Ziman hat zêdekirin','success');
-      closeAddLang();
-      await loadLanguages();
-      buildLangChips();
-      renderLangList();
-      buildBrowseLangSelect();
-      buildAddForm(); // rebuild add form with new language
-    } else {
-      const e=await r.json();
-      toast(e.error||'Xeletî','error');
-    }
-  } catch { toast('Server nayê gihîştin','error'); }
+  withAuth(async () => {
+    try {
+      const r=await authFetch('api/languages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,name,flag,dir})});
+      if(r.ok){
+        toast('✓ Ziman hat zêdekirin','success');
+        closeAddLang();
+        await loadLanguages();
+        buildLangChips();
+        renderLangList();
+        buildBrowseLangSelect();
+        buildAddForm(); // rebuild add form with new language
+      } else if(r.status!==401) {
+        const e=await r.json();
+        toast(e.error||'Xeletî','error');
+      }
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
 }
 
-async function deleteLang(code,name) {
+function deleteLang(code) {
+  const name=S.languages.find(l=>l.code===code)?.name||code;
   if(!confirm(`Zimana "${name}" jê bibe?`)) return;
-  try {
-    const r=await fetch(`/api/languages/${code}`,{method:'DELETE'});
-    if(r.ok){
-      toast('✓ Ziman hat jêbirin','success');
-      await loadLanguages();
-      buildLangChips();
-      renderLangList();
-      buildBrowseLangSelect();
-    } else {
-      const e=await r.json();
-      toast(e.error||'Xeletî','error');
-    }
-  } catch { toast('Server nayê gihîştin','error'); }
+  withAuth(async () => {
+    try {
+      const r=await authFetch(`api/languages/${encodeURIComponent(code)}`,{method:'DELETE'});
+      if(r.ok){
+        toast('✓ Ziman hat jêbirin','success');
+        await loadLanguages();
+        buildLangChips();
+        renderLangList();
+        buildBrowseLangSelect();
+      } else if(r.status!==401) {
+        const e=await r.json();
+        toast(e.error||'Xeletî','error');
+      }
+    } catch { toast('Server nayê gihîştin','error'); }
+  });
 }
 
 // ── Stats ──────────────────────────────────────────────────────────────────
 async function loadStats() {
   try {
-    const r=await fetch('/api/stats');
+    const r=await fetch('api/stats');
     const d=await r.json();
     document.getElementById('statsGrid').innerHTML=`
       <div class="stat-card"><div class="stat-num">${d.total}</div><div class="stat-label">Hemû peyv</div></div>
       ${Object.entries(d.byLang||{}).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`
         <div class="stat-card">
           <div class="stat-num">${n}</div>
-          <div class="stat-label">${LANG_FLAGS[l]||'🌐'} ${LANG_NAMES[l]||l}</div>
+          <div class="stat-label">${esc(LANG_FLAGS[l]||'🌐')} ${esc(LANG_NAMES[l]||l)}</div>
         </div>`).join('')}`;
     document.getElementById('statsByPos').innerHTML=Object.keys(d.byPos||{}).length?`
       <div class="sec-title" style="margin-top:1.5rem">Li gorî Beşa Peyvan</div>
       <div class="stats-grid">${Object.entries(d.byPos).sort((a,b)=>b[1]-a[1]).map(([p,n])=>`
-        <div class="stat-card"><div class="stat-num" style="font-size:1.8rem">${n}</div><div class="stat-label">${p}</div></div>`).join('')}</div>`:'';
+        <div class="stat-card"><div class="stat-num" style="font-size:1.8rem">${n}</div><div class="stat-label">${esc(p)}</div></div>`).join('')}</div>`:'';
   } catch {}
 }
 

@@ -1,17 +1,22 @@
 const express = require('express');
-const cors    = require('cors');
 const path    = require('path');
 const fs      = require('fs');
 
 const app  = express();
 const PORT = process.env.PORT || 3000;
 
-app.use(cors());
-app.use(express.json({ limit: '10mb' }));
-app.use(express.static(path.join(__dirname, 'public')));
+// Mounted subpath, e.g. "/annotation/kobani/dictionary" — leave BASE_PATH unset/empty for local
+// testing at the domain root. Trailing slashes are stripped so both forms work the same.
+const BASE_PATH = (process.env.BASE_PATH || '').replace(/\/+$/, '');
 
-const WORDS_PATH = path.join(__dirname, 'data', 'words.json');
-const LANGS_PATH = path.join(__dirname, 'data', 'languages.json');
+// Shared PIN gating write access. Only two trusted collaborators use this — reading stays public.
+const ANNOTATOR_PIN = process.env.ANNOTATOR_PIN || '1234placeholder';
+
+app.use(express.json({ limit: '1mb' }));
+
+const WORDS_PATH   = path.join(__dirname, 'data', 'words.json');
+const LANGS_PATH   = path.join(__dirname, 'data', 'languages.json');
+const HISTORY_PATH = path.join(__dirname, 'data', 'history.jsonl');
 
 let wordsData = [];
 let langsData = [];
@@ -26,49 +31,28 @@ loadData();
 function saveWords() { fs.writeFileSync(WORDS_PATH, JSON.stringify(wordsData, null, 2)); }
 function saveLangs()  { fs.writeFileSync(LANGS_PATH, JSON.stringify(langsData, null, 2)); }
 
-// ── GitHub Sync ────────────────────────────────────────────────────────────────
-async function pushToGitHub(filePath, content, commitMsg) {
-  const token  = process.env.GITHUB_TOKEN;
-  const owner  = process.env.GITHUB_OWNER;
-  const repo   = process.env.GITHUB_REPO;
-  const branch = process.env.GITHUB_BRANCH || 'main';
-
-  if (!token || !owner || !repo) {
-    console.log('⚠️  GitHub sync skipped (env vars not set)');
-    return { ok: false, reason: 'env_missing' };
-  }
-
-  const repoPath = path.relative(__dirname, filePath).replace(/\\/g, '/');
-  const apiUrl   = `https://api.github.com/repos/${owner}/${repo}/contents/${repoPath}`;
-
-  try {
-    const getRes = await fetch(`${apiUrl}?ref=${branch}`, {
-      headers: { Authorization: `token ${token}`, Accept: 'application/vnd.github.v3+json' }
-    });
-    let sha;
-    if (getRes.ok) { const info = await getRes.json(); sha = info.sha; }
-
-    const body = { message: commitMsg, content: Buffer.from(content).toString('base64'), branch };
-    if (sha) body.sha = sha;
-
-    const putRes = await fetch(apiUrl, {
-      method: 'PUT',
-      headers: { Authorization: `token ${token}`, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' },
-      body: JSON.stringify(body)
-    });
-
-    if (putRes.ok) { console.log(`✅ GitHub sync: ${repoPath}`); return { ok: true }; }
-    const err = await putRes.json();
-    console.error('❌ GitHub sync:', err.message);
-    return { ok: false, reason: err.message };
-  } catch (e) {
-    console.error('❌ GitHub exception:', e.message);
-    return { ok: false, reason: e.message };
-  }
+// ── Change history ─────────────────────────────────────────────────────────────
+// Every create/update/delete/restore is appended here (before + after snapshot) so nothing
+// a collaborator writes is ever silently lost, even though writes apply immediately.
+function appendHistory(record) {
+  fs.appendFileSync(HISTORY_PATH, JSON.stringify({ at: new Date().toISOString(), ...record }) + '\n');
+}
+function readHistory(type, id) {
+  if (!fs.existsSync(HISTORY_PATH)) return [];
+  return fs.readFileSync(HISTORY_PATH, 'utf8')
+    .split('\n').filter(Boolean).map(l => JSON.parse(l))
+    .filter(r => r.type === type && String(r.id) === String(id))
+    .reverse(); // newest first
 }
 
-async function syncWords(msg) { return pushToGitHub(WORDS_PATH, JSON.stringify(wordsData, null, 2), msg); }
-async function syncLangs(msg) { return pushToGitHub(LANGS_PATH, JSON.stringify(langsData, null, 2), msg); }
+// ── Access control ───────────────────────────────────────────────────────────
+function requirePin(req, res, next) {
+  if (req.get('X-Annotator-Pin') !== ANNOTATOR_PIN) return res.status(401).json({ error: 'Invalid PIN' });
+  next();
+}
+function annotatorName(req) {
+  return (req.get('X-Annotator-Name') || 'unknown').toString().trim().slice(0, 60) || 'unknown';
+}
 
 function nextId() { return wordsData.length ? Math.max(...wordsData.map(w => w.id||0)) + 1 : 1; }
 
@@ -83,8 +67,21 @@ function emptyWord(overrides) {
   };
 }
 
+const MAX_TEXT = 500;
+function validateWord(d) {
+  if (!d.word || !String(d.word).trim()) return 'word is required';
+  if (String(d.word).length > MAX_TEXT) return 'word is too long';
+  if (!d.lang) return 'lang is required';
+  if (d.translations && d.translations.length > 100) return 'too many translations';
+  if (d.examples && d.examples.length > 100) return 'too many examples';
+  return null;
+}
+
+const router = express.Router();
+router.use(express.static(path.join(__dirname, 'public')));
+
 // ── Search ────────────────────────────────────────────────────────────────────
-app.get('/api/search', (req, res) => {
+router.get('/api/search', (req, res) => {
   const { q = '', lang } = req.query;
   if (!q.trim()) return res.json([]);
   const query = q.toLowerCase().trim();
@@ -97,13 +94,13 @@ app.get('/api/search', (req, res) => {
   res.json(results.slice(0, 30));
 });
 
-app.get('/api/word/:id', (req, res) => {
+router.get('/api/word/:id', (req, res) => {
   const entry = wordsData.find(w => w.id === parseInt(req.params.id));
   if (!entry) return res.status(404).json({ error: 'Not found' });
   res.json(entry);
 });
 
-app.get('/api/words', (req, res) => {
+router.get('/api/words', (req, res) => {
   const { lang = 'ku-kb', pos, page = 1, limit = 20, q } = req.query;
   let filtered = wordsData.filter(w => w.lang === lang);
   if (pos) filtered = filtered.filter(w => w.pos === pos);
@@ -114,92 +111,145 @@ app.get('/api/words', (req, res) => {
   res.json({ total, page: parseInt(page), limit: parseInt(limit), words: filtered.slice(start, start+parseInt(limit)) });
 });
 
-app.post('/api/words', async (req, res) => {
-  if (!req.body.word || !req.body.lang) return res.status(400).json({ error: 'word and lang required' });
+router.post('/api/words', requirePin, (req, res) => {
+  const err = validateWord(req.body);
+  if (err) return res.status(400).json({ error: err });
   const entry = emptyWord(req.body);
   wordsData.push(entry);
   saveWords();
-  const sync = await syncWords(`Add: ${entry.word}`);
-  res.status(201).json({ ...entry, _sync: sync });
+  appendHistory({ type: 'word', id: entry.id, action: 'create', user: annotatorName(req), before: null, after: entry });
+  res.status(201).json(entry);
 });
 
-app.put('/api/words/:id', async (req, res) => {
+router.put('/api/words/:id', requirePin, (req, res) => {
   const idx = wordsData.findIndex(w => w.id === parseInt(req.params.id));
   if (idx === -1) return res.status(404).json({ error: 'Not found' });
-  wordsData[idx] = { ...wordsData[idx], ...req.body, id: wordsData[idx].id };
+  const before = { ...wordsData[idx] };
+  const merged = { ...wordsData[idx], ...req.body, id: wordsData[idx].id };
+  const err = validateWord(merged);
+  if (err) return res.status(400).json({ error: err });
+  wordsData[idx] = merged;
   saveWords();
-  const sync = await syncWords(`Update: ${wordsData[idx].word}`);
-  res.json({ ...wordsData[idx], _sync: sync });
+  appendHistory({ type: 'word', id: wordsData[idx].id, action: 'update', user: annotatorName(req), before, after: wordsData[idx] });
+  res.json(wordsData[idx]);
 });
 
-app.delete('/api/words/:id', async (req, res) => {
+router.delete('/api/words/:id', requirePin, (req, res) => {
   const idx = wordsData.findIndex(w => w.id === parseInt(req.params.id));
   if (idx === -1) return res.status(404).json({ error: 'Not found' });
-  const word = wordsData[idx].word;
+  const before = wordsData[idx];
   wordsData.splice(idx, 1);
   saveWords();
-  const sync = await syncWords(`Delete: ${word}`);
-  res.json({ success: true, _sync: sync });
+  appendHistory({ type: 'word', id: before.id, action: 'delete', user: annotatorName(req), before, after: null });
+  res.json({ success: true });
+});
+
+router.get('/api/words/:id/history', (req, res) => {
+  res.json(readHistory('word', parseInt(req.params.id)));
+});
+
+router.post('/api/words/:id/restore', requirePin, (req, res) => {
+  const id = parseInt(req.params.id);
+  const record = readHistory('word', id).find(r => r.at === req.body.at);
+  if (!record) return res.status(404).json({ error: 'History entry not found' });
+  const idx = wordsData.findIndex(w => w.id === id);
+  const currentBefore = idx === -1 ? null : { ...wordsData[idx] };
+  if (record.before === null) {
+    if (idx !== -1) wordsData.splice(idx, 1);
+  } else if (idx === -1) {
+    wordsData.push(record.before);
+  } else {
+    wordsData[idx] = { ...record.before, id };
+  }
+  saveWords();
+  appendHistory({ type: 'word', id, action: 'restore', user: annotatorName(req), before: currentBefore, after: record.before });
+  res.json({ success: true, word: record.before });
 });
 
 // ── Languages ─────────────────────────────────────────────────────────────────
-app.get('/api/languages', (req, res) => res.json(langsData));
+router.get('/api/languages', (req, res) => res.json(langsData));
 
-app.post('/api/languages', async (req, res) => {
+router.post('/api/languages', requirePin, (req, res) => {
   const { code, name, flag, dir } = req.body;
   if (!code || !name) return res.status(400).json({ error: 'code and name required' });
+  if (!/^[a-zA-Z0-9_-]{1,20}$/.test(code)) return res.status(400).json({ error: 'code must be 1-20 letters/digits/-/_' });
+  if (name.length > 60) return res.status(400).json({ error: 'name is too long' });
   if (langsData.find(l => l.code === code)) return res.status(409).json({ error: 'Code already exists' });
   const lang = { code, name, flag: flag||'🌐', dir: dir||'ltr', builtin: false };
   langsData.push(lang);
   saveLangs();
-  const sync = await syncLangs(`Add language: ${code}`);
-  res.status(201).json({ ...lang, _sync: sync });
+  appendHistory({ type: 'language', id: code, action: 'create', user: annotatorName(req), before: null, after: lang });
+  res.status(201).json(lang);
 });
 
-app.put('/api/languages/:code', async (req, res) => {
+router.put('/api/languages/:code', requirePin, (req, res) => {
   const idx = langsData.findIndex(l => l.code === req.params.code);
   if (idx === -1) return res.status(404).json({ error: 'Not found' });
+  const before = { ...langsData[idx] };
   langsData[idx] = { ...langsData[idx], ...req.body, code: langsData[idx].code };
   saveLangs();
-  const sync = await syncLangs(`Update language: ${req.params.code}`);
-  res.json({ ...langsData[idx], _sync: sync });
+  appendHistory({ type: 'language', id: req.params.code, action: 'update', user: annotatorName(req), before, after: langsData[idx] });
+  res.json(langsData[idx]);
 });
 
-app.delete('/api/languages/:code', async (req, res) => {
+router.delete('/api/languages/:code', requirePin, (req, res) => {
   const lang = langsData.find(l => l.code === req.params.code);
   if (!lang) return res.status(404).json({ error: 'Not found' });
   if (lang.builtin) return res.status(403).json({ error: 'Cannot delete builtin language' });
   langsData = langsData.filter(l => l.code !== req.params.code);
   saveLangs();
-  const sync = await syncLangs(`Delete language: ${req.params.code}`);
-  res.json({ success: true, _sync: sync });
+  appendHistory({ type: 'language', id: req.params.code, action: 'delete', user: annotatorName(req), before: lang, after: null });
+  res.json({ success: true });
+});
+
+router.get('/api/languages/:code/history', (req, res) => {
+  res.json(readHistory('language', req.params.code));
+});
+
+router.post('/api/languages/:code/restore', requirePin, (req, res) => {
+  const code = req.params.code;
+  const record = readHistory('language', code).find(r => r.at === req.body.at);
+  if (!record) return res.status(404).json({ error: 'History entry not found' });
+  const idx = langsData.findIndex(l => l.code === code);
+  const currentBefore = idx === -1 ? null : { ...langsData[idx] };
+  if (record.before === null) {
+    if (idx !== -1) langsData.splice(idx, 1);
+  } else if (idx === -1) {
+    langsData.push(record.before);
+  } else {
+    langsData[idx] = { ...record.before, code };
+  }
+  saveLangs();
+  appendHistory({ type: 'language', id: code, action: 'restore', user: annotatorName(req), before: currentBefore, after: record.before });
+  res.json({ success: true, language: record.before });
 });
 
 // ── Meta ──────────────────────────────────────────────────────────────────────
-app.get('/api/categories', (req, res) => {
+router.get('/api/categories', (req, res) => {
   res.json([...new Set(wordsData.map(w => w.pos))].filter(Boolean).sort());
 });
 
-app.get('/api/stats', (req, res) => {
+router.get('/api/stats', (req, res) => {
   const byLang = wordsData.reduce((a,w) => { a[w.lang]=(a[w.lang]||0)+1; return a; }, {});
   const byPos  = wordsData.reduce((a,w) => { if(w.pos) a[w.pos]=(a[w.pos]||0)+1; return a; }, {});
   res.json({ total: wordsData.length, byLang, byPos });
 });
 
-app.get('/api/github-status', (req, res) => {
-  res.json({
-    configured: !!(process.env.GITHUB_TOKEN && process.env.GITHUB_OWNER && process.env.GITHUB_REPO),
-    owner: process.env.GITHUB_OWNER || null,
-    repo:  process.env.GITHUB_REPO  || null,
-    branch: process.env.GITHUB_BRANCH || 'main'
-  });
-});
-
-app.get('/api/export', (req, res) => {
+router.get('/api/export', (req, res) => {
   res.setHeader('Content-Disposition', 'attachment; filename="ferheng-words.json"');
   res.setHeader('Content-Type', 'application/json');
   res.send(JSON.stringify(wordsData, null, 2));
 });
 
-app.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
-app.listen(PORT, () => console.log(`🚀 Ferheng on port ${PORT}`));
+router.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
+
+if (BASE_PATH) {
+  // Force a trailing slash on the mount point so the page's relative fetch() calls
+  // (e.g. "api/search") resolve underneath BASE_PATH instead of one level above it.
+  app.get(BASE_PATH, (req, res) => res.redirect(308, BASE_PATH + '/'));
+  app.use(BASE_PATH, router);
+} else {
+  app.use('/', router);
+}
+
+app.listen(PORT, () => console.log(`🚀 Ferheng on port ${PORT}, base path "${BASE_PATH || '/'}"`));
