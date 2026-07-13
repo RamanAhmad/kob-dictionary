@@ -246,7 +246,13 @@ router.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index
 if (BASE_PATH) {
   // Force a trailing slash on the mount point so the page's relative fetch() calls
   // (e.g. "api/search") resolve underneath BASE_PATH instead of one level above it.
-  app.get(BASE_PATH, (req, res) => res.redirect(308, BASE_PATH + '/'));
+  // Express's route matching ignores trailing slashes by default, so app.get(BASE_PATH, ...)
+  // would also match BASE_PATH + '/' and redirect it to itself forever — check req.path
+  // explicitly instead of relying on that loose matching.
+  app.use((req, res, next) => {
+    if (req.path === BASE_PATH) return res.redirect(308, BASE_PATH + '/');
+    next();
+  });
   app.use(BASE_PATH, router);
 } else {
   app.use('/', router);
