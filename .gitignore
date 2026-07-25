@@ -1,6 +1,9 @@
 node_modules/
 .env
 data/history.jsonl
+extended_data/
+fetched_data/
+merged_data/
 
 # Local planning/ops notes — never meant for the public repo. Real server details,
 # infra layout, and process notes live here on disk only, not on GitHub.
@@ -10,4 +13,7 @@ actual_migration_work.md
 DEPLOY.md
 SERVER_DEPLOYMENT_STEPS.md
 TODO.md
+fetch_annotations_manually.md
+fetch_annotations_from_server-WORK_IN_PROGRESS.sh
+merge_extended_and_fetched_data.py
 .env.example

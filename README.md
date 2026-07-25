@@ -1,31 +1,31 @@
 # 📖 Ferheng — Kurdî Kobanî
 
-Ferhengê diyalektî Kobanî, bi hevdengkirina GitHub re.
+Ferhengê diyalektî Kobanî — rasterast li ser servera xwe.
 
-## 🚀 Deployment auf Render
+## Running locally
 
-1. Repo auf GitHub pushen
-2. render.com → "New +" → "Web Service" → Repo verbinden
-3. Build: `npm install` | Start: `npm start`
-4. **Environment Variables setzen** (wichtig für GitHub-Sync!):
+```
+npm install
+cat > .env <<'EOF'
+PORT=3000
+ANNOTATOR_PIN=changeme
+EOF
+npm start
+```
 
-| Variable | Beschreibung | Beispiel |
-|----------|-------------|---------|
-| `GITHUB_TOKEN` | Personal Access Token (Scope: `repo`) | `ghp_xxxx...` |
-| `GITHUB_OWNER` | Dein GitHub-Benutzername | `meinname` |
-| `GITHUB_REPO`  | Repository-Name | `ferheng` |
-| `GITHUB_BRANCH`| Branch (default: `main`) | `main` |
+Opens at `http://localhost:3000/` (or under `BASE_PATH` if you set one in `.env`).
 
-### GitHub Token erstellen:
-1. GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic)
-2. "Generate new token" → Scope: `repo` aktivieren
-3. Token kopieren → bei Render als `GITHUB_TOKEN` eintragen
+## Deploying to your own server
 
-## Warum GitHub Sync?
+Runs in Docker behind your own reverse proxy. Data lives directly on the server's disk — no external free-tier dependency.
 
-Render Free Plan setzt Dateien bei jedem Neustart zurück.
-Mit GitHub Sync werden alle Änderungen (neue Wörter, Bearbeitungen, Löschen) 
-direkt als Commit ins Repo gepusht — so gehen keine Daten verloren.
+## Access control
+
+Reading/searching the dictionary is open to anyone who can reach the URL. Adding, editing, or deleting a word requires a shared PIN (`ANNOTATOR_PIN` env var) plus a name for attribution — both are entered once in the browser and remembered locally.
+
+## Change history
+
+Every add/edit/delete is appended to `data/history.jsonl` with a before/after snapshot, the annotator's name, and a timestamp — nothing is silently overwritten. The edit screen for a word shows its history with a one-click restore for any previous version.
 
 ## Linguistische Felder
 
